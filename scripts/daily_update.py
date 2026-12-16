@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""쿠팡 특가 자동 수집 — 매일 1회(10콜) 쿠팡 파트너스 Open API → GitHub Pages 데이터 갱신.
+"""쿠팡 특가 자동 수집 — 매일 1회(9콜) 쿠팡 파트너스 Open API → GitHub Pages 데이터 갱신.
 
 흐름
-1) API 10회 호출 (호출 간 1.2초 간격, 재시도 없음)
+1) API 9회 호출 (호출 간 1.2초 간격, 재시도 없음)
    - products/bestcategories/1016?limit=100   (가전·디지털)
    - products/bestcategories/1014?limit=100   (생활용품)
    - products/goldbox                          (오늘의 골드박스)
-   - products/search?keyword=<7개>&limit=10    (워치리스트 모델명 키워드 7종)
+   - products/search?keyword=<6개>&limit=10    (워치리스트 모델명 키워드 6종)
    HTTP 401/403/429 (또는 인증/한도 rCode) 이면 즉시 중단하고 아무 파일도 덮어쓰지 않는다.
 2) 정제: 카테고리 필터, productId 중복 제거(srcs·kws 병합)
 3) data/history/YYYY-MM-DD.json 저장
@@ -51,8 +51,9 @@ TIMEOUT_SEC = 20
 SLEEP_BETWEEN_SEC = 1.2
 WATCH_LIMIT = 10
 
-# 2026-12-16 승규 님 지시(뮤즈 의견): 넓은 키워드 대신 실제 상품명/모델명 7개로 좁혀
-# 매일 같은 productId 의 가격이 안정적으로 쌓이도록 한다. (총 10콜: 카테고리 2 + 골드박스 1 + 워치 7)
+# 2026-12-16 승규 님 지시(뮤즈 의견): 넓은 키워드 대신 실제 상품명/모델명 6개로 좁혀
+# 매일 같은 productId 의 가격이 안정적으로 쌓이도록 한다. (총 9콜: 카테고리 2 + 골드박스 1 + 워치 6)
+# 2026-12-16 승규 님 지시: 워치리스트 키워드에서 노트북("LG 그램 14") 제외.
 WATCHLIST_KEYWORDS = [
     "한일의료기 탄소 전기요",
     "넥소버 가습기",
@@ -60,7 +61,6 @@ WATCHLIST_KEYWORDS = [
     "비브르 V25000",
     "아이룸 차이슨",
     "리빙웰 에어프라이어",
-    "LG 그램 14",
 ]
 WATCH_KEYWORDS = WATCHLIST_KEYWORDS
 
@@ -154,7 +154,7 @@ def extract_product_list(payload):
 
 
 def fetch_all(access_key: str, secret_key: str, sleep_sec: float = SLEEP_BETWEEN_SEC):
-    """10회 호출. (raw, aborted_reason, errors) 반환.
+    """9회 호출. (raw, aborted_reason, errors) 반환.
 
     인증/한도 오류(401/403/429, rCode 4004/4005/4290)면 즉시 중단하고 aborted_reason 을 채운다.
     """
@@ -220,7 +220,7 @@ def fetch_all(access_key: str, secret_key: str, sleep_sec: float = SLEEP_BETWEEN
         raw["endpoints"][key] = entry
         print(f"[fetch] {key}: HTTP {status} 수신 {len(items)}건")
 
-    # 워치리스트 키워드 6회
+    # 워치리스트 키워드 6회 (총 3 + 6 = 9회)
     search_path = f"{API_PREFIX}/products/search"
     for kw in WATCH_KEYWORDS:
         if aborted_reason:
