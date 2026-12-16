@@ -7,18 +7,18 @@
  "source": "coupang partners open api (seed: latest.json + watchlist_latest.json, no extra calls)",
  "price_note": "API 확인가 (쿠폰·카드할인 미포함)",
  "counts": {
-  "all": 162,
+  "all": 154,
+  "watch": 43,
   "gold": 11,
   "digital": 85,
-  "living": 20,
-  "watch": 51
+  "living": 20
  },
  "filtered": {
-  "raw_rows": 274,
+  "raw_rows": 264,
   "base_raw_rows": 214,
-  "watch_raw_rows": 60,
-  "after_category_filter": 195,
-  "duplicates_removed": 33
+  "watch_raw_rows": 50,
+  "after_category_filter": 185,
+  "duplicates_removed": 31
  },
  "watchlist": {
   "fetched_at": "2026-12-16T18:44:13+09:00",
@@ -28,8 +28,7 @@
    "가습기",
    "손난로",
    "무선청소기",
-   "에어프라이어",
-   "노트북"
+   "에어프라이어"
   ],
   "limit": 10,
   "per_keyword": {
@@ -62,12 +61,6 @@
     "kept": 10,
     "filtered": 0,
     "ok": true
-   },
-   "노트북": {
-    "raw": 10,
-    "kept": 10,
-    "filtered": 0,
-    "ok": true
    }
   },
   "successful_keywords": [
@@ -75,16 +68,15 @@
    "가습기",
    "손난로",
    "무선청소기",
-   "에어프라이어",
-   "노트북"
+   "에어프라이어"
   ],
-  "raw_rows": 60,
-  "after_filter": 60,
+  "raw_rows": 50,
+  "after_filter": 50,
   "filtered_out": 0,
-  "unique_pids": 51,
+  "unique_pids": 43,
   "overlap_with_base": 5,
-  "new_from_watch": 46,
-  "watch_items_in_app": 51
+  "new_from_watch": 38,
+  "watch_items_in_app": 43
  },
  "watch_missing": [],
  "items": [
@@ -2796,163 +2788,11 @@
    "rocket": true,
    "free": false,
    "status": "ok"
-  },
-  {
-   "pid": "9860324014",
-   "g": "watch",
-   "srcs": [
-    "watch"
-   ],
-   "kws": [
-    "노트북"
-   ],
-   "name": "전시몰닷컴 그램14 코어i5 윈도우11 포함 노트북 풀박스패키지, 화이트, 14ZB95N-NP, 512GB, 8GB, WIN11 Pro",
-   "price": 859000,
-   "image": "https://ads-partners.coupang.com/image1/w4TDISx2XGgxUBE3w5meXPSoFy3T8HXffyd8LXobGX9bJ2cdQPz6uJ88QHjTjx-zitoG9vfBrP5X2rQEmNVB3VIYzIZ_ZkBFyBBfKEyGUKtcZQhRvQIs8SR2sUGj1oGhxDMvOQDrna-6PvidlgBsnLb_7QoKHMZx0WnG4D1NoRIkmN1sLhMz3WbtnbC6VS7LjE9AKEJkGNp_2ezZ3QROJrCRjQC10BXMW7Nd_L8PA-dlExL-01_B7P244cpUanlKEGQ2PBtWNUmnX8vM3MSKuhx_uKKhN00i6zAd-97zYBDPNAvE1tl_ocfP4NSoqXoLPcSWlnfKt0OfYUTX1nTducv7Q_9v26IR_VoPv-4OTdBwDmBq6yCso_OPi-7PjTMILsznjY9_X4MSA6oEf8y40DITQzCJi5EGniKYD0iKOfdQU6SvGDvH1k7WHpLgRiIsxNwZ-egzlTkkJEsfJzdX_I-z4BUbbksi-SWnmgEs4llCZYZMSEQ540DXBLFEQ-b8ehM0vFvIAMG1oE_j3YJircCo6RR8FPHvrw==",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9860324014&itemId=28798268194&vendorItemId=95950319015&traceid=V0-153-5bc16fae989bd0e5&clickBeacon=451ac040-f935-11f1-969a-0193630e72ef%7E3&requestid=20261216184421291258990205&token=31850C%7CMIXED&pt=1&slot=1",
-   "cat": "가전디지털",
-   "rank": 1,
-   "rocket": true,
-   "free": false,
-   "status": "ok"
-  },
-  {
-   "pid": "9608130050",
-   "g": "watch",
-   "srcs": [
-    "watch"
-   ],
-   "kws": [
-    "노트북"
-   ],
-   "name": "LG 그램 14 코어i5 FHD 윈도우11 화이트 (코어i5-1135G7/16G/SSD512G 듀얼 [SSD256G + SSD256G]/14\" IPS FHD/윈11), GRAM15, WIN11 Home, 16GB, 512GB, 화이트",
-   "price": 898000,
-   "image": "https://ads-partners.coupang.com/image1/Xz8k0eTqpDIQFQ4pX0IxHtOmyI0TPfe1CJd9rrMRGshokdQ8BzygpMn4SvV4zf71HDn4RYEMGlH_GOsW3hKpqVdWQl7qTMTNo_GCpuP4jwYOs4e9P2h5pq9EOTLhjEndv5qvCOndTOE_bzCgNKGBWYqsW3fqJpfGF6xW-WYVXDj0JHv5tQWWVqYjuRYnr5rLdz47hxKCAgsHMNvOE4Cp3vWM8dU3FweFHQIqtFkbLW39GyuaBLtrf5PMqccnyLtMXRLYEsRaDj6BTzYPwfBfovmhFEI6__IHjQjohjGGB854rkOh_fwOqeXlyLePdlyd--EOlmpM2ozAUue6hAaVv_CB0T150c8UoSZesDIyZ5Yd3ilgZGgM71tB6GdiOVD_2q_G3Zw7BuxSX7CjWsD3LROHr-TmqvNLHbgDPd5c3g4Uac6qgimVvBXAygnWfhzErlgLY57yZC_kKIzHq8zebxt7DCpWlfb6mJjOQmRl3REhyvWDzv-3L7kd2pwNVh1BDitzkiCx9TLhhycrfrAkZCHmOrf4zSwe",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9608130050&itemId=28684284346&vendorItemId=96076056292&traceid=V0-153-78994b7f297defa7&clickBeacon=451ae750-f935-11f1-913b-55b3d82c27ae%7E3&requestid=20261216184421291258990205&token=31850C%7CMIXED&pt=1&slot=3",
-   "cat": "가전디지털",
-   "rank": 3,
-   "rocket": false,
-   "free": true,
-   "status": "ok"
-  },
-  {
-   "pid": "8524610232",
-   "g": "watch",
-   "srcs": [
-    "watch"
-   ],
-   "kws": [
-    "노트북"
-   ],
-   "name": "삼성전자 갤럭시북5 프로 NT960XHA-K51A 인텔 울트라5 16인치 고해상도 AI 코파일럿+ 윈도우11 터치 스크린 직장인 대학생 노트북, NT960XHA-K51A, WIN11 Home, 16GB, 512GB, 그레이",
-   "price": 2599000,
-   "image": "https://ads-partners.coupang.com/image1/YpaTGw-tfFvUA80HYlJGIDwXLegY1TENZjlYBvx1rKM5Bld0TWPGZriclHIBldMLDbXtQqoRXWfXXJSyyym0p2kF_3xkv1KIA_EnQIhlov-s0k6jDoqM7vkOjtwFgle2m_9QO3xqEBPb9VyoZ2m7AV_KX4IQTeaoWPcFqJ7rx96Ctsvpj30JV8ZAQyzU3p78JnHQWX6RwBEXL-xUJYQvF3x_sALw8M2ltH_5U-CsUatzes8c0KizoLkq4T4lgrWCh26blz8M0n_FsVYmf6sUw0ilFi9w13Om5hS_PGRTxVP0rYcx5_eh2xgUdHwOjd_7L6yqk2aQ8pRPhHLMb67tYFoFBGHFTSD7n7vBPcc9FzXedF9uJde6VDsXqkuqRbTv5HBuysi3kcQCuURWCxQ5Tkq-d_3LX2yjaFwg0E6OLlayQ-eLfRM2gsy6R6F-wEem14JgAVyt94KeMMoE-Fmtm4o5dG5nmiZjCT6ZeSistfV3d0r5MvBY3QSc0vZuU_iZM92Zxqv2dnyr3yU-4muMvaKVKhaXUgg=",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8524610232&itemId=24680912476&vendorItemId=93725434663&traceid=V0-153-59873d5649e2e5c4&clickBeacon=451ae750-f935-11f1-8f88-15f151e5a500%7E3&requestid=20261216184421291258990205&token=31850C%7CMIXED&pt=1&slot=4",
-   "cat": "가전디지털",
-   "rank": 4,
-   "rocket": false,
-   "free": true,
-   "status": "ok"
-  },
-  {
-   "pid": "4843128862",
-   "g": "watch",
-   "srcs": [
-    "watch"
-   ],
-   "kws": [
-    "노트북"
-   ],
-   "name": "삼성 노트북/NT200B5C/NT371B5J /I5 3320M 4G SSD128G/15.6인치 WIN10 Pro",
-   "price": 180000,
-   "image": "https://ads-partners.coupang.com/image1/a-SYPsjVxKIlgxjwa_eHXkUP4D03Tv_zqlIKZQWoyMBSsl8pHuGPEI3MDXkw0E1XWZTxHfA4kOwHM81Pvpe1cGp6m4k43AiP2JXtSuPrs1s1272XUNLgx7Ww8OvLYzQ1YxRvNxfInIidXGUIPcMTxe-hj2AV--wT0SPuhtzQ-rItSWQvfv0wStDec7eooSsouX8SPwO9GcdlHEJN3YUcANVcXWi7gH_wLU37XVEqySQHj6NudRYdbcOZJ0n_VCSIOKZnyKuERI0PGLZ_zJtrI2oGTimUkQMbNTvR_WbVSO72OS4H1xwyuH4otIs7uwnRp56LhB4kcpliMYLLQzxMjEL7mRxNQqlbt18p0Rd8NM6vhnYJRV8-emAjxPigh27to74RJBS4NCRcBPqkFSOpDQLiy8mPlPBvlv5gNb6INCr9WHW5dDE6SiYi_r-LTGhzxmVZ4YVrwEff-bJbAnfdXqZNJngl02wL46VpwvHkWbjxXPQ0uM3NpJtu2IgiTB1Fcf_A1CQH3q_GSC3GefOri0k1UwqHX3tpT9iFrYPzXjC2kzo=",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=4843128862&itemId=14384439152&vendorItemId=95557511760&traceid=V0-153-7ce1e5108b17dfa4&requestid=20261216184421291258990205&token=31850C%7CMIXED&pt=0&slot=6",
-   "cat": "가전디지털",
-   "rank": 6,
-   "rocket": false,
-   "free": true,
-   "status": "ok"
-  },
-  {
-   "pid": "6359373947",
-   "g": "watch",
-   "srcs": [
-    "watch"
-   ],
-   "kws": [
-    "노트북"
-   ],
-   "name": "LG 울트라PC 15U560 6세대 i5 지포스940M 15.6인치 윈도우10",
-   "price": 298000,
-   "image": "https://ads-partners.coupang.com/image1/yH25c8xngyZpy1pTyK03PWJHlWe1ZQoMkSARRcvmZ_UVCSxNAmWpzQ3n7T_LXCJ-ik8DtGBtLX73_Qr5N6erqcJhwLP0I6YaefbQkZefZgDbYhcZXcQVwIplWiBFIuoGp5GZAhLksNL2MKgqkgyOzgdhxMumf0xHKUlKXgyrYi7gzKMaZzmZ_s50zi2Kvt6MPoY9QG_EIl5WGySQHL4N6tmmxlQ3T_iAbyh0KP3CZsp8AGsFsqikHa9yyvlKZ71siZcyz6m2D5ltE-UGyRR0ELXUYZeG_rBNBOiZAHBJzuZAM14S1JUNKTqWPXo6Wk9Efnpj2gwkekGch9PF5On6a7qg_V4cAJhgFTdEgzqte2X6rmdo5_rq1dLCKTkc3oS6gHW0LTzJMmh3OP5QcziuIOCkypHbFB_O2VtWmXpDWWHdgbM4oFvdM3ng6vrsWJD46XZY0obZB128qZwS576dNs-8V5sPnQiDBWcNNX8Xn2jWvn2qFp0mPyJpE4GXZdUbXMYCbFeqVAU54tdrxYWMWxmmXwcm-jnkEjTIETu549U=",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=6359373947&itemId=13418949659&vendorItemId=95217544143&traceid=V0-153-7d8369939570924a&requestid=20261216184421291258990205&token=31850C%7CMIXED&pt=0&slot=7",
-   "cat": "가전디지털",
-   "rank": 7,
-   "rocket": false,
-   "free": true,
-   "status": "ok"
-  },
-  {
-   "pid": "8717120207",
-   "g": "watch",
-   "srcs": [
-    "watch"
-   ],
-   "kws": [
-    "노트북"
-   ],
-   "name": "NT371B5L i5 8G SSD128 정품윈도우10 탑재",
-   "price": 198000,
-   "image": "https://ads-partners.coupang.com/image1/tWzAvT-WJZ35BPRdtZgg5ccx46Xlc3gmQcJ4VKtXJDG8idYbaK1OS5jUFPRwxKRoyYZ8i2GprwY-cyBC6ko12TFfHsu9P8TQ_OJCbbGjrt9RSEXA7LFOd4Adu_6dd4ZO4O9AbgqR4MdbQs_uS1InDw0zqEojzeNLY_VGk4Ny7uqlooXarNl0JGns9UA5DOpSGMtjTXJhsUrhf8FE9kmtaIScxKG5ilFzoZePVXuc-4qDSWJrS4kXw_OGuNL04eZO_e8NJqMzh59SDjNBEo4zPiXA2Np8PWEqOL-8H6S0vR2uxSydVg_u25cC3Z7oID7kRaC4MRUW8Sx9qLUinpx_ma-JZ2KTd_eKpHklibKdXBcC0rxZdjBimqu4V_1_S7yIcQiTWKwhzOvLB2Bx7GzAPuVZKT4huadqt9IyQdGdUYJJ8U6nudgqfGp8j18U5Tr9GpCKup8sUaR24xKncLfoutoGjZgAoX1V56wIJLv3aM-c2fi3_kjRbywKIa_u3WLLKyqdp2bAQ-KhYQCapTwE7XCYwRo6kKVQ_2fWAQ-7aMY4",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8717120207&itemId=25318773994&vendorItemId=93416818920&traceid=V0-153-d2c6658c84770649&requestid=20261216184421291258990205&token=31850C%7CMIXED&pt=0&slot=8",
-   "cat": "가전디지털",
-   "rank": 8,
-   "rocket": false,
-   "free": true,
-   "status": "ok"
-  },
-  {
-   "pid": "9799566103",
-   "g": "watch",
-   "srcs": [
-    "watch"
-   ],
-   "kws": [
-    "노트북"
-   ],
-   "name": "삼성 15.6인치 인텔 i3 i5 i7 가성비 좋은 노트북 윈도우11 업그레이드 사무용 업무용 인강용 NT370B5L",
-   "price": 198000,
-   "image": "https://ads-partners.coupang.com/image1/cJWaN5PYWdCzfDwFcFmuAgYEK-nZEiqp86BCzXyiVn8t34ErVFhWDsa68QY7Z68KMhEU9bP_gPw6gseGBT9_ZVmkXeFg3Q4RXYGT6oK-8l8n9T9fuW77u0KBjXRRM6ryr86cJqE8E4UTytOgxDYWiYfLXJc-TS9jiuCBIS9w6qjHj2O6b0pm7y-YAMf37r2NGcrANACirzNyRh1x5VP8wZHg00QgZ9pejj-ca48_YBCkhmE1nPChN_uKWGEGnwTFvea9scC_Gl1ZzEw29d6zhWjFAtIuOgIhGaUoccKonQhVqwRQp-YLJ59cxoeXgKiKMxL8TzgQLPJA7iGPr2q7pwbRUMgQ1eZqpS2gHAMk6GFRGCyN49nqbWk5_KmK5sMTbSUnjQ0pzqG-dreZUg2IRuhgxoZkkKVopFG7ZNIkmYR1Bn15bTynnWWtwvCnTylzoCeJz-l92SPNOmrvbB6F3rTdITLUfBpqs0OOPCA-TAo_80OeKLGyu-T2Ynb4eJki63PTKclRxwMBnwFLT58KFbmRtlCop2nMOPiu9DbYapBU_I1JPQpBCpTjfRNcRA==",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9799566103&itemId=29343439112&vendorItemId=95975892877&traceid=V0-153-d820d33446dff791&requestid=20261216184421291258990205&token=31850C%7CMIXED&pt=0&slot=9",
-   "cat": "가전디지털",
-   "rank": 9,
-   "rocket": false,
-   "free": true,
-   "status": "ok"
-  },
-  {
-   "pid": "8708162122",
-   "g": "watch",
-   "srcs": [
-    "watch"
-   ],
-   "kws": [
-    "노트북"
-   ],
-   "name": "LG전자 PC그램 15Z960 i5 8G SSD256 Win10  가벼운 노트북",
-   "price": 398000,
-   "image": "https://ads-partners.coupang.com/image1/HYfpEn8ef25WphFaHZJpLivBK2Egmzyk2o7wSOYGRwsYFPqzqoJ5O6gmF_Nx-rA0_4OKUaV6WxB2z1dQ_Tk6ICD-uZid7usRHyst31aKDki2pGfxxw_6P8mdf0CWD1oL3TfBk6kbCStEnyDb_4i4CmT8YEC_qrgUlL9uK1aM-QA_b3Slm3DkuEaqmhLMgoNfYRl8ZNYCXbuauJBpPpN5F8pTMYzS4XozMDtGg7igsj9wFVxAt1EGh0wfZIxsJBL8XZdsXfgGQjYtu0hrq0Gk3fvNsZrXfHSCVPjH9q3Skm0f8alBdZ5w002UI0K_fQLedgwDn9uBmuhykxMnepuyd5CW7QQFwZr1fHcezvwRzY-7rcIkar1KfymvvcSm3Oi7uJMkqqV7oWSh4MWTsAQKLI9BV1oe2uX3UoUKTpfZwAHcXZaBg9YGmxF53k8vRcKG8diOX9g2QvLunil0wm5h2nv-wzVo1_6dWbpvFGTByInuHlNOSo7cr2H7TOwmAh79maaCcNLiHtIslG4K2stulkeKRp8O74lYt8x8_qhg0C12RClv",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8708162122&itemId=25288657822&vendorItemId=93099672978&traceid=V0-153-0ea6fab4a7898010&requestid=20261216184421291258990205&token=31850C%7CMIXED&pt=0&slot=10",
-   "cat": "가전디지털",
-   "rank": 10,
-   "rocket": false,
-   "free": true,
-   "status": "ok"
   }
  ],
  "seed_inputs": {
   "base_fetched_at": "2026-12-16T18:16:11+09:00",
   "watchlist_fetched_at": "2026-12-16T18:44:13+09:00",
-  "note": "2026-12-16 1일차 시드 — 추가 API 호출 없음. 내일 08:05 KST 자동 수집부터 모델명 키워드 7종."
+  "note": "2026-12-16 1일차 시드 — 추가 API 호출 없음. 1일차 시드는 기존 키워드 5종(노트북 제외) 수집분, 내일 08:05 KST 자동 수집부터 모델명 키워드 6종."
  }
 }
