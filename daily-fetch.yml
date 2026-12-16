@@ -1,0 +1,47 @@
+name: Daily Coupang Deals Fetch
+
+on:
+  schedule:
+    # 매일 08:05 KST (UTC 23:05 전날) — 쿠팡 골드박스 07:30 갱신 이후에 수집
+    - cron: '5 23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-fetch
+  cancel-in-progress: false
+
+jobs:
+  daily-fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch Coupang deals (10 calls) & rebuild data
+        env:
+          COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
+          COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
+        run: python3 scripts/daily_update.py
+
+      - name: Commit and push data changes
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+            exit 0
+          fi
+          git commit -m "data: daily coupang deals $(TZ=Asia/Seoul date +%F)"
+          git pull --rebase --autostash origin main || true
+          git push origin HEAD:main
