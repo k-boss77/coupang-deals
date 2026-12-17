@@ -7,7 +7,7 @@
 (function(){
   'use strict';
   /* 빌드 버전 — index.html 의 app.js?v= 쿼리, 자동 복구 스크립트의 V 와 같아야 한다 */
-  var APP_VERSION = '20261217-2';
+  var APP_VERSION = '20261217-3';
   window.__APP_V = APP_VERSION;
   var GROUP = {
     gold:    {label:'골드박스',   order:0},
@@ -17,7 +17,7 @@
   };
   var TABS = ['all','watch','gold','digital','living'];
   var SORTS = ['rec','drop','asc','desc'];
-  var BANDS = ['under10','10to30','30to100'];
+  var BANDS = ['under10','10to30','30to100','over100'];
   var KEY = 'coupangDeals.web.v2';
   var PRICE_NOTE = '쿠폰·카드할인 전 확인가';
   var POP_CANDIDATES = ['청소기','가습기','에어프라이어','손난로','전기요','세제'];
@@ -32,6 +32,10 @@
       return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
     });
   };
+  /* GA4 이벤트 전송 — gtag.js 가 없거나 미로드면 조용히 건너뜁니다 */
+  function track(name, params){
+    try { if (typeof window.gtag === 'function') window.gtag('event', name, params || {}); } catch(e) {}
+  }
 
   var state = {tab:'all', q:'', rocket:false, free:false, band:[], sort:'rec'};
   try {
@@ -61,6 +65,8 @@
   function rankLabel(it){
     if (it.rank == null) return '';
     var g = primaryGroup(it);
+    /* 워치리스트는 키워드 검색 결과라 "N위"가 랭킹처럼 중복·혼동되므로 순위를 붙이지 않는다 */
+    if (g === 'watch') return '';
     var lbl = GROUP[g] ? GROUP[g].label : '';
     return (lbl ? lbl + ' ' : '') + it.rank + '위';
   }
@@ -117,6 +123,7 @@
     if (band === 'under10') return price <= 10000;
     if (band === '10to30') return price > 10000 && price <= 30000;
     if (band === '30to100') return price > 30000 && price <= 100000;
+    if (band === 'over100') return price > 100000;
     return true;
   }
 
@@ -172,6 +179,13 @@
       });
     }
 
+    /* 워치리스트 수집 키워드 (모델명) — 카드에는 순위 대신 이 배지를 붙인다 */
+    var WATCH_KW = (DEALS.watchlist && DEALS.watchlist.keywords) || [];
+    function watchKeyword(it){
+      var kws = it.kws || [];
+      for (var i = 0; i < WATCH_KW.length; i++) if (kws.indexOf(WATCH_KW[i]) >= 0) return WATCH_KW[i];
+      return kws[0] || '';
+    }
     function priceKey(it){ return isMissing(it) ? Infinity : it.price; }
 
     function getView(){
@@ -245,7 +259,7 @@
       card.type = 'button';
       card.className = 'card' + (miss ? ' is-missing' : '');
       card.setAttribute('data-id', String(it.id));
-      card.setAttribute('aria-label', it.name + ', ' + (miss ? '오늘 미노출' : fmt(it.price) + '원') + (it.rank != null ? ', ' + rankLabel(it) : '') + '. 상세 보기');
+      card.setAttribute('aria-label', it.name + ', ' + (miss ? '오늘 미노출' : fmt(it.price) + '원') + (rankLabel(it) ? ', ' + rankLabel(it) : '') + '. 상세 보기');
 
       var thumb = document.createElement('div');
       thumb.className = 'thumb';
@@ -253,10 +267,11 @@
       attachImg(img, thumb, it.image, '');
       thumb.appendChild(img);
 
-      if (it.rank != null) {
+      var rl = rankLabel(it);
+      if (rl) {
         var rank = document.createElement('span');
         rank.className = 'rank' + (it.rank <= 3 ? ' top' : '');
-        rank.textContent = rankLabel(it);
+        rank.textContent = rl;
         thumb.appendChild(rank);
       }
       var drop = dropInfo(it);
@@ -279,10 +294,24 @@
       var body = document.createElement('div');
       body.className = 'cbody';
       var g = primaryGroup(it);
+      var tagRow = document.createElement('div');
+      tagRow.className = 'ctags';
       var cat = document.createElement('span');
       cat.className = 'ccat ' + g;
       cat.textContent = groupLabel(it);
-      body.appendChild(cat);
+      tagRow.appendChild(cat);
+      /* 워치리스트는 순위 대신 수집 키워드(모델명) 배지 — 같은 상품이 전체 탭과 중복으로 보이지 않게 한다 */
+      if (g === 'watch') {
+        var wk = watchKeyword(it);
+        if (wk) {
+          var kbc = document.createElement('span');
+          kbc.className = 'kwb';
+          kbc.textContent = '#' + wk;
+          kbc.title = '워치리스트 수집 키워드';
+          tagRow.appendChild(kbc);
+        }
+      }
+      body.appendChild(tagRow);
 
       var nm = document.createElement('span');
       nm.className = 'cname';
@@ -535,9 +564,10 @@
       mMedia.classList.remove('noimg');
       mImg.style.display = '';
       attachImgModal(it);
-      if (it.rank != null) {
+      var rlm = rankLabel(it);
+      if (rlm) {
         mRank.hidden = false;
-        mRank.textContent = rankLabel(it);
+        mRank.textContent = rlm;
         mRank.className = 'rank' + (it.rank <= 3 ? ' top' : '');
       } else {
         mRank.hidden = true;
@@ -556,7 +586,7 @@
         kb.textContent = '#' + k;
         mCat.appendChild(kb);
       });
-      var metaTxt = (it.cat ? ' ' + it.cat : '') + (miss ? ' · 오늘 검색 결과 없음' : (it.rank != null ? ' · ' + rankLabel(it) : ''));
+      var metaTxt = (it.cat ? ' ' + it.cat : '') + (miss ? ' · 오늘 검색 결과 없음' : (rlm ? ' · ' + rlm : ''));
       mCat.appendChild(document.createTextNode(metaTxt));
 
       mName.textContent = it.name;
@@ -626,6 +656,17 @@
     }
 
     on(closeBtn, 'click', closeModal);
+    /* 쿠팡 파트너스 아웃바운드 클릭 → GA4 (상품명·분류·가격·링크) */
+    on(mLink, 'click', function(){
+      if (!curItem) return;
+      track('outbound_coupang_click', {
+        item_name: curItem.name || '',
+        item_category: groupLabel(curItem),
+        item_price: curItem.price == null ? 0 : curItem.price,
+        link_url: curItem.url || '',
+        item_id: curItem.pid || ''
+      });
+    });
     on(overlay, 'click', function(e){ if (e.target === overlay) closeModal(); });
     document.addEventListener('keydown', function(e){
       if (!overlay || overlay.hidden) return;
