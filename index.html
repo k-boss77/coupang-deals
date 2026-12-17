@@ -58,34 +58,22 @@ img{display:block}
 body.modal-open{overflow:hidden}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
-/* ===== 머리말 (축소) ===== */
-.mast{position:relative;overflow:hidden;color:#fff;background:
-  radial-gradient(circle at 88% 14%, rgba(20,97,232,.62), transparent 44%),
-  radial-gradient(circle at 4% 108%, rgba(229,37,40,.30), transparent 42%),
-  linear-gradient(135deg,#07182F 0%,#0C264C 55%,#123B72 100%)}
-.mast::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.10) 1px, transparent 1.2px);background-size:16px 16px;opacity:.55;pointer-events:none}
-.mast::after{content:"특가";position:absolute;right:8px;bottom:-40px;font-family:var(--display);font-size:88px;line-height:1;color:rgba(255,255,255,.06);letter-spacing:-4px;pointer-events:none}
-.mast-in{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:12px 16px 12px}
-.mast-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:3px}
-.kicker{font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;color:#8FB2E4;white-space:nowrap}
-@media (max-width:399px){.kicker .k2{display:none}}
-.stamp{flex:0 0 auto;font-family:var(--display);font-size:10.5px;line-height:1;letter-spacing:.02em;padding:4px 8px 3px;border-radius:4px;background:var(--red);color:#fff;transform:rotate(-2.5deg);box-shadow:0 2px 0 rgba(0,0,0,.28)}
-.mast h1{font-family:var(--display);font-weight:400;font-size:21px;line-height:1.2;letter-spacing:-.01em;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
-.mast h1 .cart{font-size:19px;line-height:1}
-.meta{margin-top:5px;display:flex;flex-wrap:wrap;align-items:center;gap:2px 6px;color:#B7CBEA;font-size:11.5px;line-height:1.4}
-.meta b{color:#fff;font-weight:600}
-.meta .mono{font-family:var(--mono);font-size:11px;letter-spacing:-.01em}
+/* ===== 머리말 ===== */
+.mast{color:#fff;background:linear-gradient(135deg,#07182F 0%,#123B72 100%)}
+.mast-in{max-width:1180px;margin:0 auto;padding:20px 16px 16px}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.05em;color:#c7d7f2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mast h1{margin:4px 0 6px;font-size:clamp(26px,4vw,40px);font-weight:800;line-height:1.15;letter-spacing:-.03em;color:#fff}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:2px 6px;color:#c7d7f2;font-size:14px;line-height:1.45}
+.meta b{color:#fff;font-weight:700}
+.meta .mono{font-family:var(--mono);font-size:13px;letter-spacing:-.01em}
 .pulse{display:inline-block;width:6px;height:6px;border-radius:50%;background:#43E39B;box-shadow:0 0 0 3px rgba(67,227,155,.18)}
-.legal-strip{background:#08162B;color:#C9D6EA;font-size:11px;line-height:1.4;text-align:center;padding:5px 12px;border-top:1px solid rgba(255,255,255,.08)}
+.legal-strip{background:#fff3cd;color:#664d03;font-size:12px;font-weight:700;line-height:1.45;text-align:center;padding:8px 12px}
 
 /* ===== 본문 ===== */
 .app{max-width:1180px;margin:0 auto;padding:0 var(--pad) calc(46px + env(safe-area-inset-bottom))}
 @media (min-width:720px){
   :root{--pad:26px}
-  .mast-in{padding:16px 26px 15px}
-  .mast h1{font-size:28px}
-  .mast h1 .cart{font-size:25px}
-  .mast::after{font-size:120px;bottom:-50px}
+  .mast-in{padding:22px 26px 18px}
   .toolbar{padding-top:12px}
 }
 
@@ -276,11 +264,8 @@ body.modal-open{overflow:hidden}
 <body>
 <header class="mast">
   <div class="mast-in">
-    <div class="mast-top">
-      <span class="kicker">COUPANG PARTNERS<span class="k2"> · DAILY DEALS</span></span>
-      <span class="stamp">오늘의 특가</span>
-    </div>
-    <h1><span class="cart" aria-hidden="true">🛒</span> 오늘의 가전·생활 특가</h1>
+    <div class="kicker">COUPANG PARTNERS · DAILY DEALS</div>
+    <h1>오늘의 가전·생활 특가</h1>
     <p class="meta">
       <span class="pulse" aria-hidden="true"></span>
       <span>기준 <b class="mono" id="fetchedLabel">-</b></span>
