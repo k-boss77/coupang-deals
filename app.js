@@ -6,6 +6,9 @@
  */
 (function(){
   'use strict';
+  /* 빌드 버전 — index.html 의 app.js?v= 쿼리, 자동 복구 스크립트의 V 와 같아야 한다 */
+  var APP_VERSION = '20261217-2';
+  window.__APP_V = APP_VERSION;
   var GROUP = {
     gold:    {label:'골드박스',   order:0},
     watch:   {label:'워치리스트', order:1},
@@ -20,6 +23,9 @@
   var POP_CANDIDATES = ['청소기','가습기','에어프라이어','손난로','전기요','세제'];
 
   var $ = function(s){ return document.querySelector(s); };
+  /* null 안전 헬퍼 — 이전 버전 HTML/app.js 가 캐시에 남아 요소가 없어도 크래시하지 않게 한다 */
+  var setText = function(s, v){ var el = $(s); if (el) el.textContent = v; return el; };
+  var on = function(el, ev, fn){ if (el && el.addEventListener) el.addEventListener(ev, fn); return el; };
   var fmt = function(n){ return String(Math.round(Number(n))).replace(/\B(?=(\d{3})+(?!\d))/g, ','); };
   var esc = function(s){
     return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
@@ -125,10 +131,10 @@
       srcList(it).forEach(function(k){ if (counts[k] != null) counts[k]++; });
     });
 
-    /* 머리말·탭 숫자 채우기 */
-    $('#fetchedLabel').textContent = DEALS.fetchedLabel || '-';
+    /* 머리말·탭 숫자 채우기 (요소가 없으면 조용히 건너뜀) */
+    setText('#fetchedLabel', DEALS.fetchedLabel || '-');
     var footFetched = $('#footFetched'); if (footFetched) footFetched.textContent = DEALS.fetchedLabel || '-';
-    $('#totalCount').textContent = fmt(counts.all);
+    setText('#totalCount', fmt(counts.all));
     document.querySelectorAll('.cnt[data-count]').forEach(function(el){
       var k = el.getAttribute('data-count');
       el.textContent = fmt(counts[k] || 0);
@@ -322,11 +328,11 @@
     }
 
     function syncControls(){
-      input.value = state.q;
-      qclear.hidden = !state.q;
-      sortSel.value = state.sort;
-      fRocket.setAttribute('aria-pressed', state.rocket ? 'true' : 'false');
-      fFree.setAttribute('aria-pressed', state.free ? 'true' : 'false');
+      if (input) input.value = state.q;
+      if (qclear) qclear.hidden = !state.q;
+      if (sortSel) sortSel.value = state.sort;
+      if (fRocket) fRocket.setAttribute('aria-pressed', state.rocket ? 'true' : 'false');
+      if (fFree) fFree.setAttribute('aria-pressed', state.free ? 'true' : 'false');
       bandChips.forEach(function(c){
         c.setAttribute('aria-pressed', state.band.indexOf(c.getAttribute('data-band')) >= 0 ? 'true' : 'false');
       });
@@ -334,10 +340,11 @@
         t.setAttribute('aria-selected', t.getAttribute('data-tab') === state.tab ? 'true' : 'false');
         t.tabIndex = t.getAttribute('data-tab') === state.tab ? 0 : -1;
       });
-      resetBtn.hidden = !(state.q || state.rocket || state.free || state.band.length || state.sort !== 'rec');
+      if (resetBtn) resetBtn.hidden = !(state.q || state.rocket || state.free || state.band.length || state.sort !== 'rec');
     }
 
     function render(){
+      if (!grid || !emptyBox || !resultEl) { window.__DEALS_DOM_MISMATCH__ = true; return; }
       var view = getView();
       var frag = document.createDocumentFragment();
       view.forEach(function(it){ frag.appendChild(makeCard(it)); });
@@ -371,11 +378,11 @@
         next.focus(); setTab(next.getAttribute('data-tab'));
       });
     });
-    input.addEventListener('input', function(){ state.q = input.value; saveState(); render(); });
-    qclear.addEventListener('click', function(){ state.q = ''; saveState(); render(); input.focus(); });
-    sortSel.addEventListener('change', function(){ state.sort = sortSel.value; saveState(); render(); });
-    fRocket.addEventListener('click', function(){ state.rocket = !state.rocket; saveState(); render(); });
-    fFree.addEventListener('click', function(){ state.free = !state.free; saveState(); render(); });
+    on(input, 'input', function(){ state.q = input.value; saveState(); render(); });
+    on(qclear, 'click', function(){ state.q = ''; saveState(); render(); if (input) input.focus(); });
+    on(sortSel, 'change', function(){ state.sort = sortSel.value; saveState(); render(); });
+    on(fRocket, 'click', function(){ state.rocket = !state.rocket; saveState(); render(); });
+    on(fFree, 'click', function(){ state.free = !state.free; saveState(); render(); });
     bandChips.forEach(function(c){
       c.addEventListener('click', function(){
         var b = c.getAttribute('data-band');
@@ -384,11 +391,11 @@
         saveState(); render();
       });
     });
-    resetBtn.addEventListener('click', function(){
+    on(resetBtn, 'click', function(){
       state.q = ''; state.rocket = false; state.free = false; state.band = []; state.sort = 'rec';
       saveState(); render();
     });
-    $('#emptyReset').addEventListener('click', function(){
+    on($('#emptyReset'), 'click', function(){
       state.tab = 'all'; state.q = ''; state.rocket = false; state.free = false; state.band = []; state.sort = 'rec';
       saveState(); render();
     });
@@ -482,10 +489,11 @@
     var mLink = $('#mLink'), mChart = $('#mChart'), mNote = $('#mNote');
     var mDaypill = $('#mDaypill'), mTrendNote = $('#mTrendNote'), mTrendSub = $('#mTrendSub');
     var mTrend = $('#mTrend'), mChartToggle = $('#mChartToggle');
+    var modalOk = !!(overlay && sheet && closeBtn && mName && mPrice && mLink && mChart && mTrend && mChartToggle);
     var lastFocus = null, curItem = null, chartExpanded = false;
 
     function applyChart(){
-      if (!curItem) return;
+      if (!curItem || !modalOk) return;
       var obs = (curItem.history && curItem.history.obs) || 0;
       var enough = obs >= 3;
       mTrend.classList.toggle('compact', !enough);
@@ -514,6 +522,7 @@
     });
 
     function openModal(id, opener){
+      if (!modalOk) { window.__DEALS_DOM_MISMATCH__ = true; return; }
       var it = items.filter(function(x){ return x.id === id; })[0];
       if (!it) return;
       lastFocus = opener || document.activeElement;
@@ -610,16 +619,16 @@
     }
 
     function closeModal(){
-      if (overlay.hidden) return;
+      if (!overlay || overlay.hidden) return;
       overlay.hidden = true;
       document.body.classList.remove('modal-open');
       if (lastFocus && document.contains(lastFocus)) { try { lastFocus.focus(); } catch(e) {} }
     }
 
-    closeBtn.addEventListener('click', closeModal);
-    overlay.addEventListener('click', function(e){ if (e.target === overlay) closeModal(); });
+    on(closeBtn, 'click', closeModal);
+    on(overlay, 'click', function(e){ if (e.target === overlay) closeModal(); });
     document.addEventListener('keydown', function(e){
-      if (overlay.hidden) return;
+      if (!overlay || overlay.hidden) return;
       if (e.key === 'Escape') { e.preventDefault(); closeModal(); return; }
       if (e.key === 'Tab') {
         var focusables = sheet.querySelectorAll('button, a[href]');
@@ -635,6 +644,7 @@
   }
 
   function showError(msg){
+    window.__DEALS_ERROR__ = msg || 'error';
     var box = $('#empty');
     var grid = $('#grid');
     if (grid) grid.hidden = true;
