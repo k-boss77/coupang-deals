@@ -394,6 +394,29 @@ body.modal-open{overflow:hidden}
   </div>
 </div>
 
-<script src="app.js" defer></script>
+<script src="app.js?v=20261217-2" defer></script>
+<!-- 캐시에 남은 이전 app.js 로 화면이 깨지지 않도록 스스로 복구한다(버전 불일치 시 캐시 무력화 재로드) -->
+<script>
+(function(){
+  var V = '20261217-2';
+  function heal(){
+    if (window.__CACHEFIX_DONE__) return;
+    if (window.__APP_V === V && !window.__DEALS_DOM_MISMATCH__) return;
+    try {
+      if (sessionStorage.getItem('cd_cachefix') === V) return;
+      sessionStorage.setItem('cd_cachefix', V);
+    } catch (e) {}
+    window.__CACHEFIX_DONE__ = true;
+    var s = document.createElement('script');
+    s.src = 'app.js?v=' + V + '&r=' + Date.now();
+    s.defer = true;
+    s.onload = function(){ try { sessionStorage.removeItem('cd_cachefix'); } catch (e) {} };
+    document.body.appendChild(s);
+  }
+  function later(){ setTimeout(heal, 1200); }
+  if (document.readyState === 'complete') later();
+  else window.addEventListener('load', later);
+})();
+</script>
 </body>
 </html>
