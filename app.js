@@ -1,5 +1,8 @@
-/* 오늘의 가전·생활 특가 — GitHub Pages 정적 웹앱
+/* 오늘의 가전·생활 특가 — GitHub Pages 정적 웹앱 (2026-12-17 디자인 개선본)
  * data/catalog.json 을 불러와 탭·검색·필터·정렬·상세 모달·가격 추이 그래프를 렌더링한다.
+ * - 순위 배지는 출처(골드박스/워치리스트/가전·디지털/생활용품)를 함께 표기
+ * - 가격 이력은 관측 3회 미만이면 "가격 이력 수집 중 · N회 관측", 3회 이상부터 최저 대비 변동률
+ * - 가격대 필터·가격 하락순 정렬·맨위로·인기 키워드·모달 하단 고정 구매 버튼
  */
 (function(){
   'use strict';
@@ -10,9 +13,11 @@
     living:  {label:'생활용품',   order:3}
   };
   var TABS = ['all','watch','gold','digital','living'];
-  var SORTS = ['rec','asc','desc'];
-  var KEY = 'coupangDeals.web.v1';
-  var PRICE_NOTE = 'API 확인가 (쿠폰·카드할인 미포함)';
+  var SORTS = ['rec','drop','asc','desc'];
+  var BANDS = ['under10','10to30','30to100'];
+  var KEY = 'coupangDeals.web.v2';
+  var PRICE_NOTE = '쿠폰·카드할인 전 확인가';
+  var POP_CANDIDATES = ['청소기','가습기','에어프라이어','손난로','전기요','세제'];
 
   var $ = function(s){ return document.querySelector(s); };
   var fmt = function(n){ return String(Math.round(Number(n))).replace(/\B(?=(\d{3})+(?!\d))/g, ','); };
@@ -22,7 +27,7 @@
     });
   };
 
-  var state = {tab:'all', q:'', rocket:false, free:false, sort:'rec'};
+  var state = {tab:'all', q:'', rocket:false, free:false, band:[], sort:'rec'};
   try {
     var saved = JSON.parse(sessionStorage.getItem(KEY) || 'null');
     if (saved && typeof saved === 'object') {
@@ -30,6 +35,7 @@
       if (typeof saved.q === 'string') state.q = saved.q;
       state.rocket = !!saved.rocket;
       state.free = !!saved.free;
+      if (Array.isArray(saved.band)) state.band = saved.band.filter(function(b){ return BANDS.indexOf(b) >= 0; });
       if (SORTS.indexOf(saved.sort) >= 0) state.sort = saved.sort;
     }
   } catch(e) {}
@@ -43,44 +49,86 @@
       return (GROUP[a] ? GROUP[a].order : 9) - (GROUP[b] ? GROUP[b].order : 9);
     }).map(function(k){ return GROUP[k] ? GROUP[k].label : k; }).join(' + ');
   }
+  function primaryGroup(it){
+    return GROUP[it.g] ? it.g : (srcList(it)[0] || 'digital');
+  }
+  function rankLabel(it){
+    if (it.rank == null) return '';
+    var g = primaryGroup(it);
+    var lbl = GROUP[g] ? GROUP[g].label : '';
+    return (lbl ? lbl + ' ' : '') + it.rank + '위';
+  }
   function isMissing(it){ return it.status === '미노출' || it.price == null; }
+
+  function seriesPrices(it){
+    var out = [];
+    (it.series || []).forEach(function(s){ if (s && s.price != null) out.push(s.price); });
+    return out;
+  }
+  /* 전일(직전 관측) 대비 하락 */
+  function dropInfo(it){
+    var vals = seriesPrices(it);
+    if (vals.length < 2) return null;
+    var prev = vals[vals.length - 2], cur = vals[vals.length - 1];
+    if (!(prev > cur)) return null;
+    var amount = prev - cur;
+    var pct = prev ? Math.round(amount / prev * 100) : 0;
+    return {amount: amount, pct: pct, prev: prev, cur: cur};
+  }
+  function dropAmount(it){
+    var d = dropInfo(it);
+    return d ? d.amount : 0;
+  }
+  /* 가격 이력 정직 표기:
+   * 관측 3회 미만 → "가격 이력 수집 중 · N회 관측"
+   * 관측 3회 이상 → 직전까지 최저 대비 현재가 변동률 (더 낮으면 "최근 관측 최저 대비 -x%") */
+  function histText(it){
+    var h = it.history || {};
+    var obs = h.obs || 0;
+    if (isMissing(it)) {
+      return {cls:'miss', text:'오늘 미노출'};
+    }
+    if (obs < 3) {
+      return {cls:'collect', text:'가격 이력 수집 중 · ' + Math.max(obs, 1) + '회 관측'};
+    }
+    var vals = seriesPrices(it);
+    var cur = it.price;
+    var prior = vals.slice(0, -1);
+    var ref = prior.length ? Math.min.apply(null, prior) : h.min;
+    if (ref != null && cur < ref) {
+      var down = Math.round((cur - ref) / ref * 100);
+      if (down === 0) down = -1;
+      return {cls:'low', text:'최근 관측 최저 대비 ' + down + '%'};
+    }
+    if (ref != null && cur === ref) {
+      return {cls:'low', text:'최근 관측 최저'};
+    }
+    var up = ref ? Math.round((cur - ref) / ref * 100) : 0;
+    return {cls:'up', text:'최근 관측 최저 대비 +' + up + '%'};
+  }
+  function inBand(price, band){
+    if (price == null) return false;
+    if (band === 'under10') return price <= 10000;
+    if (band === '10to30') return price > 10000 && price <= 30000;
+    if (band === '30to100') return price > 30000 && price <= 100000;
+    return true;
+  }
 
   function boot(DEALS){
     if (!DEALS || !Array.isArray(DEALS.items)) return;
     var items = DEALS.items;
-    var WATCH_KW = (DEALS.watchlist && DEALS.watchlist.keywords) || [];
     var TOTAL_DAYS = DEALS.totalDays || DEALS.day || 1;
 
-    function kwIdx(it){
-      if (!it.kws || !it.kws.length) return 99;
-      var best = 99;
-      for (var i = 0; i < it.kws.length; i++) { var j = WATCH_KW.indexOf(it.kws[i]); if (j >= 0 && j < best) best = j; }
-      return best;
-    }
-
     var counts = {all: 0, watch:0, gold:0, digital:0, living:0};
-    var rockets = 0, frees = 0;
     items.forEach(function(it){
       if (!isMissing(it)) counts.all++;
-      if (it.rocket) rockets++;
-      if (it.free) frees++;
       srcList(it).forEach(function(k){ if (counts[k] != null) counts[k]++; });
     });
 
-    /* 요약·탭 숫자 채우기 */
+    /* 머리말·탭 숫자 채우기 */
     $('#fetchedLabel').textContent = DEALS.fetchedLabel || '-';
     var footFetched = $('#footFetched'); if (footFetched) footFetched.textContent = DEALS.fetchedLabel || '-';
     $('#totalCount').textContent = fmt(counts.all);
-    document.querySelectorAll('.js-count').forEach(function(el){
-      var g = el.getAttribute('data-group');
-      el.textContent = fmt(counts[g] || 0);
-    });
-    $('#allStatSub').textContent = '로켓 ' + fmt(rockets) + ' · 무료 ' + fmt(frees);
-    document.querySelectorAll('.js-bar').forEach(function(el){
-      var g = el.getAttribute('data-group');
-      var pct = counts.all ? Math.max(3, Math.round((counts[g] || 0) / counts.all * 100)) : 0;
-      el.style.width = pct + '%';
-    });
     document.querySelectorAll('.cnt[data-count]').forEach(function(el){
       var k = el.getAttribute('data-count');
       el.textContent = fmt(counts[k] || 0);
@@ -96,8 +144,27 @@
     var grid = $('#grid'), emptyBox = $('#empty'), resultEl = $('#result');
     var input = $('#q'), qclear = $('#qclear'), sortSel = $('#sort');
     var fRocket = $('#fRocket'), fFree = $('#fFree'), resetBtn = $('#reset');
+    var bandChips = Array.prototype.slice.call(document.querySelectorAll('.chip-price'));
+    var popBox = $('#popKeywords');
+    var toTop = $('#toTop');
     var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
-    var stats = Array.prototype.slice.call(document.querySelectorAll('.stat'));
+
+    /* 인기 키워드 (데이터에 실제로 있는 것만, 많은 순) */
+    var POPULAR = POP_CANDIDATES.map(function(k){
+      var n = items.filter(function(it){ return it.name && it.name.toLowerCase().indexOf(k.toLowerCase()) >= 0; }).length;
+      return {k: k, n: n};
+    }).filter(function(x){ return x.n > 0; }).sort(function(a, b){ return b.n - a.n; }).slice(0, 6).map(function(x){ return x.k; });
+    if (popBox) {
+      popBox.textContent = '';
+      POPULAR.forEach(function(k){
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'popchip';
+        b.textContent = '#' + k;
+        b.addEventListener('click', function(){ usePopular(k); });
+        popBox.appendChild(b);
+      });
+    }
 
     function priceKey(it){ return isMissing(it) ? Infinity : it.price; }
 
@@ -107,6 +174,7 @@
         if (state.tab !== 'all' && srcList(it).indexOf(state.tab) < 0) return false;
         if (state.rocket && !it.rocket) return false;
         if (state.free && !it.free) return false;
+        if (state.band.length && !state.band.some(function(b){ return inBand(it.price, b); })) return false;
         if (tokens.length) {
           var n = it.name.toLowerCase();
           for (var i = 0; i < tokens.length; i++) if (n.indexOf(tokens[i]) < 0) return false;
@@ -117,34 +185,40 @@
         var ap = priceKey(a), bp = priceKey(b);
         if (state.sort === 'asc') return (ap - bp) || ((a.rank || 999) - (b.rank || 999)) || (a.id - b.id);
         if (state.sort === 'desc') return (bp - ap) || ((a.rank || 999) - (b.rank || 999)) || (a.id - b.id);
-        if (state.tab === 'watch') return (kwIdx(a) - kwIdx(b)) || ((a.rank || 999) - (b.rank || 999)) || (ap - bp) || (a.id - b.id);
-        return ((a.rank || 999) - (b.rank || 999)) || ((GROUP[a.g] ? GROUP[a.g].order : 9) - (GROUP[b.g] ? GROUP[b.g].order : 9)) || (ap - bp) || (a.id - b.id);
+        if (state.sort === 'drop') {
+          var ad = dropAmount(a), bd = dropAmount(b);
+          if (bd !== ad) return bd - ad;
+          return ((a.rank || 999) - (b.rank || 999)) || (ap - bp) || (a.id - b.id);
+        }
+        if (state.tab === 'watch') {
+          function kwIdx(it){
+            if (!it.kws || !it.kws.length) return 99;
+            var WATCH_KW = (DEALS.watchlist && DEALS.watchlist.keywords) || [];
+            var best = 99;
+            for (var i = 0; i < it.kws.length; i++) { var j = WATCH_KW.indexOf(it.kws[i]); if (j >= 0 && j < best) best = j; }
+            return best;
+          }
+          return (kwIdx(a) - kwIdx(b)) || ((a.rank || 999) - (b.rank || 999)) || (ap - bp) || (a.id - b.id);
+        }
+        return ((GROUP[a.g] ? GROUP[a.g].order : 9) - (GROUP[b.g] ? GROUP[b.g].order : 9)) || ((a.rank || 999) - (b.rank || 999)) || (ap - bp) || (a.id - b.id);
       });
       return arr;
     }
 
+    /* 배지 최대 2개(배송: 로켓·무료) */
     function makeBadges(container, it){
       container.textContent = '';
-      if (isMissing(it)) {
-        var m = document.createElement('span');
-        m.className = 'bdg miss';
-        m.textContent = '오늘 미노출';
-        container.appendChild(m);
-      }
-      if (it.rocket) {
-        var r = document.createElement('span');
-        r.className = 'bdg rocket';
-        r.textContent = '🚀 로켓배송';
-        container.appendChild(r);
-      }
-      if (it.free) {
-        var f = document.createElement('span');
-        f.className = 'bdg free';
-        f.textContent = '🆓 무료배송';
-        container.appendChild(f);
-      }
-      if (!container.childNodes.length) container.style.display = 'none';
-      else container.style.display = '';
+      var list = [];
+      if (isMissing(it)) list.push({cls:'bdg miss', text:'오늘 미노출'});
+      if (it.rocket) list.push({cls:'bdg rocket', text:'🚀 로켓배송'});
+      if (it.free) list.push({cls:'bdg free', text:'🆓 무료배송'});
+      list.slice(0, 2).forEach(function(b){
+        var el = document.createElement('span');
+        el.className = b.cls;
+        el.textContent = b.text;
+        container.appendChild(el);
+      });
+      container.style.display = list.length ? '' : 'none';
     }
 
     function attachImg(img, box, url, alt){
@@ -165,7 +239,7 @@
       card.type = 'button';
       card.className = 'card' + (miss ? ' is-missing' : '');
       card.setAttribute('data-id', String(it.id));
-      card.setAttribute('aria-label', it.name + ', ' + (miss ? '오늘 미노출' : fmt(it.price) + '원') + '. 상세 보기');
+      card.setAttribute('aria-label', it.name + ', ' + (miss ? '오늘 미노출' : fmt(it.price) + '원') + (it.rank != null ? ', ' + rankLabel(it) : '') + '. 상세 보기');
 
       var thumb = document.createElement('div');
       thumb.className = 'thumb';
@@ -176,8 +250,16 @@
       if (it.rank != null) {
         var rank = document.createElement('span');
         rank.className = 'rank' + (it.rank <= 3 ? ' top' : '');
-        rank.textContent = it.rank + '위';
+        rank.textContent = rankLabel(it);
         thumb.appendChild(rank);
+      }
+      var drop = dropInfo(it);
+      if (drop) {
+        var db = document.createElement('span');
+        db.className = 'dropb';
+        db.textContent = drop.pct >= 1 ? '▼ ' + drop.pct + '%' : '▼ ' + fmt(drop.amount) + '원';
+        db.title = '직전 관측가 ' + fmt(drop.prev) + '원 → 오늘 ' + fmt(drop.cur) + '원';
+        thumb.appendChild(db);
       }
 
       if (miss || it.rocket || it.free) {
@@ -190,21 +272,12 @@
 
       var body = document.createElement('div');
       body.className = 'cbody';
+      var g = primaryGroup(it);
       var cat = document.createElement('span');
-      cat.className = 'ccat ' + it.g;
+      cat.className = 'ccat ' + g;
       cat.textContent = groupLabel(it);
       body.appendChild(cat);
-      if (it.kws && it.kws.length) {
-        var kwRow = document.createElement('div');
-        kwRow.className = 'ckw';
-        it.kws.forEach(function(k){
-          var kb = document.createElement('span');
-          kb.className = 'kwb';
-          kb.textContent = '#' + k;
-          kwRow.appendChild(kb);
-        });
-        body.appendChild(kwRow);
-      }
+
       var nm = document.createElement('span');
       nm.className = 'cname';
       nm.textContent = it.name;
@@ -223,6 +296,15 @@
       pr.appendChild(b);
       if (!miss) pr.appendChild(won);
       body.appendChild(pr);
+
+      var meta = document.createElement('span');
+      meta.className = 'cmeta';
+      var h = histText(it);
+      var hc = document.createElement('span');
+      hc.className = 'hchip ' + h.cls;
+      hc.textContent = h.text;
+      meta.appendChild(hc);
+      body.appendChild(meta);
 
       var priceNote = document.createElement('span');
       priceNote.className = 'cprice-note';
@@ -245,14 +327,14 @@
       sortSel.value = state.sort;
       fRocket.setAttribute('aria-pressed', state.rocket ? 'true' : 'false');
       fFree.setAttribute('aria-pressed', state.free ? 'true' : 'false');
+      bandChips.forEach(function(c){
+        c.setAttribute('aria-pressed', state.band.indexOf(c.getAttribute('data-band')) >= 0 ? 'true' : 'false');
+      });
       tabs.forEach(function(t){
         t.setAttribute('aria-selected', t.getAttribute('data-tab') === state.tab ? 'true' : 'false');
         t.tabIndex = t.getAttribute('data-tab') === state.tab ? 0 : -1;
       });
-      stats.forEach(function(s){
-        s.setAttribute('aria-pressed', s.getAttribute('data-tab') === state.tab ? 'true' : 'false');
-      });
-      resetBtn.hidden = !(state.q || state.rocket || state.free);
+      resetBtn.hidden = !(state.q || state.rocket || state.free || state.band.length || state.sort !== 'rec');
     }
 
     function render(){
@@ -265,11 +347,18 @@
       emptyBox.hidden = view.length !== 0;
       resultEl.innerHTML = '<b>' + fmt(view.length) + '</b>개';
       syncControls();
+      updateToTop();
     }
 
     function setTab(tab){
       if (TABS.indexOf(tab) < 0) return;
       state.tab = tab; saveState(); render();
+    }
+
+    function usePopular(k){
+      state.tab = 'all'; state.q = k; state.rocket = false; state.free = false; state.band = []; state.sort = 'rec';
+      saveState(); render();
+      window.scrollTo({top: 0, behavior: 'smooth'});
     }
 
     tabs.forEach(function(t){
@@ -282,25 +371,42 @@
         next.focus(); setTab(next.getAttribute('data-tab'));
       });
     });
-    stats.forEach(function(s){
-      s.addEventListener('click', function(){ setTab(s.getAttribute('data-tab')); });
-    });
     input.addEventListener('input', function(){ state.q = input.value; saveState(); render(); });
     qclear.addEventListener('click', function(){ state.q = ''; saveState(); render(); input.focus(); });
     sortSel.addEventListener('change', function(){ state.sort = sortSel.value; saveState(); render(); });
     fRocket.addEventListener('click', function(){ state.rocket = !state.rocket; saveState(); render(); });
     fFree.addEventListener('click', function(){ state.free = !state.free; saveState(); render(); });
+    bandChips.forEach(function(c){
+      c.addEventListener('click', function(){
+        var b = c.getAttribute('data-band');
+        var i = state.band.indexOf(b);
+        if (i >= 0) state.band.splice(i, 1); else state.band.push(b);
+        saveState(); render();
+      });
+    });
     resetBtn.addEventListener('click', function(){
-      state.q = ''; state.rocket = false; state.free = false; saveState(); render();
+      state.q = ''; state.rocket = false; state.free = false; state.band = []; state.sort = 'rec';
+      saveState(); render();
     });
     $('#emptyReset').addEventListener('click', function(){
-      state.tab = 'all'; state.q = ''; state.rocket = false; state.free = false; saveState(); render();
+      state.tab = 'all'; state.q = ''; state.rocket = false; state.free = false; state.band = []; state.sort = 'rec';
+      saveState(); render();
+    });
+
+    /* 맨 위로 버튼 */
+    function updateToTop(){
+      if (!toTop) return;
+      toTop.classList.toggle('show', window.scrollY > 420);
+    }
+    window.addEventListener('scroll', updateToTop, {passive: true});
+    if (toTop) toTop.addEventListener('click', function(){
+      window.scrollTo({top: 0, behavior: 'smooth'});
+      try { input.blur(); } catch(e) {}
     });
 
     /* ===== 가격 추이 선 그래프 (실제 수집 이력만) ===== */
     function chartSvg(it){
       var series = (it.series || []).slice();
-      var hist = it.history || {};
       var pts = [];
       series.forEach(function(s, i){
         if (s.price != null) pts.push({i: i, date: s.date, price: s.price});
@@ -308,7 +414,7 @@
       if (!pts.length) {
         return '<p class="chart-empty">아직 기록된 가격이 없어요. 오늘 검색 결과에 없던 상품이라 다음 수집에서 다시 확인합니다.</p>';
       }
-      var W = 360, H = 176, L = 50, R = 352, T = 26, B = 118;
+      var W = 360, H = 150, L = 50, R = 352, T = 22, B = 100;
       var n = series.length;
       var vals = pts.map(function(p){ return p.price; });
       var vmin = Math.min.apply(null, vals), vmax = Math.max.apply(null, vals);
@@ -326,7 +432,6 @@
                 (showLabel ? '<text class="axl" x="' + (L - 6) + '" y="' + (gy[g] + 3).toFixed(1) + '" text-anchor="end">' + fmt(gv) + '</text>' : '');
       }
 
-      // 실제 관측점 사이를 선으로 연결 (미노출 날짜는 끊어 표시)
       var path = '';
       var pen = false;
       for (var i = 0; i < n; i++) {
@@ -337,7 +442,6 @@
         pen = true;
       }
 
-      // x축 날짜 라벨
       var step = n <= 7 ? 1 : Math.ceil(n / 6);
       var xlabels = '';
       for (var k = 0; k < n; k++) {
@@ -345,7 +449,6 @@
         var lbl = series[k].date.slice(5).replace('-', '/');
         xlabels += '<text class="axis-t' + (k === n - 1 ? ' now' : '') + '" x="' + xAt(k).toFixed(1) + '" y="' + (B + 20) + '" text-anchor="middle">' + lbl + '</text>';
       }
-      // 개별 점 + 마지막 관측점 가격 버블
       var dots = '';
       pts.forEach(function(p){
         var cx = xAt(p.i), cy = yAt(p.price);
@@ -358,7 +461,7 @@
       Array.from(label).forEach(function(ch){ tw += ch === '원' ? 10.5 : ch === ',' ? 3.2 : 6.6; });
       var bw = Math.ceil(tw) + 18;
       var bx = Math.max(4, Math.min(W - bw - 4, lx - bw / 2));
-      var by = Math.max(2, ly - 34);
+      var by = Math.max(2, ly - 32);
       var bubble = '<path class="bubble" d="M ' + (lx - 5).toFixed(1) + ' ' + (by + 22).toFixed(1) + ' L ' + lx.toFixed(1) + ' ' + (by + 28).toFixed(1) + ' L ' + (lx + 5).toFixed(1) + ' ' + (by + 22).toFixed(1) + ' Z"></path>' +
         '<rect class="bubble" x="' + bx.toFixed(1) + '" y="' + by.toFixed(1) + '" width="' + bw + '" height="22" rx="7"></rect>' +
         '<text class="bubble-t" x="' + (bx + bw / 2).toFixed(1) + '" y="' + (by + 15.5).toFixed(1) + '" text-anchor="middle">' + label + '</text>';
@@ -378,22 +481,54 @@
     var mCat = $('#mCat'), mName = $('#mName'), mPrice = $('#mPrice'), mWon = $('#mWon');
     var mLink = $('#mLink'), mChart = $('#mChart'), mNote = $('#mNote');
     var mDaypill = $('#mDaypill'), mTrendNote = $('#mTrendNote'), mTrendSub = $('#mTrendSub');
-    var lastFocus = null;
+    var mTrend = $('#mTrend'), mChartToggle = $('#mChartToggle');
+    var lastFocus = null, curItem = null, chartExpanded = false;
+
+    function applyChart(){
+      if (!curItem) return;
+      var obs = (curItem.history && curItem.history.obs) || 0;
+      var enough = obs >= 3;
+      mTrend.classList.toggle('compact', !enough);
+      if (enough) {
+        mChart.hidden = false;
+        mChart.innerHTML = chartSvg(curItem);
+        mChartToggle.hidden = true;
+        mChartToggle.setAttribute('aria-expanded', 'true');
+      } else if (chartExpanded) {
+        mChart.hidden = false;
+        mChart.innerHTML = chartSvg(curItem);
+        mChartToggle.hidden = false;
+        mChartToggle.textContent = '가격 그래프 접기';
+        mChartToggle.setAttribute('aria-expanded', 'true');
+      } else {
+        mChart.hidden = true;
+        mChart.innerHTML = '';
+        mChartToggle.hidden = false;
+        mChartToggle.textContent = '가격 그래프 펼쳐보기';
+        mChartToggle.setAttribute('aria-expanded', 'false');
+      }
+    }
+    mChartToggle.addEventListener('click', function(){
+      chartExpanded = !chartExpanded;
+      applyChart();
+    });
 
     function openModal(id, opener){
       var it = items.filter(function(x){ return x.id === id; })[0];
       if (!it) return;
       lastFocus = opener || document.activeElement;
+      curItem = it;
+      chartExpanded = false;
       var miss = isMissing(it);
       var hist = it.history || {};
+      var obs = hist.obs || 0;
 
       mMedia.classList.remove('noimg');
       mImg.style.display = '';
-      mImg.onerror = function(){ mMedia.classList.add('noimg'); };
       attachImgModal(it);
       if (it.rank != null) {
         mRank.hidden = false;
-        mRank.textContent = it.rank + '위';
+        mRank.textContent = rankLabel(it);
         mRank.className = 'rank' + (it.rank <= 3 ? ' top' : '');
       } else {
         mRank.hidden = true;
@@ -401,8 +536,9 @@
       makeBadges(mBadges, it);
 
       mCat.textContent = '';
+      var g = primaryGroup(it);
       var grp = document.createElement('span');
-      grp.className = 'm-grp ' + it.g;
+      grp.className = 'm-grp ' + g;
       grp.textContent = groupLabel(it);
       mCat.appendChild(grp);
       (it.kws || []).forEach(function(k){
@@ -411,7 +547,7 @@
         kb.textContent = '#' + k;
         mCat.appendChild(kb);
       });
-      var metaTxt = (it.cat ? ' ' + it.cat + ' ·' : '') + (miss ? ' 오늘 워치리스트 검색 결과 없음' : (it.rank != null ? ' 순위 ' + it.rank + '위' : ''));
+      var metaTxt = (it.cat ? ' ' + it.cat : '') + (miss ? ' · 오늘 검색 결과 없음' : (it.rank != null ? ' · ' + rankLabel(it) : ''));
       mCat.appendChild(document.createTextNode(metaTxt));
 
       mName.textContent = it.name;
@@ -419,7 +555,7 @@
         mPrice.textContent = '미노출';
         mPrice.classList.add('is-text');
         if (mWon) mWon.hidden = true;
-        mNote.textContent = '오늘 검색 결과에 없음' + (hist.lastPrice != null ? ' · 마지막 확인가 ' + fmt(hist.lastPrice) + '원' : '');
+        mNote.textContent = '오늘 검색 결과 없음' + (hist.lastPrice != null ? ' · 마지막 확인가 ' + fmt(hist.lastPrice) + '원' : '');
       } else {
         mPrice.textContent = fmt(it.price);
         mPrice.classList.remove('is-text');
@@ -429,20 +565,19 @@
       mLink.href = it.url || '#';
 
       /* 이력 배지·문구: 관측 3회 미만은 살 때 지수 단정 금지 */
-      var obs = hist.obs || 0;
       if (miss) {
         mDaypill.textContent = '오늘 미노출 · 관측 ' + obs + '회';
         mDaypill.className = 'daypill miss';
       } else if (obs >= 3) {
         if (hist.isLowest) {
-          mDaypill.textContent = '최근 ' + obs + '일 관측 중 최저';
+          mDaypill.textContent = '최근 ' + obs + '회 관측 중 최저';
           mDaypill.className = 'daypill low';
         } else {
-          mDaypill.textContent = '최근 ' + obs + '일 관측 최저 ' + fmt(hist.min) + '원';
+          mDaypill.textContent = '관측 ' + obs + '회 · 최저 ' + fmt(hist.min) + '원';
           mDaypill.className = 'daypill';
         }
       } else {
-        mDaypill.textContent = '이력 부족 (' + Math.max(obs, 1) + '일차)';
+        mDaypill.textContent = '가격 이력 수집 중 · ' + Math.max(obs, 1) + '회 관측';
         mDaypill.className = 'daypill';
       }
 
@@ -453,14 +588,13 @@
           var pct = hist.median ? Math.round(diff / hist.median * 100) : 0;
           diffTxt = ' · 중앙값 대비 ' + (diff > 0 ? '+' : '') + pct + '%';
         }
-        mTrendNote.innerHTML = '<b>최근 ' + obs + '일 관측</b> 최저 ' + fmt(hist.min) + '원 · 중앙값 ' + fmt(hist.median) +
-          '원 · 최고 ' + fmt(hist.max) + '원' + esc(diffTxt) + '. 실제 수집된 API 확인가(쿠폰·카드할인 미포함) 기준입니다.';
+        mTrendNote.innerHTML = '<b>최근 ' + obs + '회 관측</b> 최저 ' + fmt(hist.min) + '원 · 중앙값 ' + fmt(hist.median) +
+          '원 · 최고 ' + fmt(hist.max) + '원' + esc(diffTxt) + '. 실제 수집된 가격(쿠폰·카드할인 전) 기준입니다.';
       } else {
-        mTrendNote.innerHTML = '<b>이력이 3회 미만(' + Math.max(obs, 1) + '일차)</b>이라 살 때 지수를 단정하지 않아요. ' +
-          '지금까지 실제로 수집된 가격만 그래프에 그리며, 매일 자동 수집되면 가격 변동 선이 이어집니다.';
+        mTrendNote.innerHTML = '<b>관측 ' + Math.max(obs, 1) + '회 · 이력 3회 미만</b>이라 가격 흐름을 단정하지 않아요. 매일 자동 수집되면 가격 변동이 이어집니다.';
       }
       mTrendSub.textContent = '수집 기준 ' + (DEALS.fetchedLabel || '-') + ' (KST) · 전체 ' + TOTAL_DAYS + '일차 · 관측 ' + obs + '회';
-      mChart.innerHTML = chartSvg(it);
+      applyChart();
 
       overlay.hidden = false;
       document.body.classList.add('modal-open');
