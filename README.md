@@ -1,9 +1,9 @@
 # 오늘의 가전·생활 특가 (coupang-deals)
 
 쿠팡 파트너스 Open API로 매일 아침 자동 수집한 가전·디지털 / 생활용품 / 골드박스 / 워치리스트 특가를 보여주는 정적 웹 페이지입니다.
-GitHub Pages 로 배포되며, GitHub Actions 가 매일 **08:05 KST** (UTC 23:05, 골드박스 07:30 갱신 이후) 데이터를 갱신합니다.
+Vercel 정본으로 배포되며(GitHub Pages 미러도 같은 파일을 서빙), GitHub Actions 가 매일 **08:05 KST** (UTC 23:05, 골드박스 07:30 갱신 이후) 데이터를 갱신합니다.
 
-- 라이브: https://k-boss77.github.io/coupang-deals/
+- 라이브(Vercel, 정본): https://coupang-deals-iota.vercel.app/
 - 저장소: https://github.com/k-boss77/coupang-deals
 - 통계: GA4 속성 `coupang-deals` (측정 ID `G-4LZER8Q63T`, kodingi77@gmail.com 소유)
 
@@ -13,7 +13,8 @@ GitHub Pages 로 배포되며, GitHub Actions 가 매일 **08:05 KST** (UTC 23:0
 
 | 경로 | 설명 |
 | --- | --- |
-| `index.html` | 정적 페이지 (스타일 포함) + GA4 gtag.js 스니펫 |
+| `index.html` | 정적 페이지 (스타일 포함) + GA4 gtag.js 스니펫 + canonical·og:url |
+| `robots.txt` / `sitemap.xml` | SEO 기본 (Vercel 정본 주소 기준) |
 | `app.js` | `data/catalog.json` 을 불러와 탭·검색·로켓/무료배송 필터·가격대 필터·정렬·상세 모달·가격 추이 선 그래프 렌더링 |
 | `data/catalog.json` | 웹앱이 읽는 오늘 데이터 + 상품별 누적 가격 이력 |
 | `data/latest.json` | 오늘 수집 결과 JSON 다운로드 (catalog 와 동일 내용) |
