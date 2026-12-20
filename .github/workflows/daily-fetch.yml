@@ -26,7 +26,10 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Fetch Coupang deals (9 calls) & rebuild data
+      - name: Install Python dependencies (Pillow for 400px WebP thumbnails)
+        run: python3 -m pip install --quiet -r requirements.txt
+
+      - name: Fetch Coupang deals (9 calls), rebuild data & 400px WebP thumbs
         env:
           COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
           COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
