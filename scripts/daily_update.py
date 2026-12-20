@@ -13,6 +13,11 @@
    - 워치리스트에서 이전에 추적하던 상품이 오늘 검색에 없으면 status="미노출", price=null 로 기록
      (다른 상품 가격으로 채우지 않는다)
 4) 누적 이력으로 data/catalog.json · data/latest.json · data/latest.csv 생성
+5) 상품 이미지 400px WebP 썸네일 생성 → data/thumbs/{productId}.webp
+   - catalog 각 item 에 thumb 상대 경로(data/thumbs/....webp)를 넣고 원본 image URL 은 유지
+   - catalog 에 없는 오래된 썸네일은 정리, 이미 받은 썸네일은 manifest 로 건너뜀
+   - Pillow 필요(requirements.txt). 실패한 상품은 thumb 를 비워 프론트가 원본으로 fallback
+   - API 호출 없이 썸네일만 갱신: python3 scripts/daily_update.py --thumbs-only [--force]
 
 환경변수: COUPANG_ACCESS_KEY, COUPANG_SECRET_KEY
   - 키 값은 어떤 로그·파일에도 출력·저장하지 않는다.
@@ -35,6 +40,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -44,6 +50,16 @@ HISTORY_DIR = DATA_DIR / "history"
 
 KST = timezone(timedelta(hours=9))
 WEEKDAYS = ["월", "화", "수", "목", "금", "토", "일"]
+
+THUMB_SIZE = 400
+THUMB_QUALITY = 72
+THUMB_MAX_WORKERS = 8
+THUMB_RETRIES = 3
+THUMB_MIN_BYTES = 300
+THUMB_UA = (
+    "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 "
+    "(KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
+)
 
 DOMAIN = "https://api-gateway.coupang.com"
 API_PREFIX = "/v2/providers/affiliate_open_api/apis/openapi/v1"
@@ -685,6 +701,210 @@ def build_csv(catalog: dict) -> str:
     return buf.getvalue()
 
 
+# ---------------------------------------------------------------------------
+# 4) 400px WebP 썸네일 생성 · 정리
+# ---------------------------------------------------------------------------
+def safe_pid(pid) -> str:
+    """productId 를 안전한 파일명으로. 숫자·영문 외 문자는 제거(비면 해시)."""
+    safe = re.sub(r"[^0-9A-Za-z_-]", "", str(pid or ""))
+    if not safe:
+        safe = hashlib.sha1(str(pid or "").encode("utf-8")).hexdigest()[:16]
+    return safe
+
+
+def thumb_rel(pid) -> str:
+    return f"data/thumbs/{safe_pid(pid)}.webp"
+
+
+def _download_image(url: str) -> bytes:
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": THUMB_UA,
+            # AVIF 는 Pillow 기본 디코더가 없을 수 있어 요청하지 않는다.
+            "Accept": "image/webp,image/png,image/jpeg,image/*;q=0.8,*/*;q=0.1",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=25) as r:
+        ctype = (r.headers.get("Content-Type") or "").lower()
+        data = r.read()
+    if data[:1] == b"<" or (ctype and not ctype.startswith("image/") and "octet-stream" not in ctype):
+        raise ValueError(f"not an image ({ctype or 'unknown'})")
+    return data
+
+
+def _to_webp_bytes(data: bytes) -> bytes:
+    from PIL import Image, ImageOps
+
+    im = Image.open(io.BytesIO(data))
+    im.load()
+    try:
+        im = ImageOps.exif_transpose(im)
+    except Exception:
+        pass
+    if im.mode in ("RGBA", "LA") or (im.mode == "P" and "transparency" in im.info):
+        rgba = im.convert("RGBA")
+        bg = Image.new("RGB", rgba.size, (255, 255, 255))
+        bg.paste(rgba, mask=rgba.split()[-1])
+        im = bg
+    elif im.mode != "RGB":
+        im = im.convert("RGB")
+    im.thumbnail((THUMB_SIZE, THUMB_SIZE), Image.LANCZOS)
+    out = io.BytesIO()
+    im.save(out, "WEBP", quality=THUMB_QUALITY, method=4)
+    return out.getvalue()
+
+
+def _thumb_job(task):
+    """(pid, name, url, dest, force) → (pid, name, bytes|None, status)"""
+    pid, name, url, dest, force = task
+    err = ""
+    for attempt in range(THUMB_RETRIES):
+        try:
+            data = _download_image(url)
+            raw = _to_webp_bytes(data)
+            if len(raw) < THUMB_MIN_BYTES:
+                raise ValueError(f"thumb too small ({len(raw)}B)")
+            tmp = dest.with_name(dest.name + ".tmp")
+            tmp.write_bytes(raw)
+            os.replace(tmp, dest)
+            return pid, name, len(raw), "ok"
+        except Exception as e:  # noqa: BLE001
+            err = f"{type(e).__name__}: {e}"
+            if attempt < THUMB_RETRIES - 1:
+                time.sleep(0.7 * (attempt + 1))
+    return pid, name, None, "ERR " + err
+
+
+def apply_thumbs(catalog: dict, data_dir: Path | None = None, force: bool = False) -> dict:
+    """catalog items 에 400px WebP 썸네일을 만들고 thumb 상대 경로를 채운다.
+
+    - 이미 만든 썸네일이 있고 원본 URL 해시가 같으면 다시 받지 않는다(manifest.json).
+    - 실패한 상품은 thumb 를 넣지 않는다(프론트가 원본 이미지로 fallback).
+    - catalog 에 없는 과거 썸네일·임시 파일은 지운다.
+    """
+    data_dir = data_dir or DATA_DIR
+    thumbs_dir = data_dir / "thumbs"
+    stats = {"total": 0, "ok": 0, "skip": 0, "fail": 0, "removed": 0, "bytes": 0}
+    items = catalog.get("items") or []
+    stats["total"] = len(items)
+    try:
+        import PIL  # noqa: F401
+    except Exception as e:  # noqa: BLE001
+        print(f"[thumb] ERROR Pillow 없음 — 썸네일 생략 ({type(e).__name__}) -> requirements.txt 확인")
+        stats["error"] = "pillow-missing"
+        return stats
+
+    thumbs_dir.mkdir(parents=True, exist_ok=True)
+    manifest_path = thumbs_dir / "manifest.json"
+    old_manifest = {}
+    try:
+        if manifest_path.exists():
+            loaded = json.loads(manifest_path.read_text(encoding="utf-8"))
+            old_manifest = loaded.get("items") or {} if isinstance(loaded, dict) else {}
+    except Exception as e:  # noqa: BLE001
+        print(f"[thumb] manifest 읽기 실패 — 전체 다시 생성 ({type(e).__name__})")
+        old_manifest = {}
+
+    expected = set()
+    new_manifest = {}
+    jobs = []
+    for it in items:
+        pid = it.get("pid")
+        url = str(it.get("image") or "").strip()
+        if not pid or not url:
+            it.pop("thumb", None)
+            continue
+        name = safe_pid(pid)
+        expected.add(name)
+        rel = thumb_rel(pid)
+        src_hash = hashlib.sha1(url.encode("utf-8")).hexdigest()[:16]
+        dest = thumbs_dir / f"{name}.webp"
+        prev = old_manifest.get(name) or {}
+        if (
+            not force
+            and dest.exists()
+            and dest.stat().st_size >= THUMB_MIN_BYTES
+            and prev.get("src") == src_hash
+        ):
+            it["thumb"] = rel
+            new_manifest[name] = {"src": src_hash, "bytes": dest.stat().st_size}
+            stats["skip"] += 1
+            stats["bytes"] += dest.stat().st_size
+        else:
+            it.pop("thumb", None)
+            jobs.append((pid, name, url, dest, force))
+
+    if jobs:
+        workers = max(1, min(THUMB_MAX_WORKERS, len(jobs)))
+        with ThreadPoolExecutor(max_workers=workers) as ex:
+            results = list(ex.map(_thumb_job, jobs))
+        by_pid = {it.get("pid"): it for it in items}
+        for pid, name, size, status in results:
+            it = by_pid.get(pid)
+            if size is not None and it is not None:
+                it["thumb"] = thumb_rel(pid)
+                src_hash = hashlib.sha1(str(it.get("image") or "").encode("utf-8")).hexdigest()[:16]
+                new_manifest[name] = {"src": src_hash, "bytes": size}
+                stats["ok"] += 1
+                stats["bytes"] += size
+            else:
+                stats["fail"] += 1
+                print(f"[thumb] fail {pid}: {status}")
+
+    # catalog 에 없는 과거 썸네일·임시 파일 정리
+    for p in thumbs_dir.iterdir():
+        if not p.is_file():
+            continue
+        if p.name.endswith(".tmp"):
+            try:
+                p.unlink()
+            except OSError:
+                pass
+        elif p.suffix == ".webp" and p.stem not in expected:
+            try:
+                p.unlink()
+                stats["removed"] += 1
+            except OSError:
+                pass
+
+    manifest = {
+        "schema": 1,
+        "size": THUMB_SIZE,
+        "format": "webp",
+        "quality": THUMB_QUALITY,
+        "updatedAt": datetime.now(KST).isoformat(timespec="seconds"),
+        "items": new_manifest,
+    }
+    manifest_path.write_text(
+        json.dumps(manifest, ensure_ascii=False, sort_keys=True, separators=(",", ":")), encoding="utf-8"
+    )
+    print(
+        f"[thumb] total={stats['total']} ok={stats['ok']} skip={stats['skip']} fail={stats['fail']} "
+        f"removed={stats['removed']} bytes={stats['bytes']} avg={(stats['bytes'] // max(1, stats['ok'] + stats['skip']))}B"
+    )
+    return stats
+
+
+def refresh_thumbnails_only(force: bool = False) -> int:
+    """쿠팡 API 재수집 없이 기존 data/catalog.json 기준으로 썸네일만 생성·매핑한다."""
+    catalog_path = DATA_DIR / "catalog.json"
+    if not catalog_path.exists():
+        print("[thumb-only] data/catalog.json 이 없습니다.", file=sys.stderr)
+        return 2
+    catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
+    stats = apply_thumbs(catalog, DATA_DIR, force=force)
+    blob = json.dumps(catalog, ensure_ascii=False, indent=1)
+    (DATA_DIR / "catalog.json").write_text(blob, encoding="utf-8")
+    (DATA_DIR / "latest.json").write_text(blob, encoding="utf-8")
+    with_thumb = sum(1 for it in (catalog.get("items") or []) if it.get("thumb"))
+    print(
+        f"[thumb-only] date={catalog.get('date')} items={len(catalog.get('items') or [])} "
+        f"with_thumb={with_thumb} ok={stats['ok']} skip={stats['skip']} fail={stats['fail']} removed={stats['removed']}"
+    )
+    return 0
+
+
 def write_outputs(data_dir: Path, snapshot: dict):
     """스냅샷을 history 에 저장하고 catalog/latest/csv 를 갱신. catalog 반환."""
     data_dir.mkdir(parents=True, exist_ok=True)
@@ -700,6 +920,11 @@ def write_outputs(data_dir: Path, snapshot: dict):
     hist_path.write_text(json.dumps(snapshot, ensure_ascii=False, indent=1), encoding="utf-8")
 
     catalog = build_catalog(history, snapshot["date"])
+    # 400px WebP 썸네일 생성·정리 + catalog item.thumb 채우기 (실패해도 데이터 저장은 계속)
+    try:
+        apply_thumbs(catalog, data_dir)
+    except Exception as e:  # noqa: BLE001
+        print(f"[thumb] ERROR {type(e).__name__}: {e} — thumb 없이 계속")
     blob = json.dumps(catalog, ensure_ascii=False, indent=1)
     (data_dir / "catalog.json").write_text(blob, encoding="utf-8")
     (data_dir / "latest.json").write_text(blob, encoding="utf-8")
@@ -709,6 +934,10 @@ def write_outputs(data_dir: Path, snapshot: dict):
 
 # ---------------------------------------------------------------------------
 def main() -> int:
+    argv = sys.argv[1:]
+    if "--thumbs-only" in argv:
+        return refresh_thumbnails_only(force="--force" in argv)
+
     access_key = os.environ.get("COUPANG_ACCESS_KEY", "")
     secret_key = os.environ.get("COUPANG_SECRET_KEY", "")
     if not access_key or not secret_key:

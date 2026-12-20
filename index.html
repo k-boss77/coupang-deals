@@ -137,8 +137,13 @@ body.modal-open{overflow:hidden}
 }
 .card:active{transform:scale(.985)}
 .thumb{position:relative;aspect-ratio:1/1;width:100%;background:var(--img-bg);overflow:hidden;flex:0 0 auto}
-.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff}
-.card.is-missing .thumb img{opacity:.6;filter:grayscale(.35)}
+.thumb:not(.loaded):not(.noimg){animation:thumbSkel 1.3s ease-in-out infinite}
+@keyframes thumbSkel{0%,100%{background-color:#F3F6FB}50%{background-color:#E9EEF6}}
+.thumb.loaded{animation:none;background:#fff}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;opacity:0;transition:opacity .25s ease}
+.thumb img.is-loaded{opacity:1}
+.card.is-missing .thumb img{opacity:0}
+.card.is-missing .thumb img.is-loaded{opacity:.6;filter:grayscale(.35)}
 .thumb.noimg::before{content:"🛒";position:absolute;inset:0;display:grid;place-items:center;font-size:34px;opacity:.28}
 .thumb.noimg img{display:none}
 .rank{position:absolute;left:7px;top:7px;z-index:2;display:inline-flex;align-items:center;max-width:calc(100% - 14px);height:21px;padding:0 7px;border-radius:7px;background:rgba(11,31,63,.92);color:#fff;font-size:10px;font-weight:800;letter-spacing:.01em;line-height:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;box-shadow:0 1px 4px rgba(0,0,0,.2)}
@@ -209,6 +214,8 @@ body.modal-open{overflow:hidden}
 @media (prefers-reduced-motion:reduce){
   .sheet{animation:none}
   .card{transition:none}
+  .thumb:not(.loaded):not(.noimg){animation:none}
+  .thumb img{transition:none}
 }
 .m-close{position:absolute;top:10px;right:10px;z-index:6;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.94);color:#0A1B36;font-size:14px;font-weight:700;line-height:1;box-shadow:0 2px 8px rgba(0,0,0,.2)}
 .m-close:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
@@ -397,11 +404,11 @@ function gtag(){ dataLayer.push(arguments); }
 gtag('js', new Date());
 gtag('config', 'G-4LZER8Q63T');
 </script>
-<script src="app.js?v=20261217-3" defer></script>
+<script src="app.js?v=20261220-1" defer></script>
 <!-- 캐시에 남은 이전 app.js 로 화면이 깨지지 않도록 스스로 복구한다(버전 불일치 시 캐시 무력화 재로드) -->
 <script>
 (function(){
-  var V = '20261217-3';
+  var V = '20261220-1';
   function heal(){
     if (window.__CACHEFIX_DONE__) return;
     if (window.__APP_V === V && !window.__DEALS_DOM_MISMATCH__) return;

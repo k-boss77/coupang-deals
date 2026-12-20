@@ -20,7 +20,10 @@ Vercel 정본으로 배포되며(GitHub Pages 미러도 같은 파일을 서빙)
 | `data/latest.json` | 오늘 수집 결과 JSON 다운로드 (catalog 와 동일 내용) |
 | `data/latest.csv` | 오늘 수집 결과 CSV 다운로드 (엑셀 호환 UTF-8 BOM) |
 | `data/history/YYYY-MM-DD.json` | 하루 1개 스냅샷 (자동 수집이 누적) |
-| `scripts/daily_update.py` | 일일 수집·정제·이력 누적·출력 생성 스크립트 |
+| `data/thumbs/{productId}.webp` | 상품 카드용 400px WebP 썸네일 (catalog 모든 item 의 `thumb` 경로, 175장 합계 약 1.4MB) |
+| `data/thumbs/manifest.json` | 썸네일 원본 URL 해시·크기 기록 (변경 없으면 재다운로드 skip) |
+| `scripts/daily_update.py` | 일일 수집·정제·이력 누적·썸네일 생성·출력 생성 스크립트 |
+| `requirements.txt` | 워크플로 의존성 (`Pillow` — 400px WebP 변환용) |
 | `.github/workflows/daily-fetch.yml` | 매일 08:05 KST 자동 실행 + 수동 실행(workflow_dispatch) |
 
 ## 일일 수집 (`scripts/daily_update.py`)
@@ -36,6 +39,13 @@ Vercel 정본으로 배포되며(GitHub Pages 미러도 같은 파일을 서빙)
 - 카테고리 필터, `productId` 중복 제거(`srcs`·`kws` 병합).
 - 이전에 워치리스트로 추적하던 상품이 오늘 검색에 없으면 `status: "미노출"`, `price: null` 로 기록합니다. 다른 상품 가격으로 채우지 않습니다.
 - 환경변수 `COUPANG_ACCESS_KEY`, `COUPANG_SECRET_KEY` 는 GitHub Actions **Repository Secrets** 로 저장하며, 어떤 로그·파일에도 출력하지 않습니다.
+
+## 이미지 썸네일 최적화
+
+- 원본 상품 이미지(평균 300~500KB, 최대 3.5MB)는 그대로 두고, 카드에는 **400px WebP 썸네일**(평균 약 8KB)을 씁니다. `catalog.json` 각 item 에 `thumb`(상대 경로 `data/thumbs/{productId}.webp`)이 추가되며 원본 `image` URL 은 상세 모달·fallback 용으로 유지됩니다.
+- `daily_update.py` 가 매일 수집 후 썸네일을 자동 생성합니다. 원본 URL 해시가 바뀐 상품만 새로 받고, `catalog` 에 없는 과거 썸네일은 지웁니다. 썸네일 생성이 실패한 상품은 `thumb` 없이 저장되어 화면이 원본 이미지로 자동 대체합니다.
+- API 호출 없이 썸네일만 다시 만들기: `python3 scripts/daily_update.py --thumbs-only [--force]`
+- 화면: 첫 화면 상위 12장은 `loading="eager"` + `fetchpriority="high"`, 나머지는 `loading="lazy"` + `decoding="async"`. 로딩 중에는 `.thumb` 스켈레톤(`#F3F6FB` ↔ `#E9EEF6`)이 보이고, 썸네일 실패 시 원본으로 1회 fallback 후 그래도 실패하면 `.noimg` 처리합니다.
 
 ## 화면
 

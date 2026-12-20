@@ -7,7 +7,7 @@
 (function(){
   'use strict';
   /* 빌드 버전 — index.html 의 app.js?v= 쿼리, 자동 복구 스크립트의 V 와 같아야 한다 */
-  var APP_VERSION = '20261217-3';
+  var APP_VERSION = '20261220-1';
   window.__APP_V = APP_VERSION;
   var GROUP = {
     gold:    {label:'골드박스',   order:0},
@@ -20,6 +20,8 @@
   var BANDS = ['under10','10to30','30to100','over100'];
   var KEY = 'coupangDeals.web.v2';
   var PRICE_NOTE = '쿠폰·카드할인 전 확인가';
+  /* 첫 화면에 바로 보이는 상위 카드는 eager + fetchpriority=high, 나머지는 lazy */
+  var EAGER_CARDS = 12;
   var POP_CANDIDATES = ['청소기','가습기','에어프라이어','손난로','전기요','세제'];
 
   var $ = function(s){ return document.querySelector(s); };
@@ -241,19 +243,48 @@
       container.style.display = list.length ? '' : 'none';
     }
 
-    function attachImg(img, box, url, alt){
-      if (!url) { box.classList.add('noimg'); return; }
+    /* 카드 이미지: 400px WebP 썸네일 우선 → 실패 시 원본 image 1회 fallback → 그래도 실패면 .noimg
+     * 로드 완료 전까지 .thumb 스켈레톤이 보이고, load 되면 img.is-loaded 로 페이드인된다. */
+    function attachImg(img, box, it, eager, alt){
+      var thumb = (it && it.thumb) ? it.thumb : '';
+      var orig = (it && it.image) ? it.image : '';
+      var first = thumb || orig;
+      box.classList.remove('loaded', 'noimg');
+      img.classList.remove('is-loaded');
+      if (!first) { box.classList.add('noimg'); return; }
       img.alt = alt || '';
-      img.loading = 'lazy';
       img.decoding = 'async';
-      img.addEventListener('error', function(){
+      if (eager) {
+        img.loading = 'eager';
+        img.setAttribute('fetchpriority', 'high');
+      } else {
+        img.loading = 'lazy';
+        img.removeAttribute('fetchpriority');
+      }
+      var showingThumb = !!thumb;
+      function onLoad(){
+        if (!img.naturalWidth) { onError(); return; }
+        img.classList.add('is-loaded');
+        box.classList.add('loaded');
+      }
+      function onError(){
+        if (showingThumb && orig) {
+          showingThumb = false;
+          img.src = orig;
+          if (img.complete && img.naturalWidth > 0) onLoad();
+          return;
+        }
         box.classList.add('noimg');
+        box.classList.remove('loaded');
         if (img.parentNode) img.parentNode.removeChild(img);
-      });
-      img.src = url;
+      }
+      img.addEventListener('load', onLoad);
+      img.addEventListener('error', onError);
+      img.src = first;
+      if (img.complete && img.naturalWidth > 0) onLoad();
     }
 
-    function makeCard(it){
+    function makeCard(it, eager){
       var miss = isMissing(it);
       var card = document.createElement('button');
       card.type = 'button';
@@ -264,7 +295,7 @@
       var thumb = document.createElement('div');
       thumb.className = 'thumb';
       var img = document.createElement('img');
-      attachImg(img, thumb, it.image, '');
+      attachImg(img, thumb, it, eager, '');
       thumb.appendChild(img);
 
       var rl = rankLabel(it);
@@ -376,7 +407,7 @@
       if (!grid || !emptyBox || !resultEl) { window.__DEALS_DOM_MISMATCH__ = true; return; }
       var view = getView();
       var frag = document.createDocumentFragment();
-      view.forEach(function(it){ frag.appendChild(makeCard(it)); });
+      view.forEach(function(it, i){ frag.appendChild(makeCard(it, i < EAGER_CARDS)); });
       grid.textContent = '';
       grid.appendChild(frag);
       grid.hidden = view.length === 0;
@@ -642,10 +673,19 @@
     }
 
     function attachImgModal(it){
-      mImg.onerror = function(){ mMedia.classList.add('noimg'); };
-      if (!it.image) { mMedia.classList.add('noimg'); return; }
+      /* 상세 모달은 고화질 원본 image 사용, 실패 시에만 썸네일로 fallback */
+      mImg.onerror = function(){
+        if (it.thumb && mImg.getAttribute('data-fallback') !== '1') {
+          mImg.setAttribute('data-fallback', '1');
+          mImg.src = it.thumb;
+          return;
+        }
+        mMedia.classList.add('noimg');
+      };
+      mImg.removeAttribute('data-fallback');
+      if (!it.image && !it.thumb) { mMedia.classList.add('noimg'); return; }
       mImg.alt = it.name;
-      mImg.src = it.image;
+      mImg.src = it.image || it.thumb;
     }
 
     function closeModal(){
