@@ -1,0 +1,3335 @@
+{
+ "schema": 1,
+ "date": "2026-12-24",
+ "fetched_at": "2026-12-24T08:29:22+09:00",
+ "fetched_label": "2026-12-24 08:29",
+ "edition": "2026.12.24 (목)",
+ "source": "coupang partners open api",
+ "price_note": "API 확인가 (쿠폰·카드할인 미포함)",
+ "counts": {
+  "all": 160,
+  "gold": 8,
+  "digital": 86,
+  "living": 15,
+  "watch": 70,
+  "watch_missing": 19
+ },
+ "filtered": {
+  "raw_rows": 271,
+  "base_raw_rows": 212,
+  "watch_raw_rows": 59,
+  "after_category_filter": 184,
+  "duplicates_removed": 24
+ },
+ "watchlist": {
+  "fetched_at": "2026-12-24T08:29:22+09:00",
+  "fetched_label": "2026-12-24 08:29",
+  "keywords": [
+   "한일의료기 탄소 전기요",
+   "넥소버 가습기",
+   "애니클리어 HOT3",
+   "비브르 V25000",
+   "아이룸 차이슨",
+   "리빙웰 에어프라이어"
+  ],
+  "limit": 10,
+  "per_keyword": {
+   "한일의료기 탄소 전기요": {
+    "raw": 10,
+    "kept": 10,
+    "filtered": 0,
+    "ok": true
+   },
+   "넥소버 가습기": {
+    "raw": 9,
+    "kept": 9,
+    "filtered": 0,
+    "ok": true
+   },
+   "애니클리어 HOT3": {
+    "raw": 10,
+    "kept": 10,
+    "filtered": 0,
+    "ok": true
+   },
+   "비브르 V25000": {
+    "raw": 10,
+    "kept": 10,
+    "filtered": 0,
+    "ok": true
+   },
+   "아이룸 차이슨": {
+    "raw": 10,
+    "kept": 10,
+    "filtered": 0,
+    "ok": true
+   },
+   "리빙웰 에어프라이어": {
+    "raw": 10,
+    "kept": 10,
+    "filtered": 0,
+    "ok": true
+   }
+  },
+  "successful_keywords": [
+   "한일의료기 탄소 전기요",
+   "넥소버 가습기",
+   "애니클리어 HOT3",
+   "비브르 V25000",
+   "아이룸 차이슨",
+   "리빙웰 에어프라이어"
+  ],
+  "raw_rows": 59,
+  "after_filter": 59,
+  "filtered_out": 0,
+  "unique_pids": 51,
+  "overlap_with_base": 0,
+  "new_from_watch": 51,
+  "watch_items_in_app": 51
+ },
+ "watch_missing": [
+  "9079344777",
+  "9096338284",
+  "9726218691",
+  "9730488696",
+  "9304849478",
+  "9837097393",
+  "9837085445",
+  "8051175994",
+  "9811829000",
+  "9222878452",
+  "9719516424",
+  "9844375809",
+  "9693402384",
+  "9200047710",
+  "6714336320",
+  "9806378521",
+  "9801959597",
+  "8096711315",
+  "9072668572"
+ ],
+ "items": [
+  {
+   "pid": "9024163013",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "Apple 2025 에어팟 프로 3 USB-C 블루투스 이어폰",
+   "price": 314330,
+   "image": "https://img4c.coupangcdn.com/image/retail/images/13880464300917-2f4f4e1b-9bb7-4b73-ba97-0ea444b9e2d9.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9024163013&itemId=26462308675&vendorItemId=93437588392&traceid=V0-113-848acafd9e852dbc&pt=0&slot=1",
+   "cat": "가전디지털",
+   "rank": 1,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8300107736",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "Apple USB-C 커넥터 EarPods",
+   "price": 27720,
+   "image": "https://img1a.coupangcdn.com/image/1025_amir_coupang_oct_80k/f4ad/0b8783dc665eaa6b7088efd8152d14d08f51878a3a5bb80b1eb67a60a775.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8300107736&itemId=25246423475&vendorItemId=90965273088&traceid=V0-113-6d3bd893a0f3e865&pt=0&slot=2",
+   "cat": "가전디지털",
+   "rank": 2,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "4947594003",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "필립스 보풀제거기",
+   "price": 13900,
+   "image": "https://image6.coupangcdn.com/image/retail/images/489027555375394-c847365d-ce52-429b-8d27-e734d1a55990.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=4947594003&itemId=6529631478&vendorItemId=91289787989&traceid=V0-113-4d1a6a1e2c6408dd&pt=0&slot=4",
+   "cat": "가전디지털",
+   "rank": 4,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "6011227725",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "로지텍 G102IC 2세대 LIGHTSYNC 게이밍 유선마우스",
+   "price": 23100,
+   "image": "https://img1a.coupangcdn.com/image/1025_amir_coupang_oct_80k/243b/566c5e1c6edc04f8a07a96374c7d03275399cb239fbdc3201a3677c73562.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=6011227725&itemId=19848126302&vendorItemId=70778258892&traceid=V0-113-38d0e1f44bf0cf88&pt=0&slot=5",
+   "cat": "가전디지털",
+   "rank": 5,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9506325370",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "맥스틸 25W GaN 2포트 PD PPS 초고속 충전기 C타입 USB 멀티 어댑터",
+   "price": 4900,
+   "image": "https://img1a.coupangcdn.com/image/retail/images/2026/05/06/10/3/925c3cb7-84e7-4669-afe7-f28456cf98bf.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9506325370&itemId=28325572495&vendorItemId=95375952128&traceid=V0-113-cb89503691f99db1&pt=0&slot=6",
+   "cat": "가전디지털",
+   "rank": 6,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9682171979",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "브리타 정수기 필터 막스트라 프로 퓨어 퍼포먼스 3p",
+   "price": 21200,
+   "image": "https://image8.coupangcdn.com/image/retail/images/9591836727990-8c6324b4-4e94-4942-a4ea-e2374e1a1289.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9682171979&itemId=23756832465&vendorItemId=90781295338&traceid=V0-113-cf60c26154a52b84&pt=0&slot=7",
+   "cat": "가전디지털",
+   "rank": 7,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "7925483056",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "팬톤 PD 22.5W 고속충전 대용량 케이블 일체형 보조배터리 10000mAh",
+   "price": 18900,
+   "image": "https://image9.coupangcdn.com/image/vendor_inventory/a1b0/57d9ec7e0337e5bae389aa591edf5a09c8e556b738cefc533de6331a960e.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=7925483056&itemId=21787007376&vendorItemId=88835705816&traceid=V0-113-f89728f61fd6871b&pt=0&slot=8",
+   "cat": "가전디지털",
+   "rank": 8,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8803472212",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "아이리버 C타입-C타입 패브릭 초고속 충전 데이터 케이블 60W",
+   "price": 5020,
+   "image": "https://image3.coupangcdn.com/image/retail/images/1185484732024517-f2792875-d5b9-46bc-bc3f-9899ec568ce6.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8803472212&itemId=25636725400&vendorItemId=92626790654&traceid=V0-113-4e0e1cdf04169745&pt=0&slot=9",
+   "cat": "가전디지털",
+   "rank": 9,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "6784715012",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "쿠쿠 전자레인지 다이얼식 20L",
+   "price": 54560,
+   "image": "https://image4.coupangcdn.com/image/retail/images/1739905866850695-52c0e620-29f6-47c8-9f08-66f8f62b67e7.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=6784715012&itemId=15967393537&vendorItemId=5493101444&traceid=V0-113-70e181a43b411328&pt=0&slot=10",
+   "cat": "가전디지털",
+   "rank": 10,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "54610901",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "키친아트 솔리드 전기주전자",
+   "price": 9900,
+   "image": "https://image5.coupangcdn.com/image/retail/images/879141756526888-61bbb606-8352-4a23-b2b0-2e4980984f62.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=54610901&itemId=190569020&vendorItemId=3452026171&traceid=V0-113-dde80951f4b65c5c&pt=0&slot=11",
+   "cat": "가전디지털",
+   "rank": 11,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "1796918840",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "로지텍 무선마우스",
+   "price": 10750,
+   "image": "https://image9.coupangcdn.com/image/retail/images/492991105074972-4a1d435b-b30b-4282-9d76-aaf033d90cb6.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=1796918840&itemId=3057049578&vendorItemId=3466219990&traceid=V0-113-dbeb72b25164ca2a&pt=0&slot=12",
+   "cat": "가전디지털",
+   "rank": 12,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8729115745",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "유닉스 세라믹 판고데기",
+   "price": 24900,
+   "image": "https://image12.coupangcdn.com/image/retail/images/3119329271198321-48837eec-1d55-42ff-b5b1-58bf6a3ac38a.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8729115745&itemId=25361584612&vendorItemId=3089081003&traceid=V0-113-c054456fc302c5b1&pt=0&slot=13",
+   "cat": "가전디지털",
+   "rank": 13,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "7415163807",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "신지모루 오피디 25W GaN 듀얼포트 PPS 초고속 PD 충전기",
+   "price": 8980,
+   "image": "https://image2.coupangcdn.com/image/retail/images/11932041733418-2d422f73-d65a-4fd6-9346-67f88b350a6b.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=7415163807&itemId=19222022188&vendorItemId=86338760049&traceid=V0-113-693c11efc2bbce39&pt=0&slot=14",
+   "cat": "가전디지털",
+   "rank": 14,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "5732864713",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "에코파워탭 순동 고용량 16A 개별스위치 멀티탭 4구 CSG-40415 + 안전커버",
+   "price": 14200,
+   "image": "https://image9.coupangcdn.com/image/retail/images/47737524173820-f9d32e92-15cb-4def-9df2-ab51c85ccd88.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=5732864713&itemId=23626836611&vendorItemId=90652355481&traceid=V0-113-47c37fb8f7ceb8af&pt=0&slot=15",
+   "cat": "생활용품",
+   "rank": 15,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9150828084",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "HanilMedical 탄소열선 고급 전기요 HL-D205(25)",
+   "price": 24900,
+   "image": "https://image12.coupangcdn.com/image/vendor_inventory/8763/ce7500950a2aeb406682772ae23e468842d3e37373ba4adc6ceb527044b2.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9150828084&itemId=23742814865&vendorItemId=70964612101&traceid=V0-113-f97adfce32a80899&pt=0&slot=16",
+   "cat": "가전디지털",
+   "rank": 16,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8412528497",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "지파워 초고속 가정용 충전기 PD25W USB C + 케이블",
+   "price": 12900,
+   "image": "https://img2a.coupangcdn.com/image/retail/images/64790272276216-efc75e54-5b82-443e-a7c2-8176e9329575.png",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8412528497&itemId=27585914597&vendorItemId=91340765364&traceid=V0-113-ed33d597ead95ac8&pt=0&slot=17",
+   "cat": "가전디지털",
+   "rank": 17,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "1628630781",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "홈플래닛 퀄컴 공식인증 QC3.0 18W고속충전기 + 타입C케이블 1.2m 세트",
+   "price": 6490,
+   "image": "https://image9.coupangcdn.com/image/retail/images/249601546836886-cc62fd26-1e09-4454-8780-ffe4880e6b10.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=1628630781&itemId=2778296479&vendorItemId=89645323681&traceid=V0-113-e16801aaf71b1d25&pt=0&slot=18",
+   "cat": "가전디지털",
+   "rank": 18,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8915242678",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "셀루미 메가 스틱 올인원 스마트폰 셀카봉 삼각대 171.7cm",
+   "price": 12900,
+   "image": "https://image1.coupangcdn.com/image/retail/images/2025/07/14/10/0/c57c920c-05a3-47d1-b59c-0b0977a8856f.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8915242678&itemId=26046876968&vendorItemId=93028357799&traceid=V0-113-32aa3336abf6cce1&pt=0&slot=19",
+   "cat": "가전디지털",
+   "rank": 19,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8921579137",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "하이플러스 스마트 하이패스 자동 충전카드",
+   "price": 6000,
+   "image": "https://image6.coupangcdn.com/image/retail/images/2025/07/16/15/6/6b5fcafc-69ea-4111-8aa2-7f84234a2d64.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8921579137&itemId=26071203379&vendorItemId=93052262472&traceid=V0-113-06b5cada8851e9e5&pt=0&slot=20",
+   "cat": "자동차용품",
+   "rank": 20,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8554238867",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "Apple 정품 전원 어댑터 20W USB C",
+   "price": 21060,
+   "image": "https://image12.coupangcdn.com/image/1025_amir_coupang_oct_80k/337c/6f9e8514fcfd9526e0eabab41c0ae0a2fa18aff939c9b55904b8805717dc.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8554238867&itemId=3892998437&vendorItemId=88946948908&traceid=V0-113-8928c09ffaab5c3f&pt=0&slot=21",
+   "cat": "가전디지털",
+   "rank": 21,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "6773488903",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "포첸 2단 쿼츠 히터",
+   "price": 10900,
+   "image": "https://img5c.coupangcdn.com/image/retail/images/83881685317969-f3aa9953-00e9-4ab7-a67b-b82235373412.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=6773488903&itemId=15910179776&vendorItemId=83117757463&traceid=V0-113-109745b5a22c3085&pt=0&slot=23",
+   "cat": "가전디지털",
+   "rank": 23,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "324788226",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "홈플래닛 초음파 가습기 4L",
+   "price": 23690,
+   "image": "https://img5a.coupangcdn.com/image/retail/images/26159416953419-37907c07-742f-4851-af1e-1d2a176b996f.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=324788226&itemId=3801974770&vendorItemId=86953840553&traceid=V0-113-3edcd694e7edecd4&pt=0&slot=24",
+   "cat": "가전디지털",
+   "rank": 24,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8082654809",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "KONLI 노이즈 캔슬링 커널형 무선 블루투스 이어폰  방수",
+   "price": 15900,
+   "image": "https://img5a.coupangcdn.com/image/vendor_inventory/8428/fde3b7380c684a8e88b510ec5d1faf654ecea2ed3cd06db342b025852d3f.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8082654809&itemId=28798747378&vendorItemId=96463474836&traceid=V0-113-ccaa071f34b54039&pt=0&slot=25",
+   "cat": "가전디지털",
+   "rank": 25,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8989759590",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "홈플래닛 패브릭 고속충전케이블 C타입",
+   "price": 3690,
+   "image": "https://img4a.coupangcdn.com/image/retail/images/275241617314640-7b3e84b8-e5bd-46c6-a3bb-e025f78868fd.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8989759590&itemId=26331343093&vendorItemId=93308600079&traceid=V0-113-47345bb1d46cbad4&pt=0&slot=26",
+   "cat": "가전디지털",
+   "rank": 26,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8106270209",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "Apple 애플펜슬 프로",
+   "price": 168130,
+   "image": "https://image10.coupangcdn.com/image/vendor_inventory/7a65/fa897b1f927e6742d8a68adcab59725aa439f07836f2be9dc113ca5ab332.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8106270209&itemId=22947179438&vendorItemId=89981484435&traceid=V0-113-ba85b1c9289d1f3f&pt=0&slot=28",
+   "cat": "가전디지털",
+   "rank": 28,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9157959912",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "신지모루 단선 방지 C타입-C타입 L자형 앵글 우븐 패브릭 100W PD 초고속 충전 케이블",
+   "price": 5330,
+   "image": "https://img3a.coupangcdn.com/image/retail/images/141947217610434-228175e7-bd0e-43a3-ac2b-ad2ba6c16645.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9157959912&itemId=26973149470&vendorItemId=93942031820&traceid=V0-113-bd7c772461003895&pt=0&slot=29",
+   "cat": "가전디지털",
+   "rank": 29,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "2119214381",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "누아트 태블릿 스마트폰 침대 자바라 거치대",
+   "price": 9900,
+   "image": "https://image9.coupangcdn.com/image/retail/images/872400531236710-87097b49-8d46-47c2-a845-a49568d8f20c.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=2119214381&itemId=3597747774&vendorItemId=71583470455&traceid=V0-113-850a2b31c09b3d80&pt=0&slot=30",
+   "cat": "가전디지털",
+   "rank": 30,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9427713974",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "디에스가추몰 충전식 무선 멀티 핸디 청소기 강력 흡입 초경량 진공청소기",
+   "price": 16690,
+   "image": "https://image5.coupangcdn.com/image/vendor_inventory/650b/79ec61ae07b1646a354e91f38d68f2c0e30750b54f1e79d6002d0840c05d.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9427713974&itemId=28026946675&vendorItemId=96334054374&traceid=V0-113-9f4d45253e4894f3&pt=0&slot=31",
+   "cat": "가전디지털",
+   "rank": 31,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8584993909",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "블라우풍트 전문가용 6step 풍속조절 초고출력 헤어드라이기 2400W",
+   "price": 19800,
+   "image": "https://img3c.coupangcdn.com/image/retail/images/2025/02/06/16/9/1580b999-d6d1-45d3-bbda-79c37731c2ad.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8584993909&itemId=24887322820&vendorItemId=91894001767&traceid=V0-113-2494ed5ca6d6469b&pt=0&slot=32",
+   "cat": "가전디지털",
+   "rank": 32,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8166693868",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "키친아트 에그찜기",
+   "price": 7900,
+   "image": "https://image3.coupangcdn.com/image/retail/images/1245089662499397-0596a34e-4427-4481-82d7-770d90b16801.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8166693868&itemId=23305465171&vendorItemId=90543283230&traceid=V0-113-2cc8249f8c72fe70&pt=0&slot=33",
+   "cat": "가전디지털",
+   "rank": 33,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9718465477",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "[27년형 당일발송] 한일의료기 전자파 안심 탄소매트 세탁가능",
+   "price": 54900,
+   "image": "https://img2a.coupangcdn.com/image/vendor_inventory/b8c4/98f50fa40759853e721dc0768c2b4ae490ab1a27e6a39ec03089a599261c.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9718465477&itemId=29081902021&vendorItemId=96007684791&traceid=V0-113-e5f1a5bd516eed76&pt=0&slot=34",
+   "cat": "가전디지털",
+   "rank": 34,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8409565251",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "프리라벨 무선 차량용 진공 청소기 에어건",
+   "price": 26900,
+   "image": "https://image6.coupangcdn.com/image/retail/images/157766023839664-314b0d8b-eb9c-4fa1-8e5b-800285aba369.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8409565251&itemId=29207297589&vendorItemId=91330020770&traceid=V0-113-0d640019a5101fe5&pt=0&slot=35",
+   "cat": "가전디지털",
+   "rank": 35,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8602654934",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "아이리버 aux 스테레오 유선 이어폰 커널형 3.5mm",
+   "price": 7900,
+   "image": "https://static.coupangcdn.com/image/retail/images/2025/02/21/14/6/b5d28929-5639-41e4-aed9-9afc5bc316ee.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8602654934&itemId=24944896878&vendorItemId=91980127301&traceid=V0-113-cef1a24c3259468a&pt=0&slot=36",
+   "cat": "가전디지털",
+   "rank": 36,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "2068932759",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "필립스 3000 시리즈 무선 전기 주전자",
+   "price": 23710,
+   "image": "https://image1.coupangcdn.com/image/1025_amir_coupang_oct_80k/7ee2/189c2a945b4cf40229b71a9b0fad53a8e1b874a7548600a6ab13664002ce.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=2068932759&itemId=3515436046&vendorItemId=71501561600&traceid=V0-113-4e57f5c60cc75e80&pt=0&slot=37",
+   "cat": "가전디지털",
+   "rank": 37,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "7704899476",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "홈플래닛 C타입 USB 3.0 멀티 카드리더기 MSD/SD",
+   "price": 8400,
+   "image": "https://img4a.coupangcdn.com/image/1025_amir_coupang_oct_80k/d240/63a82ce6df39b33f34975cc0a882128cf60267181fd42b125b81256ca590.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=7704899476&itemId=20638671877&vendorItemId=87712313972&traceid=V0-113-a3c90ab953d744a4&pt=0&slot=38",
+   "cat": "가전디지털",
+   "rank": 38,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9734718643",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "[27년형 신상품] 한일의료기 탄소열선 프리미엄 전기요 그레이 민들레 더블 2인용,싱글 1인용",
+   "price": 35890,
+   "image": "https://img3c.coupangcdn.com/image/vendor_inventory/7af3/411ee018fa8fe0a4b88a21827ad3a27402959d6e8d033b5464be36c7a084.png",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9734718643&itemId=29132418041&vendorItemId=96056382701&traceid=V0-113-9af64ac55af7486d&pt=0&slot=39",
+   "cat": "가전디지털",
+   "rank": 39,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9787233990",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "키친아트 노바 전기포트 1.8L",
+   "price": 9100,
+   "image": "https://img5c.coupangcdn.com/image/retail/images/2026/10/22/15/1/75074e50-4400-4b9e-83b2-071b6d7a5780.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9787233990&itemId=29303562475&vendorItemId=96219048059&traceid=V0-113-9e82315e468ec527&pt=0&slot=40",
+   "cat": "가전디지털",
+   "rank": 40,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "141088383",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "신지모루 USB-C 타입 더치 패브릭 케이블",
+   "price": 5630,
+   "image": "https://image14.coupangcdn.com/image/retail/images/866592493610243-d5616421-69a4-48e5-a2f0-924a4f203e89.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=141088383&itemId=17321560995&vendorItemId=4007596558&traceid=V0-113-2bc1427d78188032&pt=0&slot=41",
+   "cat": "가전디지털",
+   "rank": 41,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8989460734",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "요이치 USB 3.0 A타입 to C타입 플로우 C2 OTG 변환 젠더",
+   "price": 3750,
+   "image": "https://img2a.coupangcdn.com/image/vendor_inventory/9a7d/788164dec055406e4612bc9d4eafe3b90d416aada808a449337077142fde.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8989460734&itemId=26330950434&vendorItemId=93308217511&traceid=V0-113-922390da8e25808d&pt=0&slot=43",
+   "cat": "가전디지털",
+   "rank": 43,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "5748928547",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "머큐시스 300Mbps WiFi 공유기",
+   "price": 12900,
+   "image": "https://img3c.coupangcdn.com/image/retail/images/2493434602407-9958a377-d3d9-4e22-b468-51e6f1f5f452.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=5748928547&itemId=9701511776&vendorItemId=76985415854&traceid=V0-113-258a16b73b0961b8&pt=0&slot=44",
+   "cat": "가전디지털",
+   "rank": 44,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9643530810",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "샌디스크 울트라 마이크로SD SDSQUNS-128G",
+   "price": 27300,
+   "image": "https://img4a.coupangcdn.com/image/vendor_inventory/7eb7/9342c36024600c6e1ee5a8f98a52eee4672e5e97f4cc0068968d9c55adbd.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9643530810&itemId=18142748422&vendorItemId=91885468226&traceid=V0-113-48ccf84b44814173&pt=0&slot=45",
+   "cat": "가전디지털",
+   "rank": 45,
+   "rocket": false,
+   "free": true,
+   "status": "ok"
+  },
+  {
+   "pid": "8498887873",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "필립스 무선 ENC노이즈캔슬링 블루투스 이어폰",
+   "price": 18800,
+   "image": "https://image2.coupangcdn.com/image/vendor_inventory/f39b/d95e3c4b7abd45339f82293e8360e23050160d3ebee6ef5723b9b552f293.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8498887873&itemId=24600675528&vendorItemId=91612183770&traceid=V0-113-53ee2dd24dc6f077&pt=0&slot=46",
+   "cat": "가전디지털",
+   "rank": 46,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9129492119",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "신지모루 USB 전압 전력보호 5V 1A 핸드폰 충전기 어댑터",
+   "price": 5000,
+   "image": "https://image2.coupangcdn.com/image/retail/images/95788875343091-42365d6f-de49-474c-b025-cfdd56bfae0b.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9129492119&itemId=26861431529&vendorItemId=93831107814&traceid=V0-113-05d6f292059849e4&pt=0&slot=47",
+   "cat": "가전디지털",
+   "rank": 47,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9048273600",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "Apple 60W USB-C 충전 케이블",
+   "price": 18900,
+   "image": "https://image8.coupangcdn.com/image/1025_amir_coupang_oct_80k/48c0/e9e3b521a5421706c29b776544b445822d155a7e506a7ceabe021e537f8b.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9048273600&itemId=26434244331&vendorItemId=90965273142&traceid=V0-113-067af63fec292116&pt=0&slot=48",
+   "cat": "가전디지털",
+   "rank": 48,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8780264811",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "써마드 PLX 발 마사지기 Thermard PLX",
+   "price": 139650,
+   "image": "https://image10.coupangcdn.com/image/vendor_inventory/cebb/66eddb21475c3798c23a6092aedf7e23b0af063e4872f1e95a2259f7415c.png",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8780264811&itemId=25546821454&vendorItemId=93894162211&traceid=V0-113-56cc4558526d2ed3&pt=0&slot=49",
+   "cat": "가전디지털",
+   "rank": 49,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "7295558262",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "로지텍 리프트 버티컬 인체공학 무선 블루투스 마우스 LIFT VERTICAL",
+   "price": 61930,
+   "image": "https://image15.coupangcdn.com/image/retail/images/1881409512634153-419bab29-3166-4a9a-9484-6a0849f324ef.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=7295558262&itemId=20340965740&vendorItemId=86330525952&traceid=V0-113-d77ec1f97d1ba8c1&pt=0&slot=51",
+   "cat": "가전디지털",
+   "rank": 51,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9016163957",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "어반어스 60W C to C 초고속 충전 케이블",
+   "price": 5500,
+   "image": "https://image4.coupangcdn.com/image/retail/images/17425512804082-dcc7ee11-d0a3-41b9-93c1-9a0394e87cc0.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9016163957&itemId=26432620627&vendorItemId=93408370507&traceid=V0-113-17f80087740299a2&pt=0&slot=52",
+   "cat": "가전디지털",
+   "rank": 52,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9033913144",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "이지드로잉 어린이 저온 무선 3D펜 쓰리디펜 필라멘트",
+   "price": 66800,
+   "image": "https://img2c.coupangcdn.com/image/vendor_inventory/50c7/07a99ab2e2985563c8ec644a53c09caa49df945832cc22e770e8a999df16.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9033913144&itemId=26500374624&vendorItemId=91554404471&traceid=V0-113-b9782d13a2c4ea26&pt=0&slot=53",
+   "cat": "가전디지털",
+   "rank": 53,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8394671274",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "Hanil 온열 찜질기 블랙 레귤러 HP-3560B",
+   "price": 38900,
+   "image": "https://image15.coupangcdn.com/image/retail/images/2024/06/05/9/2/c0a66b6d-2e84-49f0-bfbe-3f011a43e031.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8394671274&itemId=20698135670&vendorItemId=90199798269&traceid=V0-113-11fcbea058d9c3f1&pt=0&slot=54",
+   "cat": "가전디지털",
+   "rank": 54,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "7246392402",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "코드웨이 CAT.8 랜선 초고속 인터넷 랜케이블",
+   "price": 8730,
+   "image": "https://image15.coupangcdn.com/image/retail/images/2023/08/15/11/3/a24f71d0-46ea-45cb-8924-0f4d855cf446.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=7246392402&itemId=18422914659&vendorItemId=86882438347&traceid=V0-113-ec22ddce0940e217&pt=0&slot=55",
+   "cat": "가전디지털",
+   "rank": 55,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8906928222",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "에이티케이 블루투스 게이밍 유무선 마우스 VXE R1 SE+",
+   "price": 25900,
+   "image": "https://image13.coupangcdn.com/image/retail/images/2025/08/12/15/6/2363f0d5-9d37-45af-89df-066af230328c.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8906928222&itemId=26312288038&vendorItemId=93289813319&traceid=V0-113-0716ed97de513313&pt=0&slot=56",
+   "cat": "가전디지털",
+   "rank": 56,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9729220370",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "Apple 2026 애플워치 SE3 알루미늄 케이스",
+   "price": 318990,
+   "image": "https://image3.coupangcdn.com/image/retail/images/2026/09/10/5/3/cd1aebdf-b9a8-47e1-9ce0-518afad3f4b7.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9729220370&itemId=29114651316&vendorItemId=96039240834&traceid=V0-113-497ed9b2b1e9d36e&pt=0&slot=57",
+   "cat": "가전디지털",
+   "rank": 57,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "7900401137",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "신지모루 단선 방지 알루미늄 쉴드 로프 C타입 고속충전 케이블",
+   "price": 8900,
+   "image": "https://image7.coupangcdn.com/image/retail/images/11681876204767-351247dd-d319-4c46-a4de-da7d19775978.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=7900401137&itemId=926533004&vendorItemId=5302365600&traceid=V0-113-c1147fc604802442&pt=0&slot=58",
+   "cat": "가전디지털",
+   "rank": 58,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "7561456762",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "삼정 국산 AC 1.5SQ 전원케이블 파워코드",
+   "price": 8900,
+   "image": "https://image15.coupangcdn.com/image/vendor_inventory/d370/bb4fe136f6c493b58fe6160228625f61489ff2c3070bcaf9d4ea1cc5c6f6.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=7561456762&itemId=24758773140&vendorItemId=88253626805&traceid=V0-113-cd0c3428fb96516f&pt=0&slot=59",
+   "cat": "가전디지털",
+   "rank": 59,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "237746555",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "유닉스 1700W 접이식 헤어 드라이어",
+   "price": 25900,
+   "image": "https://image5.coupangcdn.com/image/vendor_inventory/8a05/5f9ab40effa24df787eed0ead9dbe621f2e8f8bb0c15362c9856e35559f2.png",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=237746555&itemId=753265132&vendorItemId=86006266908&traceid=V0-113-6423d4520a3762f0&pt=0&slot=60",
+   "cat": "가전디지털",
+   "rank": 60,
+   "rocket": false,
+   "free": true,
+   "status": "ok"
+  },
+  {
+   "pid": "7772316248",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "신지모루 O PD 65W GaN 3포트 초고속 접지 충전기",
+   "price": 22900,
+   "image": "https://image1.coupangcdn.com/image/retail/images/611405215639611-5842002a-d09b-4f2e-88d8-bacaf28d59b5.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=7772316248&itemId=20986227057&vendorItemId=88050694887&traceid=V0-113-0de31ba3c3679234&pt=0&slot=61",
+   "cat": "가전디지털",
+   "rank": 61,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "5047898639",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "홈플래닛 25W PPS PD 3.0 초고속 충전기 + CtoC 케이블 1.2m",
+   "price": 7000,
+   "image": "https://image7.coupangcdn.com/image/retail/images/264510236792329-3300e234-4214-4851-8b4f-8844ae9b3320.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=5047898639&itemId=6804859657&vendorItemId=74097543659&traceid=V0-113-482c6187a1b37f79&pt=0&slot=62",
+   "cat": "가전디지털",
+   "rank": 62,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "310080038",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "홈플래닛 핸디형 스탠드 스팀다리미",
+   "price": 26990,
+   "image": "https://image2.coupangcdn.com/image/retail/images/56392909729820-4eac864e-b5a5-498a-bfa2-ff4ec0ab10e1.png",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=310080038&itemId=977484067&vendorItemId=5392665218&traceid=V0-113-c73a6d2a7fbf4b52&pt=0&slot=63",
+   "cat": "가전디지털",
+   "rank": 63,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9535435188",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "클로버나인 세이프 사생활보호 9H 고경도 풀커버 프라이버시 강화유리 휴대폰 액정보호필름 2p 세트",
+   "price": 4650,
+   "image": "https://image11.coupangcdn.com/image/retail/images/2025/11/13/17/4/935b5e3f-95db-400d-bae9-084af0b71bf7.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9535435188&itemId=28439774466&vendorItemId=95390562110&traceid=V0-113-449dfa2263f20f83&pt=0&slot=64",
+   "cat": "가전디지털",
+   "rank": 64,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "7958977199",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "앱코 저소음 풀배열 멤브레인 108키 키보드",
+   "price": 18900,
+   "image": "https://image7.coupangcdn.com/image/1025_amir_coupang_oct_80k/da06/44a50110725fcb10dc1a7f5ed184acaa51891844241339ad4419b051f446.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=7958977199&itemId=22001213711&vendorItemId=89048739697&traceid=V0-113-1cea0f8cb16dbdf0&pt=0&slot=65",
+   "cat": "가전디지털",
+   "rank": 65,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "7966535849",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "아이엠듀 C타입 3 in 1 USB TF SD카드 리더기",
+   "price": 4800,
+   "image": "https://image12.coupangcdn.com/image/retail/images/38161337773192-021829e6-4d42-4907-b09a-40522e34b1ce.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=7966535849&itemId=21800064566&vendorItemId=91147061174&traceid=V0-113-9c480ca35bc97c8d&pt=0&slot=66",
+   "cat": "가전디지털",
+   "rank": 66,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8939019740",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "아이리버 25W 2포트 초고속 가정용 충전기 + CtoC 케이블 세트",
+   "price": 8800,
+   "image": "https://img5a.coupangcdn.com/image/retail/images/2026/09/11/12/8/3526ad43-2de9-46e9-8406-d31fe29b1d95.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8939019740&itemId=28983228069&vendorItemId=96045637329&traceid=V0-113-fd1e07a2d9481cd8&pt=0&slot=67",
+   "cat": "가전디지털",
+   "rank": 67,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8528238769",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "번개표 개별스위치 멀티탭 2구",
+   "price": 9900,
+   "image": "https://img3c.coupangcdn.com/image/1025_amir_coupang_oct_80k/c26d/72419f4437a8c61aa498fbd55451abc22930b797615322784ab4c2e4aae4.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8528238769&itemId=675697424&vendorItemId=4741399345&traceid=V0-113-ea50ce308ffdd129&pt=0&slot=68",
+   "cat": "생활용품",
+   "rank": 68,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9717998171",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "[KT 공식판매처 정품]케이티바로유심 KT망 알뜰폰요금제 전용 NFC유심",
+   "price": 5800,
+   "image": "https://image4.coupangcdn.com/image/vendor_inventory/32af/a7f0dfcae6691f04e02aa04492fb18bc2e295dcb14e4f7faa63b4789f545.png",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9717998171&itemId=29080271929&vendorItemId=96006120146&traceid=V0-113-26d242ebd7adebfd&pt=0&slot=69",
+   "cat": "가전디지털",
+   "rank": 69,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "7388082101",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "로지텍 무소음 블루투스 무선 마우스",
+   "price": 14040,
+   "image": "https://image12.coupangcdn.com/image/retail/images/494713958579959-39971e4b-8862-4886-9dda-4dcc075cffa2.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=7388082101&itemId=19095812604&vendorItemId=86216598150&traceid=V0-113-4af85473b0f499bb&pt=0&slot=70",
+   "cat": "가전디지털",
+   "rank": 70,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8826084661",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "원스탑 제로갭 개별형 슬림 납작멀티탭 3구 16A 2m + 안전커버 세트",
+   "price": 12580,
+   "image": "https://image7.coupangcdn.com/image/retail/images/1775886506823174-bb046898-526d-443b-89dd-507a92052956.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8826084661&itemId=29003804832&vendorItemId=95431791545&traceid=V0-113-b805d07925969125&pt=0&slot=71",
+   "cat": "생활용품",
+   "rank": 71,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "7804265558",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "액센 U52 솔리드 USB 2.0 메모리",
+   "price": 6700,
+   "image": "https://image7.coupangcdn.com/image/retail/images/60383052500510-7426f5cb-4d4a-44a8-a946-783a0ccd8475.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=7804265558&itemId=21144379959&vendorItemId=88205974699&traceid=V0-113-49a098aaab93d76c&pt=0&slot=72",
+   "cat": "가전디지털",
+   "rank": 72,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "7170574913",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "홈플래닛 USB 3.0 4포트 멀티 허브",
+   "price": 8990,
+   "image": "https://img5a.coupangcdn.com/image/retail/images/1270914706894151-f7757aa1-bbfa-488f-ba0e-7afb744297c1.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=7170574913&itemId=18064020307&vendorItemId=85217690771&traceid=V0-113-12e64c3e992bf316&pt=0&slot=73",
+   "cat": "가전디지털",
+   "rank": 73,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "1868813621",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "쿠쿠 전기보온 에그밥솥 6인용",
+   "price": 69900,
+   "image": "https://img2c.coupangcdn.com/image/vendor_inventory/dc57/ff0f92d0e66b5fe69d6f0cdce47d52ea6c9335fc264b7107041c0c87afd8.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=1868813621&itemId=3176343489&vendorItemId=71163814309&traceid=V0-113-ff2745999eb05cd5&pt=0&slot=74",
+   "cat": "가전디지털",
+   "rank": 74,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "6572373138",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "QCY 블루투스 이어폰",
+   "price": 22300,
+   "image": "https://image12.coupangcdn.com/image/retail/images/552038751270526-1c6ddfb7-dbb4-4994-81b9-1cb263377f76.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=6572373138&itemId=14758141683&vendorItemId=78636438577&traceid=V0-113-0750394eb3aee5d2&pt=0&slot=75",
+   "cat": "가전디지털",
+   "rank": 75,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8994002212",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "SUNGOD 미니 가습기 듀얼미스트 500ml 무소음 무선 무드등 가정용 차량용 사무실 탁상용",
+   "price": 18800,
+   "image": "https://static.coupangcdn.com/image/vendor_inventory/308c/15c2339274eec01c661826709fa8f6d686e02661194cdfd91592a0c6d8ae.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8994002212&itemId=26348869501&vendorItemId=96030147469&traceid=V0-113-d0a6b5508b0fd980&pt=0&slot=76",
+   "cat": "가전디지털",
+   "rank": 76,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "7863259411",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "필립스 3000시리즈 에그 쿠커 계란찜기",
+   "price": 25410,
+   "image": "https://static.coupangcdn.com/image/retail/images/397575187492117-f4537fea-f1e0-435e-ac4f-efc598b9f364.png",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=7863259411&itemId=21463163145&vendorItemId=88517593829&traceid=V0-113-fdda2de4cc128c2d&pt=0&slot=77",
+   "cat": "가전디지털",
+   "rank": 77,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "283693738",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "에버튼하우스 에그쿠커",
+   "price": 8400,
+   "image": "https://img5a.coupangcdn.com/image/vendor_inventory/a201/2dd15aac8555890470c5504040f83df6c16272be3321371efeb81513ca50.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=283693738&itemId=18656743421&vendorItemId=70683242414&traceid=V0-113-c77feddeeb9a1c86&pt=0&slot=78",
+   "cat": "가전디지털",
+   "rank": 78,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9731660673",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "노즈컷 충전식 안전칼날 여분헤드 코털제거기",
+   "price": 10900,
+   "image": "https://img2c.coupangcdn.com/image/vendor_inventory/6685/6767871450769a86052543ab1c11adcf7c1db209e3bf19f69534a1eb1b94.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9731660673&itemId=29121644609&vendorItemId=96045972673&traceid=V0-113-42661116443d819b&pt=0&slot=79",
+   "cat": "가전디지털",
+   "rank": 79,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "19136228",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "써지오 개별 멀티탭 3구 DH-2039-RT + 안전커버 랜덤발송 1p",
+   "price": 11500,
+   "image": "https://image1.coupangcdn.com/image/vendor_inventory/286d/effe8d1d558ac7664628020329c5a1dc352cae47c5cc4414c212d2c978ad.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=19136228&itemId=40642468&vendorItemId=3061670880&traceid=V0-113-de69184e02f550ba&pt=0&slot=80",
+   "cat": "생활용품",
+   "rank": 80,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9294505788",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "미닉스 더 플렌더 3중 리필 필터 음식물 처리기",
+   "price": 19800,
+   "image": "https://image3.coupangcdn.com/image/retail/images/2025/03/06/18/1/a4d97c5d-f730-4e33-9635-11e32b3a8d09.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9294505788&itemId=25050765395&vendorItemId=92055213264&traceid=V0-113-7a7b13f0ab44369b&pt=0&slot=81",
+   "cat": "가전디지털",
+   "rank": 81,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "4604878225",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "닌자 프로페셔널 초퍼 핸드블렌더",
+   "price": 50000,
+   "image": "https://image13.coupangcdn.com/image/vendor_inventory/0fe9/43a78d28d01977c1c740cd27436edc21e17efe141add062b43410d531411.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=4604878225&itemId=5684276777&vendorItemId=72983142950&traceid=V0-113-c9ba0e2161c6e2c7&pt=0&slot=82",
+   "cat": "가전디지털",
+   "rank": 82,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8976117738",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "OMIIYA 가상 7.1채널 3D 사운드 아이스 블루 LED 노이즈 캔슬링 마이크 USB 게이밍 헤드셋",
+   "price": 19900,
+   "image": "https://img3c.coupangcdn.com/image/vendor_inventory/d6fe/b5d7c9833d6428d2f12aa7c4627ec84f8a4aa5a8c22af4177f96fa1cf229.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8976117738&itemId=26275925840&vendorItemId=96469275678&traceid=V0-113-7ce3572d472ed2e6&pt=0&slot=83",
+   "cat": "가전디지털",
+   "rank": 83,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8530229534",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "에코파워탭 국내 제조 순동 일체형 개별 스위치 멀티탭 2구 SMC-303B + 안전커버",
+   "price": 9000,
+   "image": "https://image7.coupangcdn.com/image/vendor_inventory/2941/9f38b3fd3e60af0175bbaf1a1e4e650dfd045de4f70b3004150ad710ae70.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8530229534&itemId=23636328802&vendorItemId=90661804667&traceid=V0-113-6f3bd2137637f961&pt=0&slot=84",
+   "cat": "생활용품",
+   "rank": 84,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "5498366788",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "신지모루 차량용 고속 무선충전 강력고정 오그랩엑스 핸드폰 거치대 15W 송풍구형",
+   "price": 26900,
+   "image": "https://img2c.coupangcdn.com/image/retail/images/941329713570088-1bd31dcf-182e-4e31-9d61-5529987fbc31.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=5498366788&itemId=8534078186&vendorItemId=76419358863&traceid=V0-113-eb3904b8f55d38e4&pt=0&slot=85",
+   "cat": "자동차용품",
+   "rank": 85,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "6164055018",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "신지모루 변색방지 에어팟 프로 3세대 TPU 투명 케이스 + 철가루 방지 스티커 + 카라비너 세트",
+   "price": 7930,
+   "image": "https://image13.coupangcdn.com/image/retail/images/2025/08/08/11/6/8bc1e96c-53b7-40cd-a5aa-a9ed452a6ee6.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=6164055018&itemId=26276420579&vendorItemId=93254504015&traceid=V0-113-756026f194e456e2&pt=0&slot=86",
+   "cat": "가전디지털",
+   "rank": 86,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8670850671",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "윌코 맥세이프 양면자석 그립 스마트 톡 거치대",
+   "price": 11200,
+   "image": "https://image1.coupangcdn.com/image/rs_quotation_api/wcc2smtx/f6723aeeef574acb89cb311ce8d814a1.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8670850671&itemId=25170816517&vendorItemId=92168115570&traceid=V0-113-8d88bace9e097bbe&pt=0&slot=87",
+   "cat": "가전디지털",
+   "rank": 87,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8113159630",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "오지렌 네임스티커 감열식 라벨프린터 라벨기 핑크",
+   "price": 19900,
+   "image": "https://image10.coupangcdn.com/image/vendor_inventory/e136/50168f7dc3b87bd95cc156db688d87edc898271ea6996677da59f09a2c59.png",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8113159630&itemId=22992058726&vendorItemId=90086698355&traceid=V0-113-bc8cf703024ffdc7&pt=0&slot=88",
+   "cat": "가전디지털",
+   "rank": 88,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8989597593",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "누아트 에어팟프로2 / 프로 이어팁 호환 실리콘 이어팁 4개입",
+   "price": 5050,
+   "image": "https://image6.coupangcdn.com/image/vendor_inventory/9865/308da6b51beba22642a76cb0abf0765880c46a42ac1e6b4d1a8eb19b918d.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8989597593&itemId=26331139737&vendorItemId=93308402226&traceid=V0-113-26935bcb68391cb1&pt=0&slot=89",
+   "cat": "가전디지털",
+   "rank": 89,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "7704604385",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "액센 프리미엄 캐릭터 마이크로 SD카드 MSD",
+   "price": 16800,
+   "image": "https://image7.coupangcdn.com/image/vendor_inventory/455a/d2722741aa00fa2a35ae83201f202e4fcd61edc7333acdb62c61ae4c2000.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=7704604385&itemId=6156844140&vendorItemId=73453040955&traceid=V0-113-a6ffe7d8068452b2&pt=0&slot=90",
+   "cat": "가전디지털",
+   "rank": 90,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "7180459944",
+   "g": "digital",
+   "srcs": [
+    "digital"
+   ],
+   "kws": [],
+   "name": "모잇 퀄컴 공식인증 QC 3.0 PD25W 2포트 PPS 초고속충전기 + C to 8핀 라이트닝 아이폰 케이블",
+   "price": 6490,
+   "image": "https://image13.coupangcdn.com/image/retail/images/410800502944962-2186cfab-eef0-49c3-bd9c-2b8c42273656.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=7180459944&itemId=18108843758&vendorItemId=85260590173&traceid=V0-113-cc81c9347921f771&pt=0&slot=91",
+   "cat": "가전디지털",
+   "rank": 91,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8520281997",
+   "g": "living",
+   "srcs": [
+    "living"
+   ],
+   "kws": [],
+   "name": "프로그 향기나는 기저귀봉투 베이비파우더향 100p",
+   "price": 5560,
+   "image": "https://image4.coupangcdn.com/image/retail/images/845662615684342-71e8e3ea-eed1-4cd9-a597-ed0bc1075465.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8520281997&itemId=154765889&vendorItemId=3361346762&traceid=V0-113-fd869e24ac667329&pt=0&slot=5",
+   "cat": "출산/유아",
+   "rank": 5,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "1352914251",
+   "g": "living",
+   "srcs": [
+    "living"
+   ],
+   "kws": [],
+   "name": "이지캔 매직 공용 리필 280 쓰레기봉투",
+   "price": 15900,
+   "image": "https://image7.coupangcdn.com/image/retail/images/99346191473095-eaaaa26d-051d-4fa7-9a2b-784075161a20.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=1352914251&itemId=13330538925&vendorItemId=70184244029&traceid=V0-113-c3d7cd9dbf4c95d9&pt=0&slot=6",
+   "cat": "출산/유아",
+   "rank": 6,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8366355412",
+   "g": "living",
+   "srcs": [
+    "living"
+   ],
+   "kws": [],
+   "name": "매직캔 매직롤 정품 3겹 리필 250 실속형",
+   "price": 13880,
+   "image": "https://image5.coupangcdn.com/image/retail/images/606795999732191-c47cbbf8-7b7f-48f3-a3ad-17dd419494e7.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8366355412&itemId=23407956197&vendorItemId=90435099539&traceid=V0-113-b216333ece2ff72f&pt=0&slot=8",
+   "cat": "출산/유아",
+   "rank": 8,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8510780911",
+   "g": "living",
+   "srcs": [
+    "living"
+   ],
+   "kws": [],
+   "name": "탐사 향기나는 기저귀 쓰레기봉투 베이비파우더향 100p",
+   "price": 5000,
+   "image": "https://image2.coupangcdn.com/image/retail/images/1660945635374858-f61b1639-c757-47b3-b871-e79d1d8e1043.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8510780911&itemId=24635173109&vendorItemId=91646131047&traceid=V0-113-ca43c3b6d0743d1c&pt=0&slot=9",
+   "cat": "출산/유아",
+   "rank": 9,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9803295211",
+   "g": "living",
+   "srcs": [
+    "living"
+   ],
+   "kws": [],
+   "name": "이지캔 매직 공용리필 250",
+   "price": 6990,
+   "image": "https://image7.coupangcdn.com/image/retail/images/2020/06/10/16/7/bd1bcb53-0aef-4cec-bfc9-7af603a92a9b.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9803295211&itemId=2381492153&vendorItemId=70867629976&traceid=V0-113-b8439f0577f24246&pt=0&slot=13",
+   "cat": "출산/유아",
+   "rank": 13,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8703221845",
+   "g": "living",
+   "srcs": [
+    "living"
+   ],
+   "kws": [],
+   "name": "매직캔 280 그린 로고리필 기저귀 쓰레기봉투",
+   "price": 19360,
+   "image": "https://static.coupangcdn.com/image/retail/images/c0467481-c696-462f-9e59-a69f5a8f088917291239674881023891.png",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8703221845&itemId=29199697949&vendorItemId=96120148626&traceid=V0-113-805caef5080dc2bd&pt=0&slot=18",
+   "cat": "출산/유아",
+   "rank": 18,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "240416607",
+   "g": "living",
+   "srcs": [
+    "living"
+   ],
+   "kws": [],
+   "name": "이지캔 기저귀 쓰레기통 EZ-270 + EZ-280R 리필1롤",
+   "price": 35140,
+   "image": "https://img5c.coupangcdn.com/image/product/image/vendoritem/2019/01/18/3739838574/cd02efa5-c507-4e4d-9914-03a0f9a2c240.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=240416607&itemId=764458787&vendorItemId=3739838574&traceid=V0-113-b0c046ca772787a7&pt=0&slot=21",
+   "cat": "출산/유아",
+   "rank": 21,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8357716403",
+   "g": "living",
+   "srcs": [
+    "living"
+   ],
+   "kws": [],
+   "name": "탐사 280시리즈 매직 리필 비닐봉투 라벤더향",
+   "price": 13540,
+   "image": "https://static.coupangcdn.com/image/retail/images/1669161905730610-8e43f08f-e567-4fa4-9f59-3796055037b8.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8357716403&itemId=24150830804&vendorItemId=91169557809&traceid=V0-113-bf67ac32bf85e803&pt=0&slot=22",
+   "cat": "출산/유아",
+   "rank": 22,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9456332266",
+   "g": "living",
+   "srcs": [
+    "living"
+   ],
+   "kws": [],
+   "name": "리캔 280시리즈 라벤더향 매직 리필 비닐봉투 10p",
+   "price": 12400,
+   "image": "https://image2.coupangcdn.com/image/retail/images/2026/03/25/10/9/7a1637b1-b5d6-4544-9b9b-ae745663ce0d.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9456332266&itemId=28136244684&vendorItemId=95091807310&traceid=V0-113-2fcfe7ed3f5bdbc6&pt=0&slot=25",
+   "cat": "출산/유아",
+   "rank": 25,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8353197574",
+   "g": "living",
+   "srcs": [
+    "living"
+   ],
+   "kws": [],
+   "name": "매직캔 호환 반값 리필봉투 280 베이비파우더향",
+   "price": 12900,
+   "image": "https://image2.coupangcdn.com/image/vendor_inventory/3cb7/4232ef2764a960ec552b92ddc2965f93b96f40e044da0a0280bce2575ae0.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8353197574&itemId=23913269758&vendorItemId=90478334881&traceid=V0-113-44a0e71afd1b352e&pt=0&slot=33",
+   "cat": "출산/유아",
+   "rank": 33,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9407932009",
+   "g": "living",
+   "srcs": [
+    "living"
+   ],
+   "kws": [],
+   "name": "베르데리필 리필 매직캔 호환 리필 쓰레기 봉투 베이비 파우더향 280",
+   "price": 10900,
+   "image": "https://img4c.coupangcdn.com/image/retail/images/6949353426791-b6859698-fb80-451d-9a12-f8c71e263bd3.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9407932009&itemId=27950939461&vendorItemId=94909139290&traceid=V0-113-7400437e6acda69d&pt=0&slot=37",
+   "cat": "출산/유아",
+   "rank": 37,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9377967875",
+   "g": "living",
+   "srcs": [
+    "living"
+   ],
+   "kws": [],
+   "name": "매직캔 리필 봉투 220R5BC",
+   "price": 11310,
+   "image": "https://image14.coupangcdn.com/image/retail/images/2c179d3b-29b2-4006-acab-e7148c4d459b2385042737561450077.png",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9377967875&itemId=29202064110&vendorItemId=96122363543&traceid=V0-113-8f8100b05588292a&pt=0&slot=40",
+   "cat": "출산/유아",
+   "rank": 40,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9735711313",
+   "g": "living",
+   "srcs": [
+    "living"
+   ],
+   "kws": [],
+   "name": "매직2580 250S 매직캔 호환 리필봉투 베이비파우더향",
+   "price": 9900,
+   "image": "https://img4c.coupangcdn.com/image/vendor_inventory/c223/b691651b6aecc909efcf44c1f4043718bc30ae2ac762ed1b13ebccef73e7.png",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9735711313&itemId=22072151012&vendorItemId=89119410417&traceid=V0-113-5407e7389b288805&pt=0&slot=43",
+   "cat": "출산/유아",
+   "rank": 43,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9078911231",
+   "g": "living",
+   "srcs": [
+    "living"
+   ],
+   "kws": [],
+   "name": "이지캔 THE 길어진 16m 공용 리필 봉투 280",
+   "price": 19800,
+   "image": "https://img2c.coupangcdn.com/image/retail/images/2025/09/21/13/3/ddfc0744-f28f-42f4-b633-5b5bc12a28b8.png",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9078911231&itemId=26669374269&vendorItemId=93641691286&traceid=V0-113-5de3cf67bb0a2ae8&pt=0&slot=73",
+   "cat": "출산/유아",
+   "rank": 73,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9775319673",
+   "g": "living",
+   "srcs": [
+    "living"
+   ],
+   "kws": [],
+   "name": "매직캔 250 그린 로고리필 기저귀 쓰레기봉투",
+   "price": 10130,
+   "image": "https://image5.coupangcdn.com/image/vendor_inventory/image_audit/stage/manual/a928b187b38aebf55e3649f3370f2c6f2a86b102cbcf764e610f6c5de09f_1792027912328.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9775319673&itemId=29598524091&vendorItemId=93774064366&traceid=V0-113-9ac193cf6aa9f19c&pt=0&slot=86",
+   "cat": "출산/유아",
+   "rank": 86,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "261192458",
+   "g": "gold",
+   "srcs": [
+    "gold"
+   ],
+   "kws": [],
+   "name": "코멧 순백 3겹 라벤더 바닐라 롤화장지",
+   "price": 21770,
+   "image": "https://image14.coupangcdn.com/image/retail/images/101541717288379-1e216573-e4d2-492f-af77-61c51d2f198b.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=261192458&itemId=7633145557&vendorItemId=74924265429&traceid=V0-143-5875e3f7a89a609b&pt=0&slot=1",
+   "cat": "생활용품",
+   "rank": 1,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8366346679",
+   "g": "gold",
+   "srcs": [
+    "gold"
+   ],
+   "kws": [],
+   "name": "샤크 에보파워 무선 핸디 청소기",
+   "price": 123120,
+   "image": "https://image10.coupangcdn.com/image/vendor_inventory/43b8/5eb64c7f961ed67c21c54cf27f18352521fa14a5b2daf080531372589473.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8366346679&itemId=24172777644&vendorItemId=91191007751&traceid=V0-143-cdf29ebc5e975f6d&pt=0&slot=2",
+   "cat": "가전디지털",
+   "rank": 2,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9625166204",
+   "g": "gold",
+   "srcs": [
+    "gold"
+   ],
+   "kws": [],
+   "name": "2026년형 NICESUN 고온 스팀청소기 1300W 7in1 멀티 스팀클리너 바닥 욕실 주방 살균 청소",
+   "price": 66200,
+   "image": "https://img1c.coupangcdn.com/image/vendor_inventory/14c0/9a763b8cd13d471b34c6f224500f435ef762ed169558e218b72049605d4a.png",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9625166204&itemId=28744812055&vendorItemId=95659056340&traceid=V0-143-ebc72a718001e94b&pt=0&slot=4",
+   "cat": "가전디지털",
+   "rank": 4,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9580719333",
+   "g": "gold",
+   "srcs": [
+    "gold"
+   ],
+   "kws": [],
+   "name": "보니애가구 에르고 블리넌 패브릭 3세대 리클라이너 슬라이드 무빙 모션 4인 소파 + 필로우형 쿠션 3p 세트 방문설치",
+   "price": 707000,
+   "image": "https://img5c.coupangcdn.com/image/rs_quotation_api/lu8ixaro/e08680ad642e4eed8972c84ca261ae8f.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9580719333&itemId=28598486498&vendorItemId=95522086482&traceid=V0-143-cba819b851935c03&pt=0&slot=8",
+   "cat": "가구/홈인테리어",
+   "rank": 8,
+   "rocket": true,
+   "free": true,
+   "status": "ok"
+  },
+  {
+   "pid": "9482712036",
+   "g": "gold",
+   "srcs": [
+    "gold"
+   ],
+   "kws": [],
+   "name": "보니애가구 시에나 모션 슬라이드 3인 리클라이너 패브릭 소파 방문설치",
+   "price": 620050,
+   "image": "https://img5c.coupangcdn.com/image/retail/images/1660101869002-f648c8b7-bbe5-40dc-8cba-49030af2908a.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9482712036&itemId=28235256084&vendorItemId=95188941905&traceid=V0-143-ccf34a7f2ef6f300&pt=0&slot=10",
+   "cat": "가구/홈인테리어",
+   "rank": 10,
+   "rocket": true,
+   "free": true,
+   "status": "ok"
+  },
+  {
+   "pid": "9157970035",
+   "g": "gold",
+   "srcs": [
+    "gold"
+   ],
+   "kws": [],
+   "name": "티피링크 16A 에너지 모니터링 IoT 스마트 Wi-Fi 플러그",
+   "price": 19800,
+   "image": "https://img4c.coupangcdn.com/image/retail/images/2025/10/30/12/9/3e62a146-baf6-42a1-b9bc-bb6d94e18818.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9157970035&itemId=26973198894&vendorItemId=93942080266&traceid=V0-143-3adeb1715cf150cc&pt=0&slot=14",
+   "cat": "생활용품",
+   "rank": 14,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8259269654",
+   "g": "gold",
+   "srcs": [
+    "gold"
+   ],
+   "kws": [],
+   "name": "쿠첸 2.1기압 121 IH 전기압력밥솥 10인용",
+   "price": 274550,
+   "image": "https://image4.coupangcdn.com/image/vendor_inventory/ca68/79db9cc2e0f96857f671b6c29a3005cfcf3817457fffcf913cf5c2bc118f.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8259269654&itemId=14109982875&vendorItemId=81357007378&traceid=V0-143-664dd2359d14f51c&pt=0&slot=15",
+   "cat": "가전디지털",
+   "rank": 15,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9724594864",
+   "g": "gold",
+   "srcs": [
+    "gold"
+   ],
+   "kws": [],
+   "name": "리큐 모락셀라 악취케어 실내건조 액체세제 일반용 드럼용",
+   "price": 12900,
+   "image": "https://image13.coupangcdn.com/image/retail/images/2026/09/07/13/9/998cba5e-268a-4e50-b68c-d3c9eab476b2.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9724594864&itemId=29101206059&vendorItemId=96026327769&traceid=V0-143-ea03e2688a961cfd&pt=0&slot=24",
+   "cat": "생활용품",
+   "rank": 24,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9046044472",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "한일의료기 탄소 전기요"
+   ],
+   "name": "[27년 프리미엄]일신한일의료기 전기매트 에어퀄팅 카본 전기요 워셔블 탄소매트 전자파없는 온열매트, 퀸사이즈 토퍼(150x200cm), 노블베이지",
+   "price": 159000,
+   "image": "https://ads-partners.coupang.com/image1/rj6-IyEDGAScBB1artk_cQSKZKVqWoBWz3jEXNhU4QCHvaxtfjl48OdlkvWATnI35WJWfQMJgowA_EazFl5GvCi-SXmWnufPCMScoldrFkqAKi4TV1cqKj5-SfaKJ3Td7X7asqldYHBzfsAduukr976JOWEQw7_XDS7A7TwzzKupkBXFhzO48GMBzcufC6BCU9jBjPEwwStkTUwYHZGdveWU2QSatasVvrBVCIao9IzZuX47lpj0pHGmptHBYM5mPriw7U8es3oU7W-5Oxmtt0I7DPAA3oRWr4RadsTQ8WZwb0Q3gMeKdnGQGP3NXFpFsPgk4idpEIcQCVtK1g2yj9k9bLEd3qC4rYQGmtNgRl1WzFnATXGJOID6APogzGGMLGOG2KXd2ptnDaATfjGy3uM3ZlUBb75eTCgMt7pb4a9q8-YEQ_XJhCWiMtZVQMsHlPANldPwsybGTyfNF1IrxQgyn9l7Dv5fIIYKqVUPI6gNIHeFHNl3gRZ_URbMrcjaG0HkNBIWic3OO3s3bVqurL0HGqT2vfDN_uPSFFUS-WepqefrEHOmXX9NL0DO915j6PJZHafftcri4Y7Y8zdMgntunA==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9046044472&itemId=29089809191&vendorItemId=96015347115&traceid=V0-153-25adb94b8ca55fd4&clickBeacon=b1ee1160-ff28-11f1-b0f4-144c6f1e75d9%7E3&requestid=20261224082927285024443880&token=31850C%7CMIXED&pt=1&slot=1",
+   "cat": "홈인테리어",
+   "rank": 1,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9797376346",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "한일의료기 탄소 전기요"
+   ],
+   "name": "[진드기사멸 NEW] 한일의료기 x 따스온 EMF 전자파안심 그래핀 탄소매트 전기매트 카본매트 전기요 워셔블, 차콜 그레이, 1인용 싱글 (95x180cm)",
+   "price": 81010,
+   "image": "https://ads-partners.coupang.com/image1/ZqEyNii-Ev9B2cS-ZoHdDGvnelTTXNA0AmIT6NdZJpLbRl0s1lv2WenYPQ6XqFEVZwiFkhiPFiko5xIwd57CV32g0LPhLbNcXugRES3CrmXyY4J2X9HttdtouWOvhnhn7fLAT1Uwe1g_8zZPxQGWZqQLQtR9m6zqEX-rBuYvIJD5Xphr0q3zOJCdftdV8t1CRF8t1N3ivZVp12GZr4VtIXU0rj-Ab5K23HiWuCttpM3D4jTf81VRUL0gWVih4VQ_nlINZcOI17T5MYO5EDC5vhMxJDu-wN0WBb3fw5GBrDNTiE5jGO07Begrq7ccOgEYIbTbrYz6fyVg44bkGJCJxIifDUbEIhZ1HO_FASMe65qQgaT3D1ugtxnSUA4Sl_20OApHc7MLkGDmerbZG4JTp3PVWwGgzOw9aiCkNWeLJJEXZJd4m5nf5CAuddlth6Lja0ljia1N9ZuppsWVxL6VsCg0ot7jPOKZHx3iKfLMurv25HMWydmWS-rBxJveNyAYfAFE9y4gUQpM3vBBFdYFnNMAk6dqnC7dCJ28LtFcggJxOxUoOSq8xYjlrh8LbHeVuMp_2rYepOW7zZPpAzRz4m__oSm0",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9797376346&itemId=29336424991&vendorItemId=96045471789&traceid=V0-153-05614bd54e27df23&clickBeacon=b1ee1160-ff28-11f1-93fd-c5db0f253593%7E3&requestid=20261224082927285024443880&token=31850C%7CMIXED&pt=1&slot=3",
+   "cat": "홈인테리어",
+   "rank": 3,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9699381826",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "한일의료기 탄소 전기요"
+   ],
+   "name": "[27년형 신제품] 한일의료기 탄소매트 프리미엄 카본매트, 베이지, 슈퍼싱글(110 x 200 cm)",
+   "price": 79900,
+   "image": "https://ads-partners.coupang.com/image1/pCB7ctwoNnbX2wpOpC298WAzH3PDTG0DFdi9WAvbclm6xD0LVM_CrVT_WZYySl8KQewwzPBGFrojOB8s9MuXPtALKhVTHlgsC_i05Of7o8-66_lGb75o3SXHlplsSdTARDcNkSzpPvrcCF0sF6cJeH4wN_60oFvFiDMESIcZuJrdHqAkmNx9ISJTl3Y-Z35cXpQF5Gf70ktvoYmTpf25BbIsWWyzTo7yrlWz6VTSXROmaZOBgqMzxZbwxFEfqXZ3yeQ9DYyGqZ3cqPR2Y1C8T7MxFCyfVoh8dSL_cPmrdkrBLnTWKbe16dPj6H99QRtZgnjq2Opcbc5i-GSTJhJwfwKwfWwBJpric3p94gAh1eSorvk4UFHv3UAVDrIvIebEHo6hRNBv_B4pMDnn6lz6C7EgbVQN10O9senujJo5Q9vko-3NYd8GmFP411YBGGvdh00YOhFJBqLzQz6hQ9AInilojEelDbPKiQOD3vgoPWubApamsw2LupIncuAeH29tlm9kaLyySqRRVpbq7B5Jpoab7jre8ZG49oyY3-SMF7V7xNGWYjKMfvQjRI0=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9699381826&itemId=28940499114&vendorItemId=95893163378&traceid=V0-153-be47c5f1ab41f6d4&clickBeacon=b1ee1160-ff28-11f1-92c7-aa961b39cfe0%7E3&requestid=20261224082927285024443880&token=31850C%7CMIXED&pt=1&slot=5",
+   "cat": "홈인테리어",
+   "rank": 5,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9801839540",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "한일의료기 탄소 전기요"
+   ],
+   "name": "[국산 / 2027년형 최신입고] 한일의료기 프리미엄 탄소열선 전기요 전기매트 카본열선  자동전원차단 조절기 업그레이드 물세탁",
+   "price": 30010,
+   "image": "https://ads-partners.coupang.com/image1/jcUs9_FLB7mm8kIRjQh6L6ymd_rLIvclEHyYIWXNORWmYMk_JVXi2cfV-n0rUxBYzARWAelXlFl1JXnp-i3fMSkvQCAcl1WkLIipwJxXu4IJVyD-JOKgb4afun-W2P07Y7akjAhvJQ1FZGFlcLWoBEcJAPb-0bo26wjqzo5GjNz2e1-OXn749O94h8QiyEEqoN_ABwTwa3jKY1OupKROZ-RM5-Wf7HYSQVCmANPaoNkLIa65ptiXry7mQ9wHmZ755fmlrDYG9DKpWHxOhXLRkkBB5biXGhbXSxbJ2bTOHEtKzkCfpbkVYlO6JnHlYxRjvzpnxLiEt7WXjOdP8Sd-gL_gaQcp9e4oLqAikmZkZnvwkC0T5FGhc7iDwPBRtyxtClFayUTt5_r1mNpF7Wlom4R1PbKl3od8xihA8kUYmYtFiPY2du3StaYktJVdkR_A2x75E9DQtz54xXBdmiJNdn8fusNeJtLlIjISu4E4JvJJhVReBDFoBBSgrJvx3QHfypMMQJAfH79dc8J_wRZLPByt3C-kDWOedjNrnvNGcCKb3uNjGCNw456v7nIJDpGnBMWMXFBymshmj4boZQaHzOKRWtZMD9zDV_uJo6XO6Xg=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9801839540&itemId=29351076053&vendorItemId=95935643525&traceid=V0-153-314a50297587dd9b&requestid=20261224082927285024443880&token=31850C%7CMIXED&pt=0&slot=6",
+   "cat": "가전디지털",
+   "rank": 6,
+   "rocket": false,
+   "free": true,
+   "status": "ok"
+  },
+  {
+   "pid": "7608466016",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "한일의료기 탄소 전기요"
+   ],
+   "name": "한일의료기 탄소열선 고급 전기요 보관가방 포함",
+   "price": 26900,
+   "image": "https://ads-partners.coupang.com/image1/LG9J-8fXiCCT8IjELBvNgMvS_3FYD9ExyYSA7K7UhaJLoD-awalvKWJvWkSW5xZ8SqP0pMQthCM8wep-vUURisjE2Ye0fd0L-niTmfptfYdZ047U-jJPbL2Gm02vUYRG2tFZt72Q1_SgaCGcPpZNOpIbHTyr6j6muEKBtJmWdEOK_D3sxG6shnleLDcaIWjfWQIDnFb4T6NkEhiOzctuw7WVpkJjvbooBpDFg84ija2YV0WgVJWMNiADPl5P1SmSlWvNOvfzVRV5ZxYJ3olhtvlq8RL2lOjptpncxT8nQNAmmcoGMiztOvYS29wxOvAyJD2ZET_QqeYNMcuH6nSvYZ0380BjIh3rF_r_Hle2_E7CfI7WpXkdoolNAKafSNkgVOriKUA1clhfQl9ZIchM_MjmuACETo6BdVkCb5rihrRRZyKpr5mvdR9CopdkUmQiFJO3n-J6H_ag6d7QGF5aSCzAYy3RQcgXEORR9lWusPE_gZ8gpyBSZzrKXdmcUkXC9qCwBN87vVgsRGJsRVFPzIE271KjlUHnohXH80cQjIoGUvObDb9bWk0Ai9XC7pKFzH_lahnj-Ct2zrkP4C3rCV7_EAOUNwasWJSbz9As",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=7608466016&itemId=23867624491&vendorItemId=90890721860&traceid=V0-153-1edcbd74163dc76f&requestid=20261224082927285024443880&token=31850C%7CMIXED&pt=0&slot=7",
+   "cat": "가전디지털",
+   "rank": 7,
+   "rocket": false,
+   "free": true,
+   "status": "ok"
+  },
+  {
+   "pid": "8295943912",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "한일의료기 탄소 전기요"
+   ],
+   "name": "한일의료기 탄소 전기요 전기매트 국내생산 워셔블 눈꽃사슴 온열매트",
+   "price": 30800,
+   "image": "https://ads-partners.coupang.com/image1/9uor-ywA1TN9J32v9rnSXASQ-5mFrCZAgiJqYudPZQlAmIMjaJCFzpjFZxrzkF2tISgE4sxYm5U9TfxP387V0kDUDBt2aGhVtzrG2bFTB6KFtfcG_xUKF-fDvOLrtaApBgwMd9pH1StnoCUyc3z3lBh2DA0EV_-nrPOTLyOOEDPm21ZLZOBoli2-qTpLmjxXzu_oZhEkLkqdI1nLqZ1mHwV3KeVPry_ybvxSIZzH2uyTzNqLeMWjCzQVuqKxlLOweczsd6DJxq_XMnujpSMfZ-b7lyO78HeA0N2rXL7ubGLpiVL6M7b56kUeSqlQNaNX45ZFwbH1UvT2ugp-T9VCVfz8cSP8Zo_z0LQDS5kKN1gSCj37Eu7zpg4DnrX4UjKBAPlcil7O0UmgXvxkTGa2_73Pf29XAp05CmUUuq7nSavRVtXYIRrJVwOuCCOC2usMyrqrFVeQ4HwmXvYAT2OLX2Zp9sW3S3gdPM3DxTRjBSe1RjjaGufdLbvZJEMVZZGgrNsqSJJrBnADPDSwCh8x8pa9y88H1t3MP-oHLwOHSslSFodwxQICXRJkGzPGIW6ecJwuDPIZUVFayK2ef0RVZTVGAHLjH_gOQzSO_xM=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8295943912&itemId=29056539922&vendorItemId=90937221142&traceid=V0-153-b9b5ff18caa48a8d&requestid=20261224082927285024443880&token=31850C%7CMIXED&pt=0&slot=8",
+   "cat": "가전디지털",
+   "rank": 8,
+   "rocket": false,
+   "free": true,
+   "status": "ok"
+  },
+  {
+   "pid": "9710617543",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "한일의료기 탄소 전기요"
+   ],
+   "name": "[2027년형 신제품] 한일의료기 탄소 카본열선 전기요 국산 전기장판 전기매트 도트포우",
+   "price": 33800,
+   "image": "https://ads-partners.coupang.com/image1/5tgl48i54OEqPNJ45n6LpG1GdemqCfetLIfqVNNqSROSdqJ45wAgaNm846p4gmOcfX4MCiKoajkAwi7z7K1YWMKf1PAGwBYfR191in0DlO9wcpMOFVUkkPikJaZNYHuIIXmgr9DGIWDMDxrywAoPRLMVvOM0FH4hoqNgKR2T83bUzkadV05rJpHFbYDOUhnzro2yNLc1R91MSQPEOHJ_NdsTLApkZMZ3mkAyBP92VJ7uXbQIf2Bz7_XId1aMl-R693xKnSnyWz9ep1MD35wCTrsQ_HW6Obx9g0-im5RS5JwHWn_pJ2BVXSsxX7qQyCHY3aXTD3QmY8F8ATCDRNAPxY2gNjGX4-eoCZCZ7M4RwuD78oHBNSaqyIm9YmVO2yqgoUmvG5fcYZhFTG1HIId1q7EdDTKfWX8ickKtwHu_H8dnincjgQ7w-en2vrb4qc5ujmXm2U9LRRz-u-_tzmRoUPI6vVpJ0rEGQ2Ig54qqQgsGf9rQHOfthQXBRKw9gPGtI7gxXGBIjeJ-NTIFWmGcnuiktYuZNaS7vkBFAhecM_f_Zjlejzuj9egFWrtofpXmx-qKHsIdejk7ytIXyYGzRPjdkGG0_ich6bH0KYsx_w==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9710617543&itemId=29053758708&vendorItemId=95980407450&traceid=V0-153-2b824a4b3ed8f290&requestid=20261224082927285024443880&token=31850C%7CMIXED&pt=0&slot=9",
+   "cat": "가전디지털",
+   "rank": 9,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9816033594",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "한일의료기 탄소 전기요"
+   ],
+   "name": "[27년형] 한일의료기 EMF 특허 전자파없는 안심 워셔블 프리미엄 그래핀 탄소매트 전기장판 전기매트",
+   "price": 98810,
+   "image": "https://ads-partners.coupang.com/image1/qZ0-V2ZATDtuZihSqbw7CYogkBNjfNoJ78hfqsy7NhF-SepAn6DhIomcGkWbjOXsgX_G-lPmALSt0Jfhq7fFbtczvgc_fGxXGmHeDcILLY_clUdMNzaGBsIiMbjMb54wC0yTGmqh-pcHOvQSecu6KMIsNQXH7PEoY0bX5Fz6N_oeEj06OCoRcYDUc0H62U8EY0xXb53kkaiWszdbAZSr0j-lOkAhZfhODRGmi4O_EJLG-HYF5zCO6L3iFmfw_eqCuzmOdSVl8W46slrs4d_hoDvd_coow3Q2vvnXD2_D0HDtN_yRQ5oZE4WZG9luoUefvtZ0pYNTbOMRUzkZpgGbr8yWrdXQY7Tsw3imRRsBW3sMvBKyQOjyCDGYchgIQfu0NMv_y1omGR8VEoaFn8H5nAHL1zMNZMdTkWCi31wg3_S7l02tfvEFajIuKpesP_XeV-tzPLtpfEIndkOzoVrqNQc1lStrSKmg1gI63gQUOpER_Z0k5fhw41-0sL1i_UwfDCDH8yVD9z5c9Ck9yrvLLuCpK_MuCQzPBw7aTGpd8X1nQRijnQksFkYQdXt8xI7bOv8azr5qD14q-gqiZUCGT7ZwgHw04ZGSanKDlhMltSejISWDZNkpCp0=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9816033594&itemId=29559289508&vendorItemId=96046274454&traceid=V0-153-e44c304a2b5c3769&requestid=20261224082927285024443880&token=31850C%7CMIXED&pt=0&slot=10",
+   "cat": "가전디지털",
+   "rank": 10,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "7047804826",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "넥소버 가습기"
+   ],
+   "name": "넥소버 초음파 가습기 통세척 저소음 상부급수 3.5리터",
+   "price": 22900,
+   "image": "https://ads-partners.coupang.com/image1/mYxUbELQNV-wpZvEmaSsX1QC8A2QeO3NCHC2zvnYdmbg_2vo_dxSyOyRe8BvbKhO1n5s35KNPOnLq6ss-rOW33y-MdiVTaQNqQ9v-rD1QV7N7pD7SB7HtxBj10VDI6wlz9OzR6Q_0K3PBUo4WsoiT-kCR9yYYf8BO1BZVmGU8XIslFBHEXIesnJG7T8Lc_0Rr_Pr9QDTcvJNaQEheXCslW7S6nvbJHcJebDmceDsZTXuaktwW1kz4bm7Ozktjpeu5yWYxcM2LkHwkTkZBphB1PPL8hlX8fvj4KN4Y0qWDul2AAyYurvuxa7xubS3CJwU8MJiL9MBq3ifzzs9AXaEKffuDzRZLqg4Onm9J-Fm-0D2C6CLBqyvCMu4_Dzk5Mgt1i0TsfyfseEk-XySUG4f7r4_clhpYVjE08ZnjctSflvkXXVm2fIybMA822-iDAGjN5jw1lSB6l_6aBuMhATsrfuXM_vuFDfp_K0Ud1OWhd6q15wZqG_0jBIOwy213G7qnGzJnx6UYmcGjZdOeruRnO5RPL1_CeICg8lrdKpn_2O_9e5zpqufdL0t_39FEteUEQmYv0aVVbe8QLvjU1zB4jAFj7Y=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=7047804826&itemId=17445276862&vendorItemId=84613866913&traceid=V0-153-d7b5bd18ce7e259f&requestid=20261224082928921051142341&token=31850C%7CMIXED&pt=0&slot=1",
+   "cat": "가전디지털",
+   "rank": 1,
+   "rocket": false,
+   "free": true,
+   "status": "ok"
+  },
+  {
+   "pid": "9156272560",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "넥소버 가습기"
+   ],
+   "name": "풀라스 UV 살균 탁상용 대용량 무선 미니 초음파 가습기, 화이트, FL-HF1000",
+   "price": 45980,
+   "image": "https://ads-partners.coupang.com/image1/7MwyEvX-eGk4G7167KzuITk1fY1c2MF-SinOGUCDVJ2qxcbz8t06yqlw_JZpJ0k_uf_tbg7DOjt_QzcvmvZGvCldL2ENa3Ez-JHwkJX025RrcDuqxTps1_w6-1jsS-Mw91s5A0Gpi58jQbDb8Gcdp6P3Ifyn-QC67bKeSYkdRVVecBIjzG64AvgZQwYxyHeY4k9DM0ZV4bTLnG0Au-byKV6_k7B2G5aVoDezTEMuPxkvBmAO8aqgXBTpKStanwfv2JOZYHbQUuMyCpasUr2peEjOUuutWHz73zXhoVyBTvxTiAq9TP-AIBsrs3uqHCgrjaf5ZYaAbXgyu1uUo5puWR-d6vFssTpQlfOjyK4tBlKin_7ddANQy4luZ21Ux-4K_8YeNBYvDtKeWQqDz5FuXyGRY5Vwoj2s7mn7Buv4vZ6RpIV7_YA0qxjArCDfRiMMM1UavcLS1gH54g9Ui2xDeqcxl1KiVyzLcGjoa6CaSm6FsoJKpxurESSc9gS7wp-2dpG8CsAmYVuiWb0YC41ZTqgb3VxtGCY=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9156272560&itemId=29152671954&vendorItemId=93935084187&traceid=V0-153-55b65c60fc7d6fad&clickBeacon=b2df7640-ff28-11f1-8292-a406e978f2a6%7E3&requestid=20261224082928921051142341&token=31850C%7CMIXED&pt=1&slot=2",
+   "cat": "가전디지털",
+   "rank": 2,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8323957108",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "넥소버 가습기"
+   ],
+   "name": "백화점 입점 풀라스 복합식 가습기 7L 대용량 100도 가열 살균 무소음 자동 습도조절 가정용 사무실 대형 통세척 온열 무드등 신생아 아기 가열식 초음파 humidifier, 화이트, FL-HF5000",
+   "price": 141880,
+   "image": "https://ads-partners.coupang.com/image1/A3RTQ8DC-0cybyv4A9QhUbEr4feprcfAOqW2IpciKIcsLZAU0jslX3JM7kZQ29uRncdTcnuBoOHtj-jcVpZwQAxBDqWBZW5ws-t9BU1WQbKCI6RyP8RgsUr0vhbpTrTP2XJRF5MmUvefOHE87n1_cOKpKLNyNhCBvw-IVHJHNpsJRDpTiWx5fvFuM9M5mkN5rA5YTYLwXoRUCUKF-Da0MN_WxiK21GahWQ40a_v-SXWefgAyGIF2mPOJGtF5N8xWes9w2MdpFeRg0H_mAjA9si_Wgm56ViK8VMH_nGU0Fb5VWBUmGFuujWmYFNen2M8GDmXYxbOdJ6lus-5TeCZJ3XLKXcgj7EZs_kez1nG66b8elVE-UOesG0MbmgiQ2uci0FlUYtiOJOXQYsgV8OhZxIgAVr_ID_ICusBGDG_QtdhvZGVVHZPMzTeiG6XDOIftteFpfHr1OeAWLWjR8B7vU0pAsJfTYQi4GB71lJhzTsxUV_VJXwg2Bqdt8vmxK16gHTz9npW1S19TLgCIJCtjb1Kxwb1VkmOAPw==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8323957108&itemId=24028119774&vendorItemId=91048558863&traceid=V0-153-80aaaa3a0f79157a&clickBeacon=b2df7640-ff28-11f1-9552-099fd537a819%7E3&requestid=20261224082928921051142341&token=31850C%7CMIXED&pt=1&slot=3",
+   "cat": "헬스/건강식품",
+   "rank": 3,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9707319522",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "넥소버 가습기"
+   ],
+   "name": "닥터하르 대용량 듀얼 초음파 저소음 무드등 가습기 5L, 화이트, GO-2450V1",
+   "price": 29300,
+   "image": "https://ads-partners.coupang.com/image1/Ij2WUjUfVkCfSbj8Ik__xkRcOThJnT3qWK-uQM2QHx3dKT0dYpGk7-Csa_s4BGPsK_rxvRMtwgdPsdtjxx-wHnRqPdUrZ50pCD68vEi7ZMNTTC-7uQDDFQk_hB8Ys1AbDeTgNPp97PToWV9KdHYmxW-8ALNOPTcWsyEzWjI125pZCRxG2wcr-QIzH_H0rIRTkDwx30UrwzQT1Z1SFMBJAWprmh0DwdaR-NrQpbMF5xqdD4UIKCDqovhsmgyuAOI707WoT94Md5TFeY0MMQgg-BjUvLZc45bvOBZdhnkO05ySmAuWVZpyFkcrWx21p4eYlXNmukTLWkwsMoTgyfjHQHA0D35I9OFkyJMY47AKAfyWkfchOhskBxmcZAs133okRxjQPTYb6_tmpOfmzAp1pJ6-YurX0TpYbtnRwWCnf_2xmqJletRWrFwDVTtNQAkR5pl7Nfg8-cnBeh-d6ya_QVZKBHgpTmpCn3ck22M_T-k6k5OVuNKXChwVsgal62zJgNEp8ilc2w==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9707319522&itemId=29042220768&vendorItemId=96262997379&traceid=V0-153-489412a478e291ed&clickBeacon=b2df7640-ff28-11f1-9223-f5698795495d%7E3&requestid=20261224082928921051142341&token=31850C%7CMIXED&pt=1&slot=4",
+   "cat": "헬스/건강식품",
+   "rank": 4,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8399636277",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "넥소버 가습기"
+   ],
+   "name": "Fowod 3.5L 대용량가습기 3중 분무 무소음 초음파 가습기, 흰색, USZK-10",
+   "price": 17500,
+   "image": "https://ads-partners.coupang.com/image1/m_QPzCyHwTXMncE4m_vbNlr_XKoDAXsCu0uIodqRsGPO8zUNuQPgXhtGqBEQJaGGATN4SUvcFyb19RMVBndCupk6tLAP79YU_4gZmCX9Ztr5EslatnYNp5reNdp1EA4XlG701804QTl354MLfJ1lUJnIe98C4Bux0axHWWy3OYMolzCoKZ2r4rrpuzGdbj57pnEoW1RVLlqpmZaCN_MWMK1W2kJ26m_0i_6HWjZxUb3OmqnM6f0rKff2xWSCjBELD2QoaiTkMfK8SShoooUCxPvDIA-tGUF57FOvYC7bMYTiB5BhI5Rkjn5l29lxhTQ-7_jlaYs4IYnmmaM0MWuW30fkAzexq8Xu-FOoUuCAsWusIZb1mp1072eA8dHM3eycCzFVyceVtk6P1BRIPjvVorz53xlfV0J2gtchXHQAgSfKX8W-_MpnVDo2XaKdie5UcWmVKmTIStv14wEPXynlk6PcdtBGipwGiW1T0sm-Ef4hsbZZy-eUzB6rJh8yECpXR9NQFWPVm3893KCS6sBbBBumHaKqraY=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8399636277&itemId=24280173882&vendorItemId=91296529440&traceid=V0-153-1aefbdd4217197da&clickBeacon=b2df7640-ff28-11f1-8e27-671a8241c91a%7E3&requestid=20261224082928921051142341&token=31850C%7CMIXED&pt=1&slot=5",
+   "cat": "헬스/건강식품",
+   "rank": 5,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9103611700",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "넥소버 가습기"
+   ],
+   "name": "에어보나 초음파 가습기 4L, AB-A70UH, 화이트",
+   "price": 23900,
+   "image": "https://ads-partners.coupang.com/image1/okrMUHX8xQNy_2BvovFb-yfdhbxmGQ6t5jy2AUuWJXWjuLRmwplDsh272U9rHby6Pqn1Fhsbs37fZxPq4sKGXCWn24lMQe2OW9OjMXJ4-DKNzGC0631CMaTPuyd8lkcS1Tq2MHLjx6czdEW3c76Ck6HPC5voJZji4fO1uDNFVsjKC_AbWqC6yomTj-fxfqDPlG0dInsJRh2QINEuWC3Yj7vdX5kkwjgV_CIqUsNUvN1q5l4nH2D5ZQe4JTNYcPJq1eah_aWubUCOWL0UBmcmi4aIUZHkj66JmO-H-8lkiVxSzNgnpgpyKJEkzBBGevsuwx8VS7QkqnAIhRKabHAT0b52oDYkQy9v4MwcgS0s4V28DMOaN4EDuI-XIxfRuFlJ_JIPUmTpIi29_Sk7cJ8MUED-Brujh0qBUieQEe9KXfl_Koy1wmuFm3UmHHQyLQlR-Gi9fNvwy1sdkI3wLjzIUzXqqdye0WvVuq7V9dA4vkGKxoaaAippCtUV_6vVoKq3CgJI1tveKKPYTr7pIsCDBDOueyhGnXk=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9103611700&itemId=26763531015&vendorItemId=87306615319&traceid=V0-153-9495c0a186a1cf49&clickBeacon=b2df7640-ff28-11f1-b3fb-b917c5b5e5be%7E3&requestid=20261224082928921051142341&token=31850C%7CMIXED&pt=1&slot=6",
+   "cat": "헬스/건강식품",
+   "rank": 6,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9185722110",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "넥소버 가습기"
+   ],
+   "name": "넥소버 누수안심 플로팅 진동자 초음파 가습기 4.5리터 통세척 상부급수",
+   "price": 27900,
+   "image": "https://ads-partners.coupang.com/image1/EeEwg1Z0qZ7bRB7wETb-a2QZL-Q7gCXO0Ja4FIHKrnV3fDvmTdPnfcLoSm1nkbsGVYGx6xstik1uF-UgcX-qk4Cy4U5RCZzLPrRvfwAAb1P_zXJclc8n8QkX6ziWkydBXh4yL8e0zlF0s1dCaWoXYTX96DtlaEBux2Ql_PV4lHPgyA_JuCxGCiELrf7vhm6jgmeZBbF1tSMWa9xgdpBfAYzyVK8uI-NDtswT7fyqpZHsic4vHi7FbaAx8_EZ3Zc8b7X9dJFmSr5bS4_YSfKa2LrdyvJSAsjEMO4RVYP2kxd1Z5-dXuDFMmI6jPJ9KFFm71xF9MSyxD1ThmMBSwEuUV4DuaKd9-DOdVBcIoJq1VciSAInCgt0ZUT6jhKi_Yuf39yqoYd8VRQaDXpakqXk6PDngGkz4AgeODRI5-TpXGcKMI9N9xYjl1XTuaqL1n-L_0_pxYpHBzU1u6MoKBCjdnRS16MB__TggBJPZt1BSdU9gzICblQpV5TqZecHfK80ITWP6ojBrKeNumLqN-H49KmYf8Zet7w85z0mIdGR5pZUt90=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9185722110&itemId=27096658965&vendorItemId=94064850171&traceid=V0-153-b5fa4fa16ccc1156&requestid=20261224082928921051142341&token=31850C%7CMIXED&pt=0&slot=7",
+   "cat": "가전디지털",
+   "rank": 7,
+   "rocket": false,
+   "free": true,
+   "status": "ok"
+  },
+  {
+   "pid": "7746909656",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "넥소버 가습기"
+   ],
+   "name": "넥소버 무드등 미니가습기 1000ml NAH-1000 용 SK02T-2400060K 호환 24V 0.6A 600mA 국산로더스어댑터(파워코드포함)",
+   "price": 12200,
+   "image": "https://ads-partners.coupang.com/image1/LgZrAmQzbRid_D6ULu6BHoXKHW0MqsY4t1B7KrliLo2QagynBBrc5BE3jfl23tVqLiI2M-n4cC_iIH2K6tUHGuEr5NiPkeMcRvFWiRg_XjkVsEfH-95HcxYzDuEpc4ocZO6mtDxNOHz1tUA41dgHhKLP23JlZqDjSix3-xtR4EuVfpkA-yVYcdpz4JHygCmCKXd4_PphbUUImUC1BS5dE6Q5fgfVFDpD2Qu0g43C6qmp79MRKze16w8vb9MARXvPRCA6wVoQYnx6Ea2wPXJWvhKtCFCQKG3hSS5xRyKoJwqBJctehCebAgVRsS3ZJDSCyXL9_WqTaD__vdd5g-PX6aPlKTpHpwV2xt8Z_iS1Plp1IYkUPO3qzGLmkBt1j6QYX3TL6L1KjErWt81Vj_6-4giliYX4feKfbyzCMaPCWx5W7_fMwZs-VkhWwMbvRns0a776IZ2RBiMWY47flLqQ50xLQky2sh_r8Vy69UFBfGDfaVKZ64bO9cZAazfWEqUcpcShWo00yRHL3bGNR3b94zIN1FA0W2tUuCdn3uwWyqZLbDY=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=7746909656&itemId=20857065403&vendorItemId=87924548387&traceid=V0-153-ed85d2af87961114&requestid=20261224082928921051142341&token=31850C%7CMIXED&pt=0&slot=8",
+   "cat": "가전디지털",
+   "rank": 8,
+   "rocket": false,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8388730763",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "넥소버 가습기"
+   ],
+   "name": "넥소버 무드등 미니가습기 NAH-1000 용 SK02T-2400060K 호환 24V 600mA 0.6A 국산로더스어댑터 벽걸이Wall type",
+   "price": 12200,
+   "image": "https://ads-partners.coupang.com/image1/v1iZzYUF05GGzBjUvwVXoOYvlAvNvaKgNvDVBrxIK_oADPgGQ9oe4JWC0HxKdymRihlJts7VpB6bIF0_nzL8Q-6hIfyjrI7oT_Hf10x2orjpnRklDWQv7KrGz9ff2TPf4bvh_xc7SPXABmxwuq3EqLdJb_3zhG3GZTORjOgGvTA_28XL8_L_bRv717n6zHqKUVomAKdf-EJ71Mtq2LcYpkl6bcWE6mfXguQgA70_gE1xi6EjCdvS9QCW2LEPsbzA-u143YZdkTJHn7ngMD4aHDPtW0k6RuhfIHKiN1zjHMbIYFm5ChOvpz15f88W6NF0hufJ_SGKezzOCFg1PZt-uKSlEkEbRpqdawZINtrsbZbgK7uHz8MXuVafH2JaGH1fpf7YEEaLwQNFontCdRYjK6U2aV8zODBtYhN1Hy8DYWiMmZOuDHhk3YBMs2zzII4q4PIOMiagm7ox1C36x1310uZw6urVMvZYHAI-fYMSP4gE37IGdrGCQVq881ATISBy-khvvs4XJhtYuLkEeAj3QH20GCfqg0yHSmYo5esbpyHEp7I=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8388730763&itemId=24247541511&vendorItemId=91264490266&traceid=V0-153-7163bca0e7ec473c&requestid=20261224082928921051142341&token=31850C%7CMIXED&pt=0&slot=9",
+   "cat": "가전디지털",
+   "rank": 9,
+   "rocket": false,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "296101593",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "애니클리어 HOT3"
+   ],
+   "name": "애니클리어 휴대용 USB충전식 양면발열 전기손난로 대용량 보조배터리 8000mAh, 블루, PDB-HOT8",
+   "price": 16900,
+   "image": "https://ads-partners.coupang.com/image1/ReMovgtT_UnHINWJRc3MLbOVRJIuff5JmaKl8I1S3hTYNr32e-h74FpGtLlCnb6Igl9yZ9YDrKUrVo7tGUMlZxe0HgA7pQH5P8CGVu27XFcWAr5VbvkCAdGmXAjcb0SKryOplMlJRylJNDEfuvJf2hSQMWVn5ELOOAPLkg07HKW1r5Vo4mwFXY3HMEJGXOZPoxacKR0iEZL417DbehwEv2zWNBTt6OaIogegvwpfJU0B30ymMs6zkZbDYdOOhObTqQIXf98gbUoHu2cubkZht7Acw5RUNaLTzXi8GKNn8zyhY5SQykmyfQXjA8T4bzJ4ZpOADVuuJ4Lw7uuh6rn_OR-cwT7ubcBf-b1C2ybWFWg1W4Mkm_yFsoNcif3twbep77pUpxxKvYmwJ_Ay6ro0-QX_VcsI4T05JbHyIp3EzZZ3E3Nn15WJZi66EteajNujqGOSeVCB3Mma_NJmJQc_d1a8updYNTgpO5IwYy9PeRe20gKSfW2uAvgLMuzUdBJ-3bJcaLli",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=296101593&itemId=933581778&vendorItemId=91477213535&traceid=V0-153-944b2df8b8e95965&clickBeacon=b3ce4310-ff28-11f1-aed4-4137916d113d%7E3&requestid=20261224082930487213886685&token=31850C%7CMIXED&pt=1&slot=1",
+   "cat": "가전디지털",
+   "rank": 1,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9232907290",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "애니클리어 HOT3"
+   ],
+   "name": "NaVee 양손 듀얼 휴대용 충전식 손난로 전기 핫팩 충전크레들 포함 NV46-THW10, 아이보리, NV46-THW10",
+   "price": 29800,
+   "image": "https://ads-partners.coupang.com/image1/yM8Zk1nABexIR8k8yMkenN3H_XMxQaYJzDcRi6M4Q7CMxlg7pHwoBZ5HjbS0rCiLRphcFrvHtAkOLq8bSqDP2JKDX7SgyTw8_wb01p4L0LpGNhmFPLsDIn461k2NCMrAmt3QNjWT28FLsUDlG8JWvS5Pn-0pgrlcFlWJk0PzHfroLFIZHoHVXLHRz9RJ4Vxp1y_oFR0SyuCCv4VVxu5G_bS_ZUzLbu2vZA53m0GJpvUjmmWBLGWUYhtDryTl4HyfGqgyTVzjINhRhLAfb5erQ5IE8qpxicR2H1DbPsHTmBIOerzmdpZK9-fEND-8SJizJFUNZWDrDAiPd4URYG3LFlMyTv4XHYwJ2A2s5TGWS0Lt3nl4FS_fnBQM3M-exa3dCNOlK4ej-l0EZXmCHpb09552PRhQA39440H2uYmGug2VEbcZ-1snuGukUOjrjogB2c_pKXOhvNLAwRoxMyPj3aXoODnw9nNxboAzhqKRYaRFUZq5x3LV10oGW5LV01PaMko3Kma3vj2fehkrzW-TU2n7bfL5f3aq3A==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9232907290&itemId=27294031055&vendorItemId=94260617342&traceid=V0-153-b2aabab4f6a150ec&clickBeacon=b3ce4310-ff28-11f1-a885-c6a0f63f84f4%7E3&requestid=20261224082930487213886685&token=31850C%7CMIXED&pt=1&slot=2",
+   "cat": "가전디지털",
+   "rank": 2,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9138363623",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "애니클리어 HOT3"
+   ],
+   "name": "시크벨 대용량배터리 9000 mAh 충전식 손난로 c타입 + 실리콘스트랩, 1. 샌드베이지",
+   "price": 26900,
+   "image": "https://ads-partners.coupang.com/image1/not_f2Y0y9iYnRGlnhWg3mrgBalI3CjB7_TB6DBnR8Nj2w59lHJj5r8OThLIf4TVAH47yFK6eVU2MHaavhNW6XS5PNaCXwg2kzP9IuwpFiIVycVclxEytwQovvzgx9AzosMH9d-V9HBG2dOSWtNCx3jGuUFAr3JJDt-x6MN1qR4TWl3168KSgdFmZXLcacPFrc8TgATCWJ7rM0YVXDIJQbPwRpCeKoxnbOXotYxvtGuDnN4D9HIsPGFFTdncuXXWqppiPYMsGeHpXjCI7NlPOkWE0TCA4FomcTLUXTKl6M5tui_QaaUYuWHAcBPoqjD7RQq5qTgLxeqMC_Iv1bYAePJU1ju2sLS--BI5Qd3uNXLxHoDkDFc6TphSwfR3ZeHvsM7qOmDjWhn7_Z3sPeERob12QZT_Gdac96-y465MT_sQdEcDteZ7JgbnXfrTOB6hKHtXAA7TfqsewGnZ4vaXC4FVyKSQuJSuKvwuDIlLb96F5Y9H5ti4Q7-jfoZwoYCNS_JLBfwfSOEJMNCH5iK1lwKYqonAI49V2A==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9138363623&itemId=26898478012&vendorItemId=93867933047&traceid=V0-153-b0931b829d606b08&clickBeacon=b3ce4310-ff28-11f1-b8a6-5886cbe63a30%7E3&requestid=20261224082930487213886685&token=31850C%7CMIXED&pt=1&slot=3",
+   "cat": "가전디지털",
+   "rank": 3,
+   "rocket": false,
+   "free": true,
+   "status": "ok"
+  },
+  {
+   "pid": "9153329592",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "애니클리어 HOT3"
+   ],
+   "name": "POLIIN 전기손난로 휴대용 충전식 C타입 USB 손난로 듀얼 자석 전자핫팩, 토브 베이지",
+   "price": 22890,
+   "image": "https://ads-partners.coupang.com/image1/MIj4BGx0SNLWbv43MGSqKWq0VDgStTE0b9j_RTDkVRZmS8jnvfYbSZoieTKSuqswdVPr2qpPAqJnHbbL1Nq9WZzDqNkAUoWYvNF-drcGg47fGwMag0zBG3DXqPA_i05nQsGqRIp2OJMyDsypkTkxof7sKvsLEEc_IQtpfiIsp78u2kSxKLY_Nj7xQJca9_FKXAey6ucThzrSLZ_M2TDmDKbeN2wSCXQ5MQOnQeu1TEnmQsD3gBTWtf8_NdTEzOC7cZON1cFsTYPSYGVIgMTBKt5amCB5uPllc0UHl8QRevwWoQiN6kN3xwW6xKs7_AE83SSPfmcbN5a90VkSqkpudgCdX1F9plE32x2QrIXPAf1LaVDlo9GssJWBUtMXFsClFaEG-pO8rYCdH2NrqabMJ8tuJxQLQ7tQxd2fEykrz4E43I4Bf6MnRFUb4kp2A4aNG1CkumcdYJyvgCNG5TQsHPtVACv0CRbAZqHhinimMRLxTRDQBMPLgEO0oHau9wUZlbm2rn-JtEMHk1meY56IY-2LB0AmJrw=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9153329592&itemId=26955388356&vendorItemId=93924425857&traceid=V0-153-0b2626c03ba5fdce&clickBeacon=b3ce4310-ff28-11f1-9a0a-17a3e9bc33f6%7E3&requestid=20261224082930487213886685&token=31850C%7CMIXED&pt=1&slot=4",
+   "cat": "가전디지털",
+   "rank": 4,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8421063904",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "애니클리어 HOT3"
+   ],
+   "name": "focus 충전손난로 워머 핫팩 휴대용 등산 낚시 캠핑 선물, 우주인손난로-스카이",
+   "price": 8400,
+   "image": "https://ads-partners.coupang.com/image1/fTo3Y77TAX-4isjSfX5MAz8KSdcbXpWxFN2G0iqUPl9IvyTyTjxuxjlSOuaLnRJHhX9YDyN8TOGu_ZES5Od4YjWsRnd8bS91CpFGhNPeKkWyR-DI-8XkPqHKTkSLUBrRkhT3RpqkBOFM_OKjku2a-xluDi-xUnEEwof_lQyiL26KWpB7Pg4vPX143H_P5qlK8YXXgw2GUgQ28HAe9nr2TgSKBG0nqulwiEkpaXIvPN44dphBxRcVYHYawRiJDBUQctpkp6BAfMC-OP077AfzuX_iWZzZT6hpmMTO1ISMa3qOMq5VBkqXfFl1fAzgiDFZ7rtNrFzIpj74v8X4hYzGYE8jnaAEWgzilMHKyfP4hXSNoFvX4c8atecXgrgIAUpnEnviT0IQAaQsB66C-7vNzg0N1WpsYu9ggS46lQPZGpWn0qI0vVAefDxNZy-38Npo3vIsEWAuOYf_qzf6iBLTESUv4bNaUn22QWUEUuhfEDbWg5OasNnqdh8e94GCkSzs0FcRax_Wyce2W3i1Rlgw-xsCWeMzmKHH9A==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8421063904&itemId=24457297609&vendorItemId=91539966007&traceid=V0-153-93d3777acd82d732&clickBeacon=b3ce4310-ff28-11f1-8093-16623212313a%7E3&requestid=20261224082930487213886685&token=31850C%7CMIXED&pt=1&slot=5",
+   "cat": "가전디지털",
+   "rank": 5,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "1895060632",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "애니클리어 HOT3"
+   ],
+   "name": "애니클리어 미니 조약돌 손난로 보조배터리 5000mAh + 전용파우치",
+   "price": 15840,
+   "image": "https://ads-partners.coupang.com/image1/I3J1Vm2z69ofyWJFIyDsZ25OhHlcbyKPtJFlBQD6GdHZd7tbwPcoJoQjM1-fMS3vRhUdMKaneXuIWgiG4WwSZV2v14ubjAsFpptusL8uuiUh_Lc4Js_l3JuTPaYy6TPUnfkUmbb7bF-v_qw534onuT_XPNtfn4boVz-HBu-uAgCbXf1J5qfPAjKM4CaDJPekLJT-2oE_G7fVMupKMSxUJfVTiI-HF-MgoUlme-8TVJcGEiWsN8yoXXRcsAPj14yCrLYqGyAHzB0ds72j6PQ_wGNaQtQpU3KzoShQJJ6L011GnombCoRtyYIYFAjC8e91SWUFtT0G_ILXN9H-D08h33waqUtSHDPQX29EetBr7kjt1QarRDRZSQL7r6hMwvXELZRSPjjg9KC3bsFhqhvw8B-DnJHZcSaMkiBD2pnDhu7Dp4iOX3n8vrfTOiRkzcSTH-tbLsS1wiZgjvmJUuP6hEJuPJr7ff-sBfABhT881OqIYgRwwPjumU3hwjFdmdAC7myk9v6QXpYzrQ2sbMPUvQSmReY9x5OuTyRChUsGF4_q_AMuyTEdrmiwOXshga4GgC8kq5AruYudR6jTXHy5DyYZDreV",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=1895060632&itemId=3219509411&vendorItemId=83442757736&traceid=V0-153-bc9f9df9e65e99dd&requestid=20261224082930487213886685&token=31850C%7CMIXED&pt=0&slot=7",
+   "cat": "가전디지털",
+   "rank": 7,
+   "rocket": false,
+   "free": true,
+   "status": "ok"
+  },
+  {
+   "pid": "8411453118",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "애니클리어 HOT3"
+   ],
+   "name": "애니클리어 메탈 그립 손난로 PD QC 급속충전 보조배터리 5000mAh",
+   "price": 16900,
+   "image": "https://ads-partners.coupang.com/image1/tnq3QcqEhEvq9WoGtk1k14eQInlG7C37tc6pJ2gc13pj0YHTLo6U4rHBP58eK4n6KMgZDKsC4k6xbOF93pCW__X_eX5AW4_Er9yb27MjS83uxrtcZTQc-lWVNwIK0aF3fUNzkERuLET7HQc9FTN6S0ctphBiqaySl3VyEF5YXttjQQ0rUnpduWAZlxpKvI_DFtIsZVS8jdli13oi_Wuh7WCOjsb_bq3Hz68-ek4av85gZoQrl8qUhOk9R01FEDpSGNBgCkdNFJWL__lwlblGi9o4i6nRQ6muRQfV0qBClx6DO_yUusCI1D8gCHXW_3QYJqp3Mh-c1bFJpoMyAmhO2-QuHNa9M9fqw69InBUj2okJcwg5toHECGa7sjlHKwIpNb9jximNkLqgLdD_4hcP84tyJe9v_eQCedXT7ZcXqERphjzWrSSKv5ZByGJb9sMgWH8QjmU0hkUi4-f3zW_CCaAfUfV-KZHUbYjMB8zaDJIFDGwFw4t_WXckxJKG39q1UeF6FZVIrF_BVFvp-wNE4FF1EwTFDJKIjyCXrb8gCkSKBQ==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8411453118&itemId=24320958090&vendorItemId=91289701531&traceid=V0-153-2040993c5d0b72e7&requestid=20261224082930487213886685&token=31850C%7CMIXED&pt=0&slot=8",
+   "cat": "가전디지털",
+   "rank": 8,
+   "rocket": false,
+   "free": true,
+   "status": "ok"
+  },
+  {
+   "pid": "9734673787",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "애니클리어 HOT3"
+   ],
+   "name": "애니클리어 USB 충전식 보조배터리 케이블 겸 휴대용 손난로 전기 핫팩",
+   "price": 15900,
+   "image": "https://ads-partners.coupang.com/image1/kvDoOrB81R9fxRk7kr5XShPdUKbMBEcjyDs_6VlPfQheGbUz1MBEaM6HbG4Pt-NPotwq06NO2D6e1PuuKz1_GsM5O4NW2SpJq67LMHTSPfvbCkgEEatvE1_mKqPmXVF5hxH9CEBOfxZSN699feWD-jceBj6IZZKdc4h0fv193tjBFYAmAInnLPjdPBdPwj9saYKtA-ln8PdL4a8FVDm_VDHIaVzD1ztR56PukaXnANaMeneRkDE7TLd_TtZ3rcfU8CQfhW9d625Y4HUy0KAvd9QDhwvjESOD3JENCvBzDa-fLcyf4K1Yq0sen9QoP5MYt8sDuFyv3BUJSlxjxC9Y06adzVijT-MS121WSIDHr31rjENhtafObFNsAWCWwLUgGqogTF8A768ttRHE3zoEK8_n6AJkk7Km7UdaxjdH5jDky2ptsMYNNNPwL1YeSbqIlpGVx8JX2MLkL7JcC9rQ4mZpWbzrIEQymmD6tjzMVykUND7r6b5xVzl2KkIt2DMV_VKXZnhvrEjwfLdzRr9yXHo9uBnRX3LoQBg14Ptkz1URDgBtAg==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9734673787&itemId=20662280202&vendorItemId=87734973597&traceid=V0-153-93faeba2cff35968&requestid=20261224082930487213886685&token=31850C%7CMIXED&pt=0&slot=10",
+   "cat": "가전디지털",
+   "rank": 10,
+   "rocket": false,
+   "free": true,
+   "status": "ok"
+  },
+  {
+   "pid": "7706232248",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "비브르 V25000"
+   ],
+   "name": "최신형 비브르 무선 스틱 청소기 BLDC 흡입력 좋은 진공 청소기 + 다양한 구성품 V25000, 화이트",
+   "price": 168000,
+   "image": "https://ads-partners.coupang.com/image1/73u-xDCvj_jezTNB72-UNGowHZgMy7dyPldmnqNJFPzl3YShuuCVrVfopuSNMsDafiBzBA018HuHKj8sJ9AHT88SbkHMzVlsbUV8P8QEAXbV0kvG94g_R9D0VVrsGxbAKR7gRmI3YOj9vj9WVtKTWiea0KHjs8xSUgd4NRPH8MKJEfEOTmK1y6sB9ZNpv8B81_PsK8iJmOzsc1CUvgZpHjfHXHuG7JxdyxWXjydKi5c4eI0GoXNL8W8vTzVX-TYk4GgkyE2QQL_7hVhdaaVcOos1Sz525Jdal6lI430GT4fic2JyBXUp5TI2lSztiq_bnuv-2ug7a_yJSjbupR6AwHEbaeV_8yvSl2ylGRUgUJjo6Fq8Q4B63vG1TsdUqxS1KR-zR4b-yUbgEOdNViaEgqirrpBJlZ7peFcIgq3fy6krMyvLze6AVeMDgFNQy8mABHdXStcGRZkGsYO6KGkCBV5AqBX3tlxuVKjbTFYMJWpS25oZrlx89v2Le54Bq3Hfu8zwQKk05o0wVogCMPsf5YXJ_JkBTStIJg==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=7706232248&itemId=20645329542&vendorItemId=88421220703&traceid=V0-153-ee90934a4efc9536&clickBeacon=b4be4860-ff28-11f1-908d-ad6cef46e387%7E3&requestid=20261224082932079170107790&token=31850C%7CMIXED&pt=1&slot=1",
+   "cat": "가전디지털",
+   "rank": 1,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "7965303703",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "비브르 V25000"
+   ],
+   "name": "비브르 V25000 펫케어 2way 무선 청소기 가정용+반려동물 펫브러쉬 세트, 청소기본품+거치대+4종브러쉬+올인원펫키트, 화이트",
+   "price": 187800,
+   "image": "https://ads-partners.coupang.com/image1/jp6EGur6JA9Di0eUjhpH_FfrZJ7mDnachL1V-r_ngKT0HYwmEdLpirvm8-ryPPt-ZlX5gVvlqk-hajUhNjmAM1Iupx1Zr1swCjUA6M392Y2-6QbXsc5OTuUP9mQK40Eq3EmM0NAZFCvKhgGX3PTFmPTa32rmZI0ZgEKsfcz84SFhSDX0g032r3R1Q-GiLQX4EkyQv1c3RbOmdhExvxqCYXLCSy2tt0L2aSJ5HId8jMwTxLZQ1Vbti5h7iQqJ3SioXMypuqBQlYZql1huqdLus-KxtvBE8wgrwdvydcoOuIB1kHgodjIW3lLLlMk6rEwUkYsSo42wuy4wJFhp_vVgtKL_78wYKkg782_7LcjqhklPjTPqQQiQRuQuc_gEDCuyNqT5F0LT05x8ul2nnZs7OKNO36V0AEIF9gQINLaWPEn5LinLUnNfnLXRb21rMdCnxY1f1efpiRX9RshFR5DgAXs9VZUSkY6l59XSTozm2o-9Pw7KbzNn5c9t8qvosvFy9wOU_wtgMOTszx5bDrjhj57opypsTiY=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=7965303703&itemId=22035870231&vendorItemId=91893554178&traceid=V0-153-b00f26db0b5fa8f6&clickBeacon=b4be4860-ff28-11f1-9e6b-f752cc95ae86%7E3&requestid=20261224082932079170107790&token=31850C%7CMIXED&pt=1&slot=2",
+   "cat": "가전디지털",
+   "rank": 2,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8065072834",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "비브르 V25000"
+   ],
+   "name": "최신형 비브르 무선 청소기 AI 먼지감지 BLDC V50 자동충전 거치대+고사양 흡입력, V50(WH), 그레이 화이트",
+   "price": 198000,
+   "image": "https://ads-partners.coupang.com/image1/XZ9xVOW-9mDxWCsrXTCX5i8ozi4ubTN1WY0rMFu54lWNqkAIpW4jQ9OSiqsKW64qCP0mApjIcsiYRFoSqq2qMogJ93yGDIzD7fKliIyhXnKRvvsTIIfNUR689l7M0GVH4sxc3DbawcGEF2Qh3lQYSPHnLcEUV2tst9SkJKyv3kvXjf9hsUlNETC1fhvwCB5f0K6F-OID8IlIRMZexOUcC3axlAinf3m-EWFj-DjSjmqwrcaAtakTKlPddbJTEUk3O_8IPkeDSmxBcmaopzJC_U0b8fH52lY72YNOQEOvnZwS9Gquf13QrqlI69TPFn5yVhvPX9i2iRFXexiQWBr7TkYKtlzSQKGzT_ZvMlZJr2E1HJiyKS3VPCP0uWkfA1NeBtXQ4i2oqefFVYreyxBgXN-chgC-wwD6qj9iTc_MUpw2e_JmAG7SQjEkjhLovKs8O9IZ-OWXDVQXjnlisDi31o0Vx-p1W_dh4jgtcnfwAvvmzmEfedlUSf-FlgvPc-H6ax-W7_VrUSp-exFSBj6Z2qFaQhx74wMm",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8065072834&itemId=28618389359&vendorItemId=95561606295&traceid=V0-153-ce1e711243ec52d9&clickBeacon=b4be4860-ff28-11f1-8595-2fea716240d7%7E3&requestid=20261224082932079170107790&token=31850C%7CMIXED&pt=1&slot=3",
+   "cat": "가전디지털",
+   "rank": 3,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9785922279",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "비브르 V25000"
+   ],
+   "name": "최신형 비브르 초경량 무선 청소기 자동충전 거치대 AI먼지흡입 저소음, 화이트, V10",
+   "price": 148000,
+   "image": "https://ads-partners.coupang.com/image1/-2BK4IW1pTjYWOqK-2VdSb24t8uJz2M7Etp5U6OdU52KUHOek2xQZbZ_FY3QVtjX9w8McF0RlDFUMGa6i3ZVSyV-izqPrqkiejLnd8AyFoVKXJuWu7OVaiQ-KEwUo9SXz-oq0bu6WDRVbUC75FN_ZLqkUHm2o7kXRsYEOmKWifpWTuki1tYltCN_U0ZfTMa_hLOxAzsnX9cxZQqGsiAgjOk0WSVA7yVzbse8S-GjOCkKE5aU3gsDyUHOwAZBNw_xpqYDz47ukWbOOl0EQpC5iSqukH32EiXRUSmsetJUNyo-80tBts37RpQzuINMZsxQ9ejnRTkvtlADb-DQjoyGqSIuPAenxC5D682ENZofIN1cFKCUUzDOeSz58mxsb2MbvfEWhqSNGS_JE3nIaXUdCY_Qmwym4oUd4nECQe5kIN4cFAtLAQbY4xgAI82KXXfvAdex-TCgYKffC27WwPdxnVfRcuCXYbtLOBmfAwfPXDz4iC0R5ao88fO7g_cqM_DqeREK7fSr7k6KqqAGm-ugbKdQafbKebi8JQ==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9785922279&itemId=29298979896&vendorItemId=96218270732&traceid=V0-153-8a3807ce1d966a91&clickBeacon=b4be4860-ff28-11f1-aa3c-528faba50520%7E3&requestid=20261224082932079170107790&token=31850C%7CMIXED&pt=1&slot=4",
+   "cat": "가전디지털",
+   "rank": 4,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8234329353",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "비브르 V25000"
+   ],
+   "name": "홈리아 BLDC 무선 진공청소기, HA-330w, 화이트",
+   "price": 137820,
+   "image": "https://ads-partners.coupang.com/image1/pePrBw-NoH3B3_9xpVryR7Fv7CiZxuZyWy9pRKvcvxOdARNg02e3qNWaHRF6bfN-SMqwo0k2ZdkSRh-qczpMOGO68AOANJEtucuKemEREHWrkkgLqrbR7jZONBr0b90H6mrupoWc7jXc8kMwmrlkrn2OPzxQFMlxyUXc0cmWdX4RvNwoXAyAckIEdq6ACGcrv-w8L3Ex8c3nOYn6Nj37AB_PekOHTV-fU_MtQqEWH5Aeuyi5ciw4K__TGYOvmRB8gYD3LKDS-Brfj6cg8UBL27hvGzjptvpMx1V-HmbqBJt3Xa6AXdOyP_yhg1v0Uh-MWFFXvI9i2YKNooGmEPYLLUBiO6UFeAhV8OAmJkk3lUjQQIhZ0ZmFMb6OUPaX0OST5wQv8AynHd3Cny-7m6kn9exd_eGGy9O40dFK80A2nQtVWwZ9sULlc01ymh-16e2W6hUXmds1yhVetGySR3dw0RV4JWcUVAgEXZb_DZjo58sYtcHiMC1yfbMvKYqUSnyMnaGI-BQV0unc1RdzBdjTeJgG6JyDv89_0Q==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8234329353&itemId=23772129061&vendorItemId=95725585888&traceid=V0-153-849c5ae500c3bfe2&clickBeacon=b4be4860-ff28-11f1-8f5e-bf49b295c98d%7E3&requestid=20261224082932079170107790&token=31850C%7CMIXED&pt=1&slot=5",
+   "cat": "가전디지털",
+   "rank": 5,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "7920407663",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "비브르 V25000"
+   ],
+   "name": "비브르 스톰파워 무선청소기 + 물걸레기트 + 스탠드거치대 + 브러쉬4종 + 필터2개",
+   "price": 168000,
+   "image": "https://ads-partners.coupang.com/image1/Oa8fMBF_Z4ZtSB-iOSVqVFiXQ-5vpcJ4WnN2fvCvBaTnaRUMjwqY_OxuULcztEIVY8coAZCD2eNmh6uvpC6HGhaAMOIbtDnPTQmU5rj9fltkAmoFHxPj0QO8mMw6pvUZc_hGwEuMWc7jO1EJuoQ-zz8nwgrRly0E_7uLxlxhtFunS3o6Z8wlUviTZz3Grw3BAee5RdQmttTKN76eIjzdGW1mBfY4eAegmx3aQUsg0-sK7xhZU9lSTTExam4HQl9L9D83JawBaK1Ek-JuPDVbBzULlgnDsUgUJrirNgoqunV-l99aGMrF39HUAsGvOvLSUplXQeCiqLUWyly_DD8-4kRD0NUK2LJ-67rbHe-vS_aZvxgyF_3n4oXrQrXFD4FQOC-qfIu-3AmhmVbr4TFPXzIOB67f-ZDxeIRLX6qg8ZpsmzHzkGwoKQUIpDx--vhHBzEW5ff2YkUE9CCJdDIMvEkrWz-bqng58MQhU5KdOBVBDDqOu3xfXBCS3bQ7oW3LqrvcczJywBXCgq4EbF9a0o73lyEmkrS6lM2niIp_idJXQQ==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=7920407663&itemId=21757582997&vendorItemId=90172110494&traceid=V0-153-3576e4795a6120a8&requestid=20261224082932079170107790&token=31850C%7CMIXED&pt=0&slot=6",
+   "cat": "가전디지털",
+   "rank": 6,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8542720016",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "비브르 V25000"
+   ],
+   "name": "비브르 무선 청소기+스텐드거치대+벽거치대+틈새노즐+2IN1브러쉬+스테인리스필터2종",
+   "price": 110670,
+   "image": "https://ads-partners.coupang.com/image1/0Ja30I97jZQvXUpf0OjZT9iX-TsJqhh90QVV2kFWe-gbuNMkoHDhLXabtjACGdvaC3TILlugIJqctfiSFZDPxjeP-lLxjANOpZAG3fPB6NnGxqzZVh_D-X8lzRukL2Tamu3OVn35k-Nt-Ll4gap9bs3lChNspHqw-ABkHA8cAawklCkvF8D9RmkpeDNvEFgQoPubuaSklzAjNR_dbcRuAsFY1-ENzKSK5uRkLMEUbZmNGe7BlvR92GlWd69_CRlCGhO_RmW9VKijmEmdDp-vwYONFY5ri0GsN4KFcV-aqRUPTFhCkKdFLEZjSnw2SXUGG0Fhi1xUMYxs5LjUxge-P9vSpBnKeGvFY9rL-LVNeA7_tIX1PSwmWnLMyiIw0g79eCM4qFWSg24cGB2gxCK--XwphPA4o5OhIDzQTfrfL5kRYEz3ucrhzVtGu9tXtufTh_gZFgWaCKIMumWZ0Tz40HPdCwMML2I0S6GNgr0oXGYLaph-9yN2W_MR33pByaKesS_90q76Y-rZyXpYSTrdJqe3RBcnFVOoo19p7e0khlKdWS4S45GdO11xoik=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8542720016&itemId=24126680019&vendorItemId=91145744893&traceid=V0-153-0743995a2acc2c23&requestid=20261224082932079170107790&token=31850C%7CMIXED&pt=0&slot=7",
+   "cat": "가전디지털",
+   "rank": 7,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8584812067",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "비브르 V25000"
+   ],
+   "name": "비브르 V25000 펫케어 2way 무선 청소기 가정용+반려동물 펫브러쉬 세트",
+   "price": 199000,
+   "image": "https://ads-partners.coupang.com/image1/mD5AuxHeftsLCbGSmGWUJttO3GJ1AhbbYk3SgmM6JA4GX3_8q86ezawR3bun7O4du9_DA1DJQydQnAhVN6-jeZNnf9MnFpQPdE6iPMZDGSvQGWePsfV76iykMZ8fkC9MSrAr4ny1K4OdcFvPAfHZsga1FieRDCmgZUqDA3dzk27dk5MpvOod3ADYEW_hM1Dj4BoIvJvGftupNadfzT0qiN3nSkeTunrCqanTCyeWRcoOS9YDs1Qyf-h4K5ycGsH528vXSI7SM7Kq2aawK8hP94s5wIC8nlbvx4_ogBF6WoRVv6Mt0fY24KmjQqrROC06EN-gGhsA3_tlMFVyxl6qzx-n-MRultrMGB4YG4G6EUbKlmPumadIjXi1wF-2VTvPKiL5tRyJAjvAPGl2OrhFu7yKF9xHCyZSJqYo7Y4Qml-3V6xTVrC8rTurrQ5AcON9ibxqoHjTmRJ6D0iab5hie0gdR9aFG4CEd62CJnDda9Iot6Igxsa7XWTlobJ2HvwMH-yyIves6K4_wIYzRXWrjLW2qlw4mC54g7_kkGlNmKgg3Q==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8584812067&itemId=24886725378&vendorItemId=85352788410&traceid=V0-153-406ee49813fd9f12&requestid=20261224082932079170107790&token=31850C%7CMIXED&pt=0&slot=8",
+   "cat": "가전디지털",
+   "rank": 8,
+   "rocket": false,
+   "free": true,
+   "status": "ok"
+  },
+  {
+   "pid": "9572397910",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "비브르 V25000"
+   ],
+   "name": "디에스가추몰 무선 청소기 건습식 물걸레 일체형 강력 진공 핸디 청소기",
+   "price": 36690,
+   "image": "https://ads-partners.coupang.com/image1/-ETHebiCyQgd-9KS-J6yumQerdV8g_TPxS7wzZBo4JoMzVlbKgyaAyo-XoUwZAyTYRy3nscYErwVoIYjsxCbDpKJ05QMwFDLjToaPvSRtuSnqHrjGj3X0CSTJAiVoGontMOLHusVDC4Lbv5Zu2VtrkSbbn1oJ9XXlKm6_xMQOtp4MRjuyQPcfnxH8CjCfW6twlK77KRykv0Sjkb21Fl_Dgu8FyUt86lfAGxs_wejC5792MWDvcKBCj1d4Q84hM3QY8OOGvXnhK1QoIeWreykzPTifwNKZ8PQkkLW56NtNyB91yC5bcZAcNXZgwhFqP8qCRFtVsgFtNihu26nUrewe8Xts_MZICjZ0lZJrx6N0zjFNYNPo0Ikp2dk2HjFcBZtsjOHwfojhuwIK_xqMYA3tcoweyUy3l-kOQArk79Nl2XOU8rPzAcNyMPM2GC3eZhHGZHxlrKU5IYeyYJ6JxWRJPhCI3MKXhqMa4cHEenN8tWvRLcVUXoCxqNgjMgP0bb12Ycd-GCqv17C0q2sHzgNDDfVKYQW5VnuG6ZTflu8fgxJpz1S",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9572397910&itemId=28571619438&vendorItemId=96339791720&traceid=V0-153-eb254c70a6c97e61&requestid=20261224082932079170107790&token=31850C%7CMIXED&pt=0&slot=9",
+   "cat": "가전디지털",
+   "rank": 9,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8428051337",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "비브르 V25000"
+   ],
+   "name": "차이슨 무선청소기 + 추가 사은품 플렉시블호스 + 스탠드거치대 + 2년보증 (모터평생보증)",
+   "price": 98000,
+   "image": "https://ads-partners.coupang.com/image1/G0mocEjbaBOYTrxgGxyUf8Lp_CbNOa9YTjATGvknANrWo5fGqZzveU9i9mKE9nR_0s5C08UKSuaUOyxvX0mWlUJY6MSoTdRfXIKb7TS-lZCB9vDTq76zKHT5_9dNKkoXIuHQBbDADpe4dmq4hVqhCFFpz2uQk6beoVK1SJqgKfN2bPRUtyz6tqODEDYjhjHwkC32ztiJE48RAezuVTqdDUmTF5YLCIvFWmYM1RUQ9U6CzHiLAvuQ4-gJ51D9ViaL97gdPbgQy-ojHsQ92Tq1e-i86vS7QjpLXqIFRRlDjUk4rlJ2ss_4DAR10IQWnjJE6TJXUlyU8hfDLoMQuPQy8F9bYSHg8d-HNIDdkfYd7zT5irBxBnKPnZAd4KQTN9nfXAQMigQWtqpspLmAvbDBO1FB2rIeGtcd2ob7137ex9pslWGbaEFzooPGd3wdhQVArgeBFXJeeg4ZtodOHdVRfBd00UtrLgDvaFyaBHkrm3zwW5-hd93Fzy0JOVZ7HhHGBKT91fewhqEkFAW2GKbB_mXqtMNv7k4LRMxWw0P25JkW_hI=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8428051337&itemId=24380525750&vendorItemId=95275797898&traceid=V0-153-ef64f91f24fe3928&requestid=20261224082932079170107790&token=31850C%7CMIXED&pt=0&slot=10",
+   "cat": "가전디지털",
+   "rank": 10,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9738889089",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "아이룸 차이슨"
+   ],
+   "name": "아이룸 차이슨 자동 먼지 비움 AI 타워형 무선청소기, BLDC 스테이션 청소기 X9S, 화이트",
+   "price": 164000,
+   "image": "https://ads-partners.coupang.com/image1/PLDjVvRUsBMqAFCZPHghxXNW4yLh2DvqOzmqtBZXqKSBgfItanVQfjaGdEgWNIMWzT7fgd8LBujp2woMQpkfNXyVI8u58SvXnv97BOqtvap-Erl8V91FLUZyc_99nP2i6syWmhtk4fI46ZkSFW0lIbAIxJq9uq-KJqeHdTzMYoV1IADEqgOsaE-4S3rncjWfgRGCx4MK0uq67cqysq04gfWC0__hk64bDiV8_umKKosU4q3iCb8oKacnxNX1TV6kMwc0H_sqLaqui0TbBSOm5Sp2baIKTaebQJCyUPeTENUmeCTY7o1YfqWLn_XZQHmtQEK-tMaSvtstjBX9cYCM8MOcbSFbrXxIqugKsuchZcFdVxuwjM3Vnv5nJPCp-MznSLLXYzzlku8JZT4nULTqP7221wEZDNFhILFjUoH9-xaDIjsuIy2IGOSQzCkLdO1mGcGFzWqTZfouBP0UM6cWLWBB3is2CuN1B5Ix23cEHsYk29D23KnWQwwdl7Kf6oInpIUb-en1gFYqkvZTACbf9c7xy-l75yk=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9738889089&itemId=29147435122&vendorItemId=96070713490&traceid=V0-153-6c3845aa77f92bdc&clickBeacon=b5ac2ad0-ff28-11f1-b19e-65159a3e9cc5%7E3&requestid=20261224082933627058060867&token=31850C%7CMIXED&pt=1&slot=1",
+   "cat": "가전디지털",
+   "rank": 1,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9126460962",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "아이룸 차이슨"
+   ],
+   "name": "최신형 차이슨 AI 자동 충전 먼지 비움 올인원 스마트 타워 무선청소기, AI TOWER 청소기, 화이트",
+   "price": 190000,
+   "image": "https://ads-partners.coupang.com/image1/hqIjJZbziltr-95ohnIkPN9ISO9Wls91sWwGH21V7Cc_jcJcwucySQ_YaoCqUwTFPaAthMB0by16LXYzQkx2eAdTKVwRjjNdGM_70FdjlJ4_t4V6Ffe6PuH5FHMx1d2yBIfV0fKpvZwa-A8H2IuM3LXWkhuGfraEBuszxiSpaQLGmNNkbHi-1oJIc-n19VeOXdzDnI68AbrXQDFhqu1i8032-gm0dAmXHa857kzNhhgIC4g2C07u1Y2b07H4CqxVGnFhYyL_YBZXNGqF5XFqM566uyAeP6lJmUnWyiVZFTadIb0QX5WAX5oAe64yXk9nqRYjbO7qWKTe3UqHS26GpvzNmji6Xvzfe8cfJrt5VS3YTmJQUdJLmRzoIvIVZGOomu_u76STtKeWNcMq3XQ__DMtquEOA9PkUiwJvsUycoAAAbAFeAITKVCOGZ8vsghyro-D1LAuIr0cmRU-BEu_JyadZas88tAb7KUvobTk3ozlH4Ynwn6BBo4DNhh9MNfhj4U-KOU0MdbN_K1Nc46F74kxTYISLZA=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9126460962&itemId=26849445329&vendorItemId=93860944234&traceid=V0-153-8a0e64bc06f80bb9&clickBeacon=b5ac2ad0-ff28-11f1-be8a-8568c5f2d704%7E3&requestid=20261224082933627058060867&token=31850C%7CMIXED&pt=1&slot=2",
+   "cat": "가전디지털",
+   "rank": 2,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "7959752386",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "아이룸 차이슨"
+   ],
+   "name": "차이슨 무선청소기 플래티넘 S9 아이룸 BLDC 청소기 최신형, 플래티넘S9, 혼합색상",
+   "price": 163000,
+   "image": "https://ads-partners.coupang.com/image1/wWq8zR9Q-_0LwhetwffgmJMCdJUPlwqHmLSH0WWIlO6eoNosViqEZlWFRkpW108YtNzsN3KA2W0pKj-9rgXv8Nybssb0teC6VRZZ0taNI4T2hWpboYOeI8HfYkJpkglOqV24-pVYLDB7a6V68Slb6TAWMpeLPvuhmPzePF_5z-YIqkt6RzHQG--v0ZCAojpZFYpufJwQL34i_F1DxGz6jZtes5Ism61wdwNjnAm4d0NclPLjtfRTaBdBjREjCtJcXlOUCwZE682bFl2JIEkez4ry4MY7gJvccYsgS3DBIvwLlv3bx09gXRjl8OTfzqUeGsjoJUge_9Bqs-vcnfDKZqEGDmgO78bLkwMqiebXHR8-PjBIvrf0BQ3QMn8QHqYfkPRNiaBPGAIUlvyayNKJP_w-J5lxSIFzj8hTqHUA6N8ekccK4EnZ8oagvrtBLK9pIU0zmJlHwBF2A-wF2NBXNTkHsbRgudakFJf1kpsCeYll5DcqJ8ieq2ZUwVm8lmDqgsjVk6rJLl1fTR5lSynaS_zjZOp7Zh4=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=7959752386&itemId=22004400986&vendorItemId=95032076987&traceid=V0-153-db82a04e89e4fed9&clickBeacon=b5ac2ad0-ff28-11f1-bf2b-1e152255123d%7E3&requestid=20261224082933627058060867&token=31850C%7CMIXED&pt=1&slot=4",
+   "cat": "가전디지털",
+   "rank": 4,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9371495057",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "아이룸 차이슨"
+   ],
+   "name": "아이룸 차이슨 무선청소기 BLDC 핸디 스틱 진공 청소기, 제트클린, 실버",
+   "price": 119000,
+   "image": "https://ads-partners.coupang.com/image1/FIOyfVZJdDa-9raYFPxsQf9k9NLXh_n_SvNr15QWgNtd9gPF2TcC_G99D8t8r36RUTa4Cb1LJP84Ltkmreo6MXs5tXtKT7S71K1-0JaD_SmcFPK18_-fakqWYokj-txkAXWo71Nf77_hMM0g8HGf5AfPSFtW7MrMksLfG-6NA9vzy7vKl_5t7wL5thkU7mXbOXNzXyWqzy4304dRtDFHlxZlK8Me1D1TykYmrcN-4rjupwx5UqiulTUrs1fvRmlYaOql9EQd2MwmfUspg9cfJtMZ65l002KyH4Pqcia2gIoa7Pcudy8KEUXjtra6cBjhssbRQR0AHsCE5J9xoac-OAINlVLkuO4z4AXHU1mOv26OnszfPYB-eStxYoNLM7vJQ3lrmEadmJIFw9sPAv7b6jS1g5IksBKX-E0UIAQT3yMiejbbuJSh8G7-j9wvF1Z9gcCaSgjbOE-ZtBY_NbaIxAq2MRbRf8SFX0dRGp6_IS0162xcv-w5KsMe5eUM6ciUGUyWKEp1y4WTcSM80rk77bxxDVpFxQk=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9371495057&itemId=27815255378&vendorItemId=94783502752&traceid=V0-153-2196b57063aff169&clickBeacon=b5ac2ad0-ff28-11f1-9dd9-2000d6b4e8c4%7E3&requestid=20261224082933627058060867&token=31850C%7CMIXED&pt=1&slot=5",
+   "cat": "가전디지털",
+   "rank": 5,
+   "rocket": false,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9472159317",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "아이룸 차이슨"
+   ],
+   "name": "아이룸 무선 스틱 청소기 BLDC 흡입력 좋은 차이슨 접이식 진공 청소기 R9",
+   "price": 99000,
+   "image": "https://ads-partners.coupang.com/image1/BNoA3T7NW1oBqMVZBGJJTWVvoAxAhU0U0Q3sT0-q-hed8Q_QYi30KRulta_rATrmJyoJJHAk4iNUu-s4ogga5njfzXJ7oJ0vsatmRzaOKef_jhf3yEwc4yTAIwVQmpOmecroJdpUyPR6i6otZQNpOOVsxtMS5KWcM14dbz6AULJzZqP7NFSA73G1v0TCzbp_07p52q24bYwOuAVos5jMZleshozi_6UJpWwfOTfS6ZKCUEizb9XRVAkyUMYDczjO3--0zmk4Xv249IeBqgoA2xT5PPdBlbftcw9O19hdUiorD83xMSlYLe9yDcMYMTda44i09uQs0FMaVv3j-cSriMk04NBTewZUqytCTaD64KbKSa-ZB1j4KjN12LhSG1Ocla1Zn_9W13iKVt0Wpmxok3jRZ1Ce1wwF4rw3YixBL9KKSACr3n9ErhZH9emOceAMGeJCfTR0e-FQqKQSvxiGZQDBQH0odZNgiZZi7IZL69zNPjge79eUl8lYWqZDRkIda0-uZYuUrd9wKDu9ZoyUbmGOMvVFWKEjtX0XJVLKxDBFAf4=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9472159317&itemId=28330195322&vendorItemId=95282591083&traceid=V0-153-4c028b920fd5941f&requestid=20261224082933627058060867&token=31850C%7CMIXED&pt=0&slot=6",
+   "cat": "가전디지털",
+   "rank": 6,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "7187850988",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "아이룸 차이슨"
+   ],
+   "name": "iRoom 무선청소기 AST-009 MEGA",
+   "price": 108000,
+   "image": "https://ads-partners.coupang.com/image1/5b-Ic_py3oiWB-Qn5e54qikoNJss58iKXFMsjib8e9LAGH4u3-3qYkwJ6Z60pHwoeK05w8TJIR9W3upQdwGzebjNsRISHJbGjJ2f8PEUFXNbA8pvhpbQsthtDRXvWdzocXeam-K8PpAjpNC6czT3snaAHY4GX_lPVXepXV35TyTXVJcWpRFwJkW5te6C-vUx7e9EONOR9sYlyigUHCBfIgFYMBcVkVdBGdkhD7gA8V1dVMRTYLcFXl0_3eMwwbv03mxzkaXw430DMcmru1GTJlM1Or-_vmEebgkfG-TZkVI60H4rr0Uu_EURGTYaU6ZxJS4kfcfPtjbL6bgxkn0IT2vN5J_0E9cDKyQxPkBXmdqk34j7z2zm7yZIMpQAefUYyp6afeqfAs677WpaTcFxhK3tBk75caeaaV90lWeRC_aN7OVWj5xcG47V9qo_oWbpT7mjHYpv__LljkmSuWlN4NL_sTAw_HSYipc9YSavtAG1iwWIKRDfOzqWBJvcTXB4enwSgjnr62jPboo4LAAZbw0FCqYW2-Sb6Y4Pk0eaQyUeniY=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=7187850988&itemId=18141659259&vendorItemId=95407656009&traceid=V0-153-51602b70283fc009&requestid=20261224082933627058060867&token=31850C%7CMIXED&pt=0&slot=7",
+   "cat": "가전디지털",
+   "rank": 7,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8371448464",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "아이룸 차이슨"
+   ],
+   "name": "iRoom 윈드포스 무선 스틱형청소기",
+   "price": 139000,
+   "image": "https://ads-partners.coupang.com/image1/I4obYgs93aERIciiIwyIjOiLzV7hey40tEZ4DsazZcdYa0NSekqBoh5vmjBh9xDqpzZ2-redbrt-OMVpTIiEqRZ6THMgZWwDuN2AmtSRAt__BKYO5VU_5woNPbJGdXuIf5CIVg5OCx9jvQCS83dqtG8fJPwSLfSF7nZH1y_CAQm4I5Qrw5koL5iJRW8L6Zi2tvw0ipTDLm7CyIQdizSVnQaZjH0gAjnwIUblbMoJJU5RfCpb6oL-ByjrrCa7TPL1oiTPlmLCd0ZspMLC-zxIR4olN4KiywshVqsIK5B7cBG6bj0bFv7mIDD2_in58NJxfVOnPcCr6xE7UHanXG4vfzuxCZxlsDkg6clOFy1mtZaO36QBf3SH9iy6nvwqI36JcLtf8VKEKoxKU4pFpvOSJZw7CkkAUZyXzLjp6nF8fUgwZEdZb1oNNijZxnaaO8yrntpVg1m_HV6lRN10DbGPjYW4g2_JbIh5Vz6Ff7wCd9dgVpzEDWz_PvFqK9ydPGGhGvCExrjl-JLbtCV7KIpGj_ckPgSiI3Vmrcss9LevrZupV2k=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8371448464&itemId=24191080717&vendorItemId=96498950187&traceid=V0-153-03b11668f07fb35c&requestid=20261224082933627058060867&token=31850C%7CMIXED&pt=0&slot=8",
+   "cat": "가전디지털",
+   "rank": 8,
+   "rocket": false,
+   "free": true,
+   "status": "ok"
+  },
+  {
+   "pid": "2149137369",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "아이룸 차이슨"
+   ],
+   "name": "iRoom 싸이클론 차이슨 무선청소기 AST-009 PLUS+거치대 세트",
+   "price": 98000,
+   "image": "https://ads-partners.coupang.com/image1/wHgQsEX5AZhB0_ZawI0v96QmuPFrQcMH535okiuZa6ahf5zasEDAHq5STAyUHmuWvCIQ9NeCf9lOXSalBokwXufMZTkPDM3XltMR_MEejK1j0UrIWUbDYaPeuEc0s5_18rnwjv3uf1mslR0s8fAm34ffqxEGKsiSdUaANNbcpO10Aknv2OqYJSgNXIuWOl6okMXyrvHurehpxRz7l1fgIV-kPJaMdcxH2-UBIex4IR7I1GUd_yVhGEZazFPiLM0U7CzrO4GpENI0hPdPLUcis3OqjAQzXfKKrErG97PnOfATftGFYUp5JCUrsodLGIA8a-Q7WgHbqpZaA7_-QHRlrRYialL5qPpmSkxkk9yJ-Panbjhbd0fsqRIfupHVvNt-7RpnNjI73T_4UsZ8Vg5PC8caTo8NHFHWTJJ0TnQMpN05ZhcxtiXbrVml3iDan5UbruCcGrBvpJcBEmg-wkoWyd91Lo6BbgtIL_aVKUQhhmabs5SJAIx0rk3A6Qo8w5TZ1KDCpBAHG9Ac8yBXs2laBC66msyNcBvb1bQ6agb6DakarpCIHu3K4JazwuY=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=2149137369&itemId=3649697650&vendorItemId=71635193706&traceid=V0-153-754f8bd4fc135348&requestid=20261224082933627058060867&token=31850C%7CMIXED&pt=0&slot=9",
+   "cat": "가전디지털",
+   "rank": 9,
+   "rocket": true,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "9300925480",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "아이룸 차이슨"
+   ],
+   "name": "아이룸 차이슨 무선 청소기 BLDC 뉴엑스나인라이트",
+   "price": 77820,
+   "image": "https://ads-partners.coupang.com/image1/IQuWH8AQtNv_vwi_IYkohpyu_oMsMVlIX9dzMqhOBKE7z53pGCNyOzhHljHfMAPWAn_Vp_u3G40ZdVgn684TAU4upFSdHMxfWlUGvxORrp8LSf4OcDv_AUCzVcOq9Xw2lZxWuOvHUpt6VXl3mAi-4qJkh3oyLqvfxW9ikrrbonC0I9CUeSONdc6yCNSuG8KVggX7AgmJo6W3UiByhpxOD0GZbysUJCLJx07JlqfiEfWDeoqHpNSQ89jkPfCZQEwyR36Vin2Mf0TXxErq5MHrBZsRHHRYzEUOHTDFSX5KeuPYc2sWsLHect6-TacVSSlKQS5R4W1pNrtk8v6ODgvZ5gUdmtVvPOnQ2zcaEkoxb_aKrmQWA_tkfzLRbvBqglCsNdQ4wfcect_HYCcrNsK2F3X3kmkHByc3QmcbZvhhjJyCGifOOjTmh7qJgajIVFwKHC87MBj31f2fPi_LRVsBD_nWIU8_vwv-fPzHPjNbuym1k21Q1wdxEP4xMqijsITMBOKiP_K1riiuicYZ1O4sEtS8c9JKFZxZhm1BnmTJL0tJg14=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9300925480&itemId=27552898394&vendorItemId=94287349851&traceid=V0-153-4a81341bbd3786f6&requestid=20261224082933627058060867&token=31850C%7CMIXED&pt=0&slot=10",
+   "cat": "가전디지털",
+   "rank": 10,
+   "rocket": false,
+   "free": true,
+   "status": "ok"
+  },
+  {
+   "pid": "6382734592",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "리빙웰 에어프라이어"
+   ],
+   "name": "최신형 리빙웰 30L 특대용량 올스텐 에어프라이어 AF300, AF300, 실버",
+   "price": 260000,
+   "image": "https://ads-partners.coupang.com/image1/yzU9VFnyeuhvY3EgyzfqRGUunANeji_W41dvP30Qt6oi0hPu85bYR09QWpyuatLLGJgSjaY0gk51258bwNW96GZEFhr7kfnTgMMPRpaARaDA_jIxjyFq_hg1mEhQAjvHDBOt8hbvbx-AF6PS6TU-u-cT54bkNxhOGvOUTrss6z324cOLAb-aXzcY5o8KGpH-ZT14LFkYTZ4FHOjxfAT_QjqqY8EWdJ8bDfPP9Cfa2cY2012L6Y6awXIx0WcOd_nAN3nuieYmWU2jT_TCISUk3jkOtBVqTx2e01IM_mCM31hw3D5vsN8KtC2lmCLHgXxvxtJ8Lkx_OFu63bXu_HPVKkPubwsl-O0tIz7pLM5a57DP8sNKON_XyZyjvcb83McaY9gcsa7cJ26glx2TpO5f9e-ylj7UB0Dyb3aljALZvDm5mx42WZWTE1ToCJTBQnpb4g6uUoXfkSdTYR_y6-mBAT04_Pa0Q21KU2s-t9U4bvhtoZMXEFpYqBtCcyfRRnd1TcBda4mci0J_tqzc36TlgAJb9m03i_o=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=6382734592&itemId=13568653474&vendorItemId=81168891871&traceid=V0-153-6cc46b4d9658548e&clickBeacon=b6ab7260-ff28-11f1-b7e9-794006275c2e%7E3&requestid=20261224082935281097872475&token=31850C%7CMIXED&pt=1&slot=1",
+   "cat": "가전디지털",
+   "rank": 1,
+   "rocket": false,
+   "free": true,
+   "status": "ok"
+  },
+  {
+   "pid": "1730725229",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "리빙웰 에어프라이어"
+   ],
+   "name": "리빙웰 스텐 에어프라이어 대용량 16리터 AF16, 화이트, AF16",
+   "price": 147700,
+   "image": "https://ads-partners.coupang.com/image1/RrdMTsCHh6A8_UdFRtX0FsaPQbGxj6LebiyKHb9b9gb7ZAKt3g9z6kGpMrGs8S213uqxT2ct3G1EyNSz6hxAdl7QeZABWGS9-UAuwKltghknsjbyCA3wg3ohbm8naFfYJBgkLEwIif25h-cfPAJ1C3bDPed9-C7lFY38VD3Y7FmFXvqmJMtclDRrRl7dGuzuR9LiMr1tQoiiV3LvT5uFjzSmlaFJyuaS1YiHDQa_BbHqx5w1z7E350DV8QhlFn5_VOini_JHwsX7aqZhin7VoH94JkURcVNs9mMeS9IebzojfFyTn4R6W6HGfHCmMkCOrKRSt7NFcigDY34IU3QwLivc178peJnXk_F9bVncSS1mmZlOdNzQPFvzFJkeyIKwKntgsdy4aRvrVvZsbarg4-LAmvypmQ4mdbyIBgWdKKLMXREXfyT2kegiOv2lv7AiMLXD8BRVFd1ZY6U6zwrMSGBM-s9xkvcjm4yfWrlb4fiyqYpGs0FjkXx_XZITQgi5GDKa4deIBzDdlvbr1WoEBgQbKlsnQz0=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=1730725229&itemId=2946066163&vendorItemId=70934600865&traceid=V0-153-eb73d93fbaa819c7&clickBeacon=b6ab7260-ff28-11f1-a99d-599463a1da6d%7E3&requestid=20261224082935281097872475&token=31850C%7CMIXED&pt=1&slot=3",
+   "cat": "가전디지털",
+   "rank": 3,
+   "rocket": false,
+   "free": true,
+   "status": "ok"
+  },
+  {
+   "pid": "8803436851",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "리빙웰 에어프라이어"
+   ],
+   "name": "리빙웰 듀얼 히팅 대용량 저소음 230도 직화 에어프라이어 5.7L 대용량 신제품, AF700, 단일",
+   "price": 129000,
+   "image": "https://ads-partners.coupang.com/image1/qDrTaCd8-TSukWhrqMioyXQYjlOIy9c5mlZOhbnmj5Uiylid4DlCPkVLAyLBJhcL9hmpXBF3E30M41UFjiFiQ1vPUjUWToiCt0a1wcNVky0-NxGtyxpoNTRMopIVBM6nZU3imUBoBqBjFtDc0j5JxgF6V26ezj9cy3XLYA49RpG_FKHyp6n9OGbD4N4aTA9SQ47gxisQpG_g_88N97PAUjCvgnERzK0qAv-JH9a3lbM5lRRZH59ikUc0KYkrwQCc7ryRvm7u3SmfXusV-ZRiAqtoLCIxWIhiAZTl_6EFzvwXSYduWXODI7KkM2Is8Yfe6LUZvpPjrotZMnJ3_1MuuEhBZJy-xjYAHeHLFsAZgJ1omJtLNAIBg08NtRLwnoH0NUfalQ25BFO7hmhYHzLrBEMgsBqOpVPqbiJvHOq5h8ZthH6vHCcSzKRD7HSqwV2qdipkJTysbojy1TiC1bjLqx8sRQdS63VRbEpvgJEcWaJ3pj1LOTy6xjxx2OnKSDk0_6KyrbR170gxoU-pGCRIyvD9tCeLFbcG",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8803436851&itemId=25636578211&vendorItemId=92626646375&traceid=V0-153-44002998f9c4221e&clickBeacon=b6ab7260-ff28-11f1-a9f0-a5f34e8d5372%7E3&requestid=20261224082935281097872475&token=31850C%7CMIXED&pt=1&slot=5",
+   "cat": "가전디지털",
+   "rank": 5,
+   "rocket": false,
+   "free": true,
+   "status": "ok"
+  },
+  {
+   "pid": "9568076719",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "리빙웰 에어프라이어"
+   ],
+   "name": "리빙웰 올스텐 4.5L+2.5L 대용량 글라스 에어프라이어 올인원 식사 냉장보관까지 한번에 /네이비",
+   "price": 127380,
+   "image": "https://ads-partners.coupang.com/image1/7Cfm1FokISJjA3e-7KKCFguyb1WDM206NRHDJXTb7smBNEFga_IwVPVPyMKu5gettQWPLi-c4ETO3WyEESLrbhm5vWKOxAPVGNVCkD6XqSYECaBSAzqc_jN_TVXMfazu1lKc-jcrlHuTM0_6hIfyLIzQ5a_hxN8Ijbfs6qMweg6a6LuaEA6Kh-L_EnWH2lbsCvkFcjD-ZF9-ePT-7i_X2AV5pA7VWJ3hlkNVYvI_lZk21D7JWmZ3UPYjcvGllYdJiZAFwgubOlSy0n0EA9sSOmILxZAwnxvQOGaCWRHKNAGr12X6UTgD74XvqZAEOo2ICiu_NMs6iLPVOX76yisrYkDQ2Fthuq2RYf90hn8JerD310ihf5B3MsiHdsSWZsElwvx77E6Li3FxfOPm_4gl1IaaIihUiGle9m-CUarS_EBxLZcnweNpCIo86wkYUhLSLAm5LUBVcRv8eDuIp3cD73fxvXFlK4nMTQ92KI6yzLgdlCeN4i44PHwU2azdWrd8P-2J4DoDmcExKvNFcpMGsrA9uRhr-8I9zmVMMzQRqafdb6_L",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9568076719&itemId=28556470850&vendorItemId=94586617647&traceid=V0-153-ebe436048f23a553&requestid=20261224082935281097872475&token=31850C%7CMIXED&pt=0&slot=6",
+   "cat": "가전디지털",
+   "rank": 6,
+   "rocket": false,
+   "free": false,
+   "status": "ok"
+  },
+  {
+   "pid": "8715437591",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "리빙웰 에어프라이어"
+   ],
+   "name": "리빙웰 투명 글라스 저소음 에어프라이어 5.7L /유리 바스켓/대용량 에어프라이어/GL770",
+   "price": 99000,
+   "image": "https://ads-partners.coupang.com/image1/LVMokgw6k6L6bb3lLR8ElJ9r3BXOYngVZE1Fw92vlKkz_jx21ZIAdzxrGoiFVsCYFN334svmYbyG9kuwaa3YJ4XmnsUsu5lsq578iRfH3hLRs0H0xk7B3ICQfMVtPnbc6M1RPdQ_zOXnxeLGkWdlGtIZouKr9P2lK74Sin3El0Lm6Y3iiHPhuV-nEtKcktzfIPBMRgYcV0q4M-5eUbAKrGHMYbywAjNFCVwrDzu0ygo27mD4weh9SdF3gJclfntwRstdADzJ3CkqYZZzw8-kB8SgG1Dpi3zHucxZ0y4xAde7uabiVb2FuDpIWMkavTjYLBHhgrZifuHlwx7Qj2O3CsDMyN6vxgYPFM6FsiY4emMaklqdafA_-IigqXUfzR2uFCaRO2nPWWSDdzd-EZNsB54ikqMO8JcBIToRsvt701jkfjTxdhlRNfK7bhsXWpbfxT4BeHS2aW31gbeINfrZezU_dcnMGr7YbKzNtE8OMuVR_elXwbc8opuL-m6_Nh9dM8a5lAVD7XIG91J1YHGWS1V7a6vc5Rv89ctbBHWxZqUiJEMqXTLhUjJQQD_i",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8715437591&itemId=25312748275&vendorItemId=92307832674&traceid=V0-153-cd18e3ba4155d9ce&requestid=20261224082935281097872475&token=31850C%7CMIXED&pt=0&slot=7",
+   "cat": "가전디지털",
+   "rank": 7,
+   "rocket": false,
+   "free": true,
+   "status": "ok"
+  },
+  {
+   "pid": "7124168526",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "리빙웰 에어프라이어"
+   ],
+   "name": "리빙웰 올스텐 에어프라이어 대용량 12리터",
+   "price": 129480,
+   "image": "https://ads-partners.coupang.com/image1/b-w1lC-jmEVaYpqOb5-cGzC94zPCUSfZ2YV1FYD0Y4WLTyelU5akI1arfbqQPo7a61qJHSzLRJOYtvc_ADsGigMotpdAi3FiUpU1kcIaTvx5L57ua-t3Zte3MWtwvNn6VJdX9bP_o5wAF8xuNsX9OnD-RYqulZUj8ylGL_OFmDSjNB47wTtCmOeB5ig44lYGfy80L_Y5qH_cKzSxSgMmtcKjrtwcbtHorWlqPWQi5i_7ddIzQTLlWjTG3a9GzfsEM-goc7zn2Dducf2_sfBcMVG4QU7J7HxYlWn-ulnbRtwA8gf4S6ZvKdpqAnuVJIEP8hqiRaC_2JyrM4fOY6LCKg5kO0reKCrPCIipfr8amgfZ5j-JTXvG-wXqYkG-rxqqLy8H_DuoygcMyOekI2m7Wo-4VIyHVaDwrnqnV48p6f9apRSzBTlz-TBVInUM9bKMr2UnCxbzluIkBsUUKUycSkvAI4GHNb8ofRQvXObyRDS-AmNLy9AZyclnPxbHBpXabGHhLmRN6-p2FDlezafZExiiPPiNRtgAdnv4z8-H950Xnu8=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=7124168526&itemId=17844888765&vendorItemId=71532495840&traceid=V0-153-bda40de769fc1cbd&requestid=20261224082935281097872475&token=31850C%7CMIXED&pt=0&slot=8",
+   "cat": "가전디지털",
+   "rank": 8,
+   "rocket": false,
+   "free": true,
+   "status": "ok"
+  },
+  {
+   "pid": "291805353",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "리빙웰 에어프라이어"
+   ],
+   "name": "리빙웰 투명 에어프라이어 다이얼 YD-55K07A",
+   "price": 72550,
+   "image": "https://ads-partners.coupang.com/image1/u0cCKivUuf-vkhUXu3XOX7RzEzdIxNBzZs9cx2UGQX3OQ8W61mjHTpHE7ua8tpBdESF2l1oP0m24QdWrZJiUWF9mpNytQlTJYD50u_ivDK1uLEGNrxtbMEr1VmC-DBcHDV5_hMWsTHEoKXrIfLL3k_uHuVvS_a5kbbZOrNOR6CNne8ps7-ZSFAz06MEQNLGnfibf0_wb-TFMnPt7G35ty3GMaQNkYsSFk_KmoWpSZtaaNeW83JOzKQhfL0Za1xJ1OxQ-yx6eKn1OKPJ-8_Sz2QIXlXaydhgeHG6DlVXNiUuEY8AnXAOCFJ8wrV46jwtR3qKvwep-Yd-U3fROjJ29nAp5wmfWJi3UKdcApq3ElKnmiY_ZqyhXvlNYb2kUn2AEWj3Vnz2n1mPVUHluPJjhDJI46CWr2BTPGPaR0CxFcdIHW6ngeCeX_D3lxt6hH2aW8YkqhrYa4TS4XPIalP_MgpzcRU8ex3Y7FzAIAk0vAZ5A1T2-hgzYuGVvR_xnL5t7X1HWuEqR42kNI4c0426r1TOzEF9KVs9aBKoHRV7bG7hsAw==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=291805353&itemId=922922612&vendorItemId=5296023910&traceid=V0-153-79eab518c651a2ec&requestid=20261224082935281097872475&token=31850C%7CMIXED&pt=0&slot=10",
+   "cat": "가전디지털",
+   "rank": 10,
+   "rocket": false,
+   "free": true,
+   "status": "ok"
+  },
+  {
+   "pid": "9079344777",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "한일의료기 탄소 전기요"
+   ],
+   "name": "한일의료기 국내생산 저전력 전자파없는 카본 전기요 이중 프리미엄 탄소매트, Double(1350*1800mm), 윈터블루",
+   "price": null,
+   "image": "https://ads-partners.coupang.com/image1/gfCHOOk7keJGCOdigVMSB23rCAkWfUbKDyL0d-RSvSvn6V7LsZzZBxND1Hfbd2qgVu8OQZwD0pb7EZexKsdUM8rdHcsLFkvRJAqAK6uaQaam-HbTWZwh7CvssZSVx7-S0RwoTYNWAP-tLZXW6Fj9obrXtkudFI1iuKY0EzDIUWRshYWPZBzzAjpIeJjOLGQf_UzPW0rbJtAtax8QSOrj5M9QpWXs9ctY8lT5NTv_6EMdzZytXcGGE76EPEPbE2KGXjXbKoC-4x0E9IugPjKAmIhk_SRpAXD7OShvVCPXiIh0gySHVIs-3pni6jE29_JjQcge-3T1JU0mj9k2ZGurz6GhwWslpGzLQgcWcgTkYqZLjZ5ayjEQ2B7XPqBxjIhZJBZdIOYGjd5qO1OtJ08ckZvn3FZZKUGD2riTrLKZsynEzaE7Z9QZBTDKlKCSFK_U2jAfy4fLFtF27ci_HatsdUfM6jGTGiWQmLA_KL7GTkB_FEkthwnbQv2ZVZ9WZxcwZK26U_5C5EBXEo5k4qAhYUGuXksD3qQ=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9079344777&itemId=26671672990&vendorItemId=94066018878&traceid=V0-153-f33e21f94bc5d044&clickBeacon=b06a2e80-fccd-11f1-b204-45134cf93cea%7E3&requestid=20261221083258235140587741&token=31850C%7CMIXED&pt=1&slot=5",
+   "cat": "홈인테리어",
+   "rank": null,
+   "rocket": true,
+   "free": false,
+   "status": "미노출",
+   "last_price": null,
+   "last_seen": "2026-12-23"
+  },
+  {
+   "pid": "9096338284",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "애니클리어 HOT3"
+   ],
+   "name": "루아덴 미니 휴대용 usb 충전식 손난로, H-W-08, 토끼 손난로",
+   "price": null,
+   "image": "https://ads-partners.coupang.com/image1/2M8snp60DVLxMBSY2DO30v9kFvtI_bCkQhqBxE-Fvg6wJwK0ET-HgPICAQVcN8192SwNDz0GN4tAq4hHj_c1IChWTD4TM7dDuAXqEy003E4LEgfQt9LGB2mw7wiUz0uGYifGYFoHCwn2DERvW7bq6l5B_3fMVH3VQUg0rYI7OvivzgwYvxjhLu_TtkRY90veqKR9C_RpDxG7ptEU8CwhQRxfb2k0do328oUPm8b813dSfNnqYrVPKpJeXldpB0178cf2Uo0oS6iYMUSDxgUoe_1qch4Qs0Ox4pWmBHjLxrkfUgISDDKTavWOyQmCTn4ouVm2niQfNhMRuDxy-5L-sQeHyGXMOLsv98YzqBbyRkPncu7-15vyJWy4XySRsmvcpR1iiD17I3ZvyfoYt4xQ-kSso0TIOrI2PQFxaLlvzXaB_nUvF9TzRKCaXb1FoWT0ulp9SrfWwPfRi0Wlg6pTcc12dG-h_bcR2APdRI90loH76llGBCzdOvdBV3UTE7Ub6yGlaJcoE-TUNMdOssawpY0muP-J4v-5iA==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9096338284&itemId=26737572364&vendorItemId=96244709218&traceid=V0-153-c773880823742d65&clickBeacon=6ed2c110-fe5f-11f1-906e-72d2ab491a01%7E3&requestid=20261223082845911190805779&token=31850C%7CMIXED&pt=1&slot=4",
+   "cat": "가전디지털",
+   "rank": null,
+   "rocket": true,
+   "free": false,
+   "status": "미노출",
+   "last_price": 24150,
+   "last_seen": "2026-12-23"
+  },
+  {
+   "pid": "9726218691",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "한일의료기 탄소 전기요"
+   ],
+   "name": "[두툼한 27년형]일신 한일의료기 전기장판 탄소매트 전자파없는 워셔블 전기매트, 퀸(150x200 cm), 1.베이지",
+   "price": null,
+   "image": "https://ads-partners.coupang.com/image1/9hSBL5r1XN6CMT2_9iOEEuju4TYuIDLJTdU156d5yh6g9hJmXuPQ9qN6d6T8Bce-a0pGKfn9DMQxzYfhKjzfqxou7-nfNdgfF3CFja4VmwbPb5dbCMPUWmLA54RMZfndXIMc60PF-b2lGVMgyA6H-lFq6J1q270eDZHseLYCYBAtBq0T_hLjnwdB_amHHFrsa78WOG7wieJNzzmAnDQ8CinqkO5U6fli1xGBWCCqInJg1DFRmhlSrFiTGY6AZOJ66f_Vcf8hp9ZhqF3tvuv1fgsr7f9uEyO5LN6UqvbCT8TJ21e3yVonCH11nUhJwaUAqQCbLdrVfaLDDKm2Mzotc6dCYMWnbzVd1YbKaj4N-azLzzl_gXKn91Ri2uhPBWxhBs-Ie4JgS2rOEfin7qVJNPAldFRk7TpoDgyBI2qm31lr1SecSoeE1TM-ee9QfDv5AlA35XYaMmJy0G-u03TRX7wc7TZ_Qo2FP-f37sxXo4nEkV_ieljO_nAakbPMrOCrujZj4qlMx83M6nro7n6osfaTcJewF98=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9726218691&itemId=29584682117&vendorItemId=96030944877&traceid=V0-153-61fa2d880da4784d&clickBeacon=b06a2e80-fccd-11f1-8e2a-b1e9074baa28%7E3&requestid=20261221083258235140587741&token=31850C%7CMIXED&pt=1&slot=3",
+   "cat": "홈인테리어",
+   "rank": null,
+   "rocket": true,
+   "free": false,
+   "status": "미노출",
+   "last_price": null,
+   "last_seen": "2026-12-23"
+  },
+  {
+   "pid": "9730488696",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "한일의료기 탄소 전기요"
+   ],
+   "name": "한일의료기 EMF 전자파인증 탄소매트 워셔블 카본매트 전기장판 27년형, 2인용(더블) 135 X 180cm, 모던위브 그레이",
+   "price": null,
+   "image": "https://ads-partners.coupang.com/image1/FbXPe9z8UkQqeO4mFdxPimTW-NGx_e6YKWPF9IQ3ItnUKjjojCjIvOAQOI0RuVjL1G_RSdgcYrn7iRFQCsj7yYDxYKO_EJSka5jL79dTC7UXX9MSXh8Lqb_hSH_CtV7sHvenU35PuNBuk18zs66tPDLXVJywtogbxpLgJCKk4wiSjgpcJaXFsMlsiHVyfe3c5h_VrwxmxPNHRQki8DNj8dp9sBy1-BHVYMfi7ud6lmA-7uhWaqTl5iv4-PXMd2fMFlTnE81hbZzcAjuYjyk5HcvlJVJzT6GG7t5qPikhrAx3EdjjV3dlGV1n9iSfkwcrFOzy9RDtBmLrew-0ja2ozsUJel2q8gALUDlIJqRWSB8V5fTRU1QwtRsMC_nY5DpHvwIqMV-zgt0Q-30kQRlEpjOEyPXPICN3aqVDUHGoJVT5dwD51WU1KMNH390UcVay5PDDT4D2BXfENAoYVa05Yawik4NM8CodYi5J0w8SUucl7Vqdq7v_iy60WCEXZ8Yrlm3nXCjNGdg2OQt4376_Ee-7JVW_mI1J3cZT_spv8uUIifc7vRqfCCyF5j1EAeJZldHKl3QjVUpwtm3wQIRcFf-bUQ==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9730488696&itemId=29118129859&vendorItemId=96042580938&traceid=V0-153-ce854d5f3922dd07&clickBeacon=0e57dc30-fb3a-11f1-b061-b89cb4d3d4cd%7E3&requestid=20261219082339168094362023&token=31850C%7CMIXED&pt=1&slot=4",
+   "cat": "홈인테리어",
+   "rank": null,
+   "rocket": true,
+   "free": false,
+   "status": "미노출",
+   "last_price": null,
+   "last_seen": "2026-12-23"
+  },
+  {
+   "pid": "9304849478",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "한일의료기 탄소 전기요"
+   ],
+   "name": "[ 2026년 국내생산 ] 한일의료기 원적외선 프리미엄 탄소열선 전기요 ,그레이 트리 (대형,  2인용, 135*180 CM)",
+   "price": null,
+   "image": "https://ads-partners.coupang.com/image1/qVY1wVs-mqS3DpdqqWCxEfc-DHNWT8XKNRYJmwwQQYP-F0LGEW1anqEKeJLOI_hdtb7oITXysbyAfI1MykgucYxpCoPR6P521IKod96t52ROIvdNoI9S0Kmr9-Nled8iTZpzgLHgmtYIFuyHcYDh4AkN6BjxOg_uINrKQOcnvQnoCMOKgyWmGLePTp7cwxf5P8QLbGQvAEu7g_LIj1AyO32Pg_M8_Ko7I70gNxk7o_7pHk5I_hoP0bPQ33wS6thXStDBlWY2IpAIfcQiUIa58DPP462e748uJOH7V81ff8u6ls_Xke9aixdCPF5HMoxntQ9nvBmayzKxjPomx4niJ-FJeebMJRmPrp66m3eqru4dchGLcn0UV1aykwYkx9EUHqSML5M8jt9JtnB_2cJHEpC0ds-DopQMm3rSSNQMFDJ-aXlbUygXEck4Yc3YY7b_CXbLPSKAf0eomSGn2BQSI6orsMWAIm5VS6gFBXgLkj0SW7yaPY2lCtIZnXWIj9Eo-ueRzrgNVEwr0TNONlChk5DzjEIw-PSTBA4P-Tg5jWzdqKzf",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9304849478&itemId=27566476145&vendorItemId=95907842263&traceid=V0-153-6d76941487a16e03&requestid=20261222082827263041684636&token=31850C%7CMIXED&pt=0&slot=10",
+   "cat": "가전디지털",
+   "rank": null,
+   "rocket": true,
+   "free": false,
+   "status": "미노출",
+   "last_price": null,
+   "last_seen": "2026-12-23"
+  },
+  {
+   "pid": "9837097393",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "넥소버 가습기"
+   ],
+   "name": "4.5L 대용량 UV살균 가습기 간편 통세척 저소음 NXH-819UV / 스타배송",
+   "price": null,
+   "image": "https://ads-partners.coupang.com/image1/0YHd5JPepg84qP7e0T_tcl9VvKNlACAxeX8-GkhX35LG0oi7Xw_DgU7tRcvT4PDWEmBKgio562JNI95zM5sjdkoPf_8jxuiKLZ5aHlEtRatxKp5BC5hPdJM_Y6kCw2Hwv3pQoA66gTbg9hCnU2KU-3VN699xIU6iFR7-ubIU026yWccgd7MDV8I0HYp7lma0kQEhTCixF9RwxZBl7li_v5XCyoEZVzPfAt4JriOWxORUUeqWnoBnPe_oL6U3yf4xKkrdWxmSO6LlyDcvXfKkobmgrYnPIFYUZqEPjWca5X-JpGMI6bJ9ZdoYFyXoUWYinrekB5LLZQxj0_ccBqmEMCETdiRx9Kzug1KOI1HKpDa97NuiGGX3g2cJ9oZDQ9PsqUCmFx-icS-LZSQl11tC__yOnNTNDcJtDKiEVUhqo8J1VrMSASxpB2ntE44EF9j-_AUlwGcYEUv1pzOndwLl1S3LDqWEzwKk4E5jRCBa33XiPVQV2Xw3kLEqfnEDbXbuPqmpYlNGwNgzQBT6rVBut9GIXjmlUoL35gD89K-_Iqc9rQ==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9837097393&itemId=29465861445&vendorItemId=96374687161&traceid=V0-153-43f30fd2fdbe98a0&requestid=20261221083259952053915365&token=31850C%7CMIXED&pt=0&slot=7",
+   "cat": "가전디지털",
+   "rank": null,
+   "rocket": false,
+   "free": true,
+   "status": "미노출",
+   "last_price": null,
+   "last_seen": "2026-12-23"
+  },
+  {
+   "pid": "9837085445",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "넥소버 가습기"
+   ],
+   "name": "4.5L 대용량 무드등 가습기 간편 통세척 저소음 NXH-980 / 스타배송",
+   "price": null,
+   "image": "https://ads-partners.coupang.com/image1/9rEvGj1VAC1Of8zs9nnf7To2rQnLYXgqkmy1ifpKSVyCz1sa_w_7ViUOxEZg9Ic8g_SdE65Cr0BqnvK5N2zpgB1fFFVq9Rzb8zexG6Jw3aKXvvT10zxd5wHzsAb3MTHcf4u9D7BU3mjCxE0Mhm44R51dU8s1woWnya32d6Yds80tM3rHA__zJeowW6wmfLguQ5jjK__D3Z9UVl1y-mgWFz8gqKyrzTGr7aBx2LMpEGJhuvXUk9fLCNZ9TIXahAvgvwtoN-ZvfUgfll_KEZ0dTGyW8faJ52EwAzaolKQN2uwEyfgs1RZOz36QJWuT8TKNgOUgTiDPx1hY0EyRgR745ipD7btOF-_ioc0vTR1SyDae0SymUTtVm2SDk6RTJM_fYN2XwyMw-Y4bPC5xGZyqR8297RFM2ivr999Uatuh6l-7Tcfsptchlay-9YwyOVKu4zKchmjogkHbZ_bAhT2spZ55gGG-pN4OXWP_zuZZlUHKxjwO5W62EUiJuP40etIqUiHplKN7PIA86DfAPwm92LTjZEB5vJOq0tZbdP1Tj9VS4GMX",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9837085445&itemId=29465824066&vendorItemId=96374656731&traceid=V0-153-7aa60edadc31f9a1&requestid=20261221083259952053915365&token=31850C%7CMIXED&pt=0&slot=10",
+   "cat": "가전디지털",
+   "rank": null,
+   "rocket": false,
+   "free": true,
+   "status": "미노출",
+   "last_price": null,
+   "last_seen": "2026-12-23"
+  },
+  {
+   "pid": "8051175994",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "애니클리어 HOT3"
+   ],
+   "name": "애니클리어 고속충전 핫팩 손난로 보조배터리, PDB-HOT1, 블랙",
+   "price": null,
+   "image": "https://ads-partners.coupang.com/image1/uUt4OvU2V7XQxJRruVO1PSnEpu-t0a983rqDAf-plJsoO7fHR1Vhh7sJr3Qm8r7h2NV3BvwjcuV6ax_c0KVKsSBlNX3NBkHrYcX-TnK6GYVkcHEWyIAC9tJFO5s8Hz8fWv3H7AmmiEXhVlCpzJoamPenX4G8GAOhuVlN6Pv_HnnpoOR38GVAUeGmKLD3GNRE0RTZMeEEDyvcDZneASKU5CNeXeFy3F-kIqNRpJ_OOLdE0EWI6oJCvSWFdt0_nfgJ9aUlJufcLln8CQd6B-Qx6yn3YeKNVrpe7TXG8AIlHK-lgkD0AC6yJtkSkjp8MATzGrmbPmGYNLZcDUUDFP9CXHrVrJgF4PK7ttez-S0BZTwjk3ECjemb8fPvJg5qXOor6KdoOelN58p2Xp2N81R1hEp3-JW3Znqmq0JAysOo20Uz2j1YAePrtDU1X2PMLN3INvfFC6Q0V8EJi6efta2hPku0g34e5MOrbvdZs0KS7J_qf_4nAkWSk2jYNb7-VxzFw-8G3yMA5Tw=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8051175994&itemId=22582107683&vendorItemId=89623875937&traceid=V0-153-76d5e4ca61f7a9c6&clickBeacon=2414d3d0-f9a9-11f1-bbff-0d0f5b93122f%7E3&requestid=20261217083347463036247089&token=31850C%7CMIXED&pt=1&slot=2",
+   "cat": "가전디지털",
+   "rank": null,
+   "rocket": true,
+   "free": false,
+   "status": "미노출",
+   "last_price": null,
+   "last_seen": "2026-12-23"
+  },
+  {
+   "pid": "9811829000",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "애니클리어 HOT3"
+   ],
+   "name": "HZOV 손난로 USB 충전식 휴대용 파워뱅크 귀여운 만화 캐릭터 미니 휴대용 온열팩 충전식 휴대용 온열팩, 카키, N10-SZM",
+   "price": null,
+   "image": "https://ads-partners.coupang.com/image1/ftjrrKS-ZCk61DYofgbrm6PNysZiTWAr_smeK82kNjHNOZZy4pJIlf7bp4xgOVJ8MASmMKiXm0uYe8Zl3wq4dXfgt3F1kDMB6x8xsBGSKP5rJ9-DZidYkMT6rhVjnE2XxQ68KAUaN5eW9YkMAAgH2WZGhHiY7JWVeqNPZUeYW2xQloFV7kSc5VIzuxxa9MQYwAdMJtR6cEjpbgLSRTuNnRONXyU8WkYZrFo61CAmqdSXAT7R75NElnWidU46qGLsHNaC-5vWCQGs-Gkadkc3ZlF3JuELXcDrS8hTHoZ7URGdafDY71XvqEevXDkDwPCn-872nZLjqlRMPnYhENKuAaFrbJpKtSNz7HtRAotklAee6FhCbVOpw2qNj6OUdEkx1nDsZRDqaJGeSIjCOCr3ITtUwEI4P6eWx-cutSwXmpecvhvr-S8B1pZBH5y4XW6W0au6FDH1LL9CkEY-iiBFe8rdiD1Px-GJx6X_9JkXvpb97ldeBH7MMdl2JEtdMJoGhAdEyEhzcNKr4ne5pgqpR85oD72sMv-j",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9811829000&itemId=29384620470&vendorItemId=96301836048&traceid=V0-153-a4db3a6f25584b18&clickBeacon=575f7c40-fa71-11f1-a7cf-11a718d84a9a%7E3&requestid=20261218082652864144566474&token=31850C%7CMIXED&pt=1&slot=5",
+   "cat": "가전디지털",
+   "rank": null,
+   "rocket": true,
+   "free": false,
+   "status": "미노출",
+   "last_price": null,
+   "last_seen": "2026-12-23"
+  },
+  {
+   "pid": "9222878452",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "비브르 V25000"
+   ],
+   "name": "비브르 차이슨 무선 청소기 BLDC 진공 핸디 스틱 흡입력 좋은 다양한 구성품, 바이올렛",
+   "price": null,
+   "image": "https://ads-partners.coupang.com/image1/1OE-g6Xk7sVqKM_v1EKvtphN6cuQCvA5u0s5J0nboVVgEdq2nDQxAKcYH6cau98Lkoh-EZAMX5pGsVcWPC9EF-2w59aXQdlPj9DypD8X0FrcYRyJTdoDc9EoT5bF_6qZEGlwGYUFDYdbRZa1GWZSETDwtMEuMx6jt9qjEnReq_-bt1KzPLtEnITHnDDT9RU4UgseRQtdXsgCmwIhhvIOxiBZmrMysQsVwXGCD3GTmBZ9_2q47trN2hNIpBTleYtcfGqmWKqXGbOwou862ajzPOLi12EZCOOfgttR6YdFFO_L-bmF2xWCRTQr57T6sDzKJFTqNMAEs8--tP0YB8jFsuBug-gqbv1trBfeHYjxbG-G_uhoj5MfPTBG4_DVolCuuiws1JCNmTInDswKPRVn1GcGC69xNb-H_Qbs7MXbnisX8LtN-hPn__ba67BagMzsGwVT1lfpikGjZY6ZqGEs-pYRPaz4IgpgM0-5qs09O5hD-zECjA3KU2m-9sjtzvT3XzDBe2D0PWxoxcLE1FmcV5GFLd_oF8O-",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9222878452&itemId=27255652742&vendorItemId=91743518714&traceid=V0-153-cb202636ffdf123a&clickBeacon=b35c6c70-fccd-11f1-a8c3-ec98422a7d2a%7E3&requestid=20261221083303178309033551&token=31850C%7CMIXED&pt=1&slot=4",
+   "cat": "가전디지털",
+   "rank": null,
+   "rocket": true,
+   "free": false,
+   "status": "미노출",
+   "last_price": null,
+   "last_seen": "2026-12-23"
+  },
+  {
+   "pid": "9719516424",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "비브르 V25000"
+   ],
+   "name": "비브르 V38 BLDC 강력흡입 무선 스틱청소기 거치대 풀세트, 혼합색상, V31000",
+   "price": null,
+   "image": "https://ads-partners.coupang.com/image1/VjA2iUCxxsM0-2TQVhtCdr7vd8Y6ydsEjq_9c8Yg55sOga3d0T_yxqQtGTP54URTHJ9MLwnISAUgawGNjZdG5wtRcGy-zWteYOg4CAH3PS2orB3dz9HaDujT-bl-_LGchbkY73r9EnTNz2qo4JhoxLZ_wUNzjxjvpJQuZDjaejaAt5FDwql1AMSN3fqWXPMp2-xPGAZqXrPrL0z27c40hLtSbtR1Z2as-orz1ZKr8FLZW98Psff8CUWmrSaMr7QuJIi_hw6VZON_UnI_FJRzG121vEq7Kw6YohKlkugB8-DSskz1vJ9cBv6jfb8aMilMWTjknAIDZ5nR1F_W9bnY8lP79_FTbPmKRYnLRpVCqztCWiL0LxY4Ko6lvkqq_5EO7NZ-ugQoLEftWsJP44-3jV0T5VDjfqvw_nMqm23T7iSWlTe87eyWOPRwaqHwl0tdftpyCQdWoYAUSvY9rB4nzp6ESOCpLEjPxOHqGjFXSoW29ClYnJox_5lzN3nB47jcj1jXrXbIbnjwCQCZEYEv6YeDzdBSiMM=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9719516424&itemId=29085824261&vendorItemId=95950366904&traceid=V0-153-f9ffdee0594f5d18&clickBeacon=586a0e70-fa71-11f1-8474-200034d1be89%7E3&requestid=20261218082654621179189262&token=31850C%7CMIXED&pt=1&slot=5",
+   "cat": "가전디지털",
+   "rank": null,
+   "rocket": true,
+   "free": false,
+   "status": "미노출",
+   "last_price": null,
+   "last_seen": "2026-12-23"
+  },
+  {
+   "pid": "9844375809",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "비브르 V25000"
+   ],
+   "name": "최신형 비브르 차이슨 무선 스틱 청소기 BLDC 흡입력 좋은 진공청소기 + 물걸레 키트 + 평생AS",
+   "price": null,
+   "image": "https://ads-partners.coupang.com/image1/9bloxxmzFGYlBqm79T9WwDzPOx2glfisi9-r-5svk-UCMSv1Cg0jv7oK7IPahl53baj9r8FLfiGpCO6Z2ThdZZe3no0vULULBakTMFbRhkurcghCuU8gZkR805k4uTwN4iZmQo7baMSfrsBhICyI-1EW1JapnTGCoXPMpmE_5FfjlkBUza5VFFXUkj48xyPrmUvak9sZiIGlQaVqwHLxpfx9LRImOnoNoFmPmVhc3ozsijnSrgA24Q3_GLmA4M7tXkUZxF40MKzW5TS_D9QZAjQvIPISSuYmSMh7qcJfITtQRNuBhWRSEcX7TBeMic2LFy2YZM7hCuQwZ1YmpY2v_hZk-kp88u9cZuCLI4_xVoTfJ1QqITdeyVSLjqQQvS1OZhRkggokfRvzMGxpzSzQronPDOXn5-qkv233otq-TWjyDd7JvmpdKUkkG5HoAiE5AwHjdX85CyQa79KHzhpr8z5oZN8WQO3qJq45G23PmnhaYTUJy2NO35ciM_0aFECbxuMb-8ZazH6OquIyuiJ9bCqXW8ODZ-tJKJdXL2pJpxTfGzAP",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9844375809&itemId=29488330180&vendorItemId=92848365095&traceid=V0-153-46fc1685a4ec631f&requestid=20261223082847686286196905&token=31850C%7CMIXED&pt=0&slot=9",
+   "cat": "가전디지털",
+   "rank": null,
+   "rocket": false,
+   "free": true,
+   "status": "미노출",
+   "last_price": 168000,
+   "last_seen": "2026-12-23"
+  },
+  {
+   "pid": "9693402384",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "아이룸 차이슨"
+   ],
+   "name": "아이룸 차이슨 미니 핸디 청소기 에어건 차량용",
+   "price": null,
+   "image": "https://ads-partners.coupang.com/image1/8-cqPTC6HNldFcWH82QDA8FU0x_5on3A8ZO6086UQ32d7E1XCLmcm8uPkpp6pSTBX3hy22tP4kpxDhInO75UeAe6VxHmrNBYHLlFhroaM5nwBqZpRrHRRncMsHHUEF0dNHbV1vx93-9Y9ivE2NEDHFOfkrQUnBzlYkVvVbW7KrRXYeOXvgZCC1oNXY-zKrQpuYnypYjQlZ9hVuB3sddZDY37oWNmkruSimPsrSwGFEbKgYrYFNH1Tdx9tbBXZb-pagO8VLCh9mqEv0zjbJF7LlxWRvj7DWUnUSHct1Ib3e4PcIRoroFh8S9WS_RXnVRYuRE4_zF8FjRpRnlfv5Ak7ld3MU7zvdvNmx28U3iklFGtXrq4iGWfYYq0Akm37Af9teAUDzwOTFwH9tVAYqEYmRuesmkZc4MdyPh5YZrw2OsXL7fQC0xZRWPJ7qhlKJHDQ851wH0ekbXbvH_GFPMegEE5r-4pV-z9mgDK-geR6ncjNTKIppGN50W5jLyAhEgNgETgGB-Lo7jQJB3n8KEjuo9FBA9dIPP1OSkqlZ5_ypF-IUmK",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9693402384&itemId=28992587254&vendorItemId=95921280872&traceid=V0-153-a118d53e129ee4b0&requestid=20261221083304823179188749&token=31850C%7CMIXED&pt=0&slot=6",
+   "cat": "가전디지털",
+   "rank": null,
+   "rocket": false,
+   "free": true,
+   "status": "미노출",
+   "last_price": null,
+   "last_seen": "2026-12-23"
+  },
+  {
+   "pid": "9200047710",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "아이룸 차이슨"
+   ],
+   "name": "iRoom 차이슨 무선청소기",
+   "price": null,
+   "image": "https://ads-partners.coupang.com/image1/iaQ9fgcxWW1cA58QiV-ZYfqAsbvvr4LA4pjjcNQhsTO52x0_avrz8-I7PtFSJnruHvJhdiwUIzxaQseqslb59__5er8qHsq8FMFCLtr-ON0b2Byo5U0I1R6bXnvESjcNz-vXDhPiQx6JmZ6sr3N6TLLu3UXcraujW8tK7pi4xGG7YXKRg_RjUoS35_KoTh5d8rGJ_IL2xQHxPDOlRDjmgjx5XklnmZPfK5TOOeyYbW3mu2_TVooorQCoMCR5EBsyOSF1DbDddqB_WC-1bKviWbRMyYmQR-FBfyKVh-yeQTF5qw3Ngy78NmP_R7C25hKXL5stwWxFbdcxlzy32nYNfojjKAZRfpcUF0FxYzz2pgf0t-BjFmsWLzFnVYFa1Is04X5imeGlbcOjCXKLp-qFiTcIHwiQdwtuO2WoNa1G-xg7ag5Pdj9pJXsyGIukXvbLrV7MjZdLr41t2XtHXisVAVh-qRDSoeCsUfxmeR9HMQKvVpGgTXKXuZdy553lDFddcxkAnFVEDk2Eq5jn6OWCqFdFp-WHeNEu6D8QR4Vt1Omv7ExR",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9200047710&itemId=27162693829&vendorItemId=96408891507&traceid=V0-153-8a8442d115b0fdd5&requestid=20261221083304823179188749&token=31850C%7CMIXED&pt=0&slot=8",
+   "cat": "가전디지털",
+   "rank": null,
+   "rocket": false,
+   "free": true,
+   "status": "미노출",
+   "last_price": null,
+   "last_seen": "2026-12-23"
+  },
+  {
+   "pid": "6714336320",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "리빙웰 에어프라이어"
+   ],
+   "name": "리빙웰 전자동 디지털 에어프라이어 대용량 4L 생선구이팬 추가 AF606",
+   "price": null,
+   "image": "https://ads-partners.coupang.com/image1/R4nz_yOfwixGJGaMR9EVo8sbPgE8DVx0MA7c5e4wOYqDthSPArn1lvYjr-iYaQKmuANPlOcpaaHTB5ThQdHYOk1GQvpekN69_oM6rSf7bGg8s-NqHRy1v6dPWCSmoJOWdcC59B6ULpewJv89soaz4OgoCYt-iyAouW0XbQkbMANODaZdq5aaYDB3cRqWKh_6aRbXVH5HL1PzJLnRwrHnSJ8xhPIEdphWW_XTyInsy-UelhAx1x-kvomWUHfn3ocm0eiLVgvBn8oLl7hSuYLvUgjawCXoNgr3Y-szjF5hYczZyiyC1C7vp7yZwZC8FWz22H1Fb8hA0Gbjr3ncLYBFH5291VIKAMN_0Mgp2sSFnu2stvniapDRTGg3ApRraFhGXE6JX_gW-rPVAgZdvZ7YNWe6_O3nK8Ug18Uhm49z8-ZiazF3YyQ3etxMkMEkbK_XE062Jdy_-yaQk1K1rjhn_yiAZHrkoIuLpr0GAvXALiBk_fNcw4acpBmF1hXs4Jv7FAd8JTKgPt6QUNSZZcc162tBwtbK2ojL99A1lDj95UExh74=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=6714336320&itemId=15597754971&vendorItemId=88726855120&traceid=V0-153-20b185567edc0e59&requestid=20261218082657868179180700&token=31850C%7CMIXED&pt=0&slot=6",
+   "cat": "가전디지털",
+   "rank": null,
+   "rocket": false,
+   "free": true,
+   "status": "미노출",
+   "last_price": null,
+   "last_seen": "2026-12-23"
+  },
+  {
+   "pid": "9806378521",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "애니클리어 HOT3"
+   ],
+   "name": "애니클리어 2,500mAh 휴대용 전기 듀얼 충전식 분리형 손난로 2p 세트, 핑크, HOT6",
+   "price": null,
+   "image": "https://ads-partners.coupang.com/image1/I93KmQbcCrpptdQQIyafY5ofDgZvwyjRjL2NNk489jAeBYYzp-orUzGA6hSXU0ufqsptqy4e9PHQ1rnKOgMCia8NRPg-3eHqISIehj2ixopue74deX9LpHpLNsyS3Zc4g-W1pd977Av8Jtgmz7-0ugbU5VM0XfJ50zk5j0J_jEgVQj0ag_xbWADcm4ZZwvkrI0n6cKXnPL_CFDUHKWjZjtGQijAc_w_Hb6IZEOcPz-McgpGG-a3OTkc0nHTpb1Lae-kXZ9lVDAQgQuHxGpNRQUBphy_HbqLfOXu5l5QPe14RHoGUNo27QzvsQuanNAqSz_JqJpEi_jRoJJUEayx_RWs1pns2Mqvncq_LPcoWgepN4WtWBW9T1aAqfYMTHgsk0smlSoCJKnZcmKcSMtOJWBWPcLvo1OZr4yx6QprN6c0y8-oHCmWA55NQjttI3WC4FpJxNvjJFbHFRKfamfK41KqqcUFIoFQHYe_fbnuiHb6GDzbPOUrLSK5HwLmHNdCFzk_P9V9Jzg==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9806378521&itemId=29366753677&vendorItemId=96279154755&traceid=V0-153-3ab53098ffa40f4a&clickBeacon=6ed2c110-fe5f-11f1-bc56-249ef2d972b5%7E3&requestid=20261223082845911190805779&token=31850C%7CMIXED&pt=1&slot=2",
+   "cat": "가전디지털",
+   "rank": null,
+   "rocket": true,
+   "free": false,
+   "status": "미노출",
+   "last_price": 16900,
+   "last_seen": "2026-12-23"
+  },
+  {
+   "pid": "9801959597",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "한일의료기 탄소 전기요"
+   ],
+   "name": "한일의료기 오브휴 이중열선 탄소 전기요  HL-S210(25)",
+   "price": null,
+   "image": "https://ads-partners.coupang.com/image1/sw0ASdMHiDbDsbUTs8z_EmxcGgcb2RMIQfevxvHGbzYjLPLDBN5Xja8nBvPakbetYNiPxuFnhlGNX9bGBaoBBZUFH6v51K1WAghieGXK_28nXNbowKxUlgAjGuyY5h2R89c7i2nNS6ClxgrVenj4zZRBw-wBpSvYpXyOTswtQBIk_0PQH23p1ECaHlJ1WdEDZDYcTAll0oyyV9PKW92l64jB_RSQr1_WA4mmO4AcIRz0Pr0o66e1gUNopFTADhNiV-ud-I0LAonZqb1EiX7XxK85ImB1wwR6k1iSOVGa4ObPKI5jfJGsZeJ0l79v-ez_0iuDNCmbW3IsHFmEpcRIxGu5V7Kz0VTzry6ZwfkZpJkjRd-Pqk_PTNxbmfU0G6Zy3FkpkQgtgIHs6UxeGzZw0ZHyGiIYeajiBfHd_rQmPvZpK6tzOu8zJ7uDTL8YXlotAcIeyz_0-jW7B9--HbG4cZQ9V3DFLuUaBAYfWjDE6H2RUVZUR0oIrYmd2rKP98mEBp2rmNa3pJm3Nol8GKGtS02-5g==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9801959597&itemId=29351486380&vendorItemId=93614989035&traceid=V0-153-9d2ca5d6dad354f6&requestid=20261220082217726219957772&token=31850C%7CMIXED&pt=0&slot=10",
+   "cat": "가전디지털",
+   "rank": null,
+   "rocket": true,
+   "free": false,
+   "status": "미노출",
+   "last_price": null,
+   "last_seen": "2026-12-23"
+  },
+  {
+   "pid": "8096711315",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "비브르 V25000"
+   ],
+   "name": "최신형 차이슨 무선 청소기 BLDC V50 자동충전 거치대 + 아쿠아 물걸레 키트 + 고사양 흡입력, BLDC V50, 그레이블랙",
+   "price": null,
+   "image": "https://ads-partners.coupang.com/image1/AHP8lI-5gb_UuVUHAPTV74fkJC5cj9fL6X67I0lIJ7JSwHObAT_v42iGrjeOI4fI6FYzGmDgNWHipNAX1P-ekarX8q_svSaCzPL_cC_yQc2317ZOiNGYuqUuo11J3u2cetpGt2m5pGXFS-5dSLtHnKU1TGghmi3yPFjCX5QVoZ49pxYW0hL-D2zWj80F8JKmzVNwZoVmXHzeClTira29i49y6nOygAeeuS-Czlx73i-gVt3UAWf6GFTlle9O8m3HAPG5yz3L6Tquuv0pHh87Um9oMi4bN4ZP6-NSPzKgflb_B93xZ52uwileyB60Qwd9hQrqT6ZSx8UKJaFw7kirOsoMLDlwNpSFanOG6yQvO5j_sFnYZk53MJ4-qpPAlamrzv0dM9i0kw-NTMEGpp7spj9HaQXHKsL9GnZ0COI1LDnDiqACoGUSgdAjVHkUB3ore7n4xErHRZjmUVh9v2SoOCJBfiXn-xu-Y7viUFC-YjMYrJSgpDxW3Vt0ZzdeWpbo2ExqSPdt7GA4XSXr5H71GtmHT6rwUIXHcg==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=8096711315&itemId=22892263036&vendorItemId=89926821218&traceid=V0-153-bdd3ee6aac51cfa5&clickBeacon=6fddc870-fe5f-11f1-8a17-4a6d51423419%7E3&requestid=20261223082847686286196905&token=31850C%7CMIXED&pt=1&slot=5",
+   "cat": "가전디지털",
+   "rank": null,
+   "rocket": true,
+   "free": false,
+   "status": "미노출",
+   "last_price": 278000,
+   "last_seen": "2026-12-23"
+  },
+  {
+   "pid": "9072668572",
+   "g": "watch",
+   "srcs": [
+    "watch"
+   ],
+   "kws": [
+    "애니클리어 HOT3"
+   ],
+   "name": "다온몰 머레이 충전식 스톤 손난로 휴대용 usb 보조배터리 hw-100, 그린, 1, ST",
+   "price": null,
+   "image": "https://ads-partners.coupang.com/image1/mGzOtZ8y-PjhSpK7mNd2Yd1_-tsg6IofQQCUpI2OnxNTLtGu_a35qqcnzmhm1mJ-1cdTewamVB_gZq2K5WmxaUf0cB7I7AxdhBYFWpwxv8Hfsen-cckDpE6azXixDufGhfAQLVL2phF_txdRLtkoiqxbMnm_bee0WF9DmULS5cJc0Vmj83NdEYs6iri0ALhE6hu08WALBaRnjwMDnOCmXkh4c9Sz1lOborj3PR-Hw8Xk79aGiljp9QJcBA4HOVnmISBkGByxjTasQ0QQK3w932gKaTFdfGbcSEfB7uMv0MJf-wzr6Fs7qNJOaMIdgM0c1TVGpBNS2bJotyECeZwk5ZVdHRI18xQ0N-M3vYPXGVinSCV7sRsDmbUJZ8iuhQivRwXsX_TNnIushtd6K-DDPU4c1OU-2LVcJ_h4PRxfmveNQsSRZ4Zr66HTksLKMDxM8gtkdFqaJHGDtAnGoaYVzlvdQjpwGj35uUBFgM1lKNkuzVxLK65K-cSFsM-uTVVsQAicCNMu0WqSvZxioZGLD0Ju4OmhXdk=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&pageKey=9072668572&itemId=24374690298&vendorItemId=91389844097&traceid=V0-153-9e6abee881327e23&clickBeacon=6ed2c110-fe5f-11f1-b79b-829a98234392%7E3&requestid=20261223082845911190805779&token=31850C%7CMIXED&pt=1&slot=5",
+   "cat": "가전디지털",
+   "rank": null,
+   "rocket": false,
+   "free": true,
+   "status": "미노출",
+   "last_price": 32900,
+   "last_seen": "2026-12-23"
+  }
+ ],
+ "fetch_errors": []
+}
