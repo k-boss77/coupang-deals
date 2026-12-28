@@ -8,6 +8,7 @@
    - products/goldbox                          (오늘의 골드박스)
    - products/search?keyword=<6개>&limit=10    (워치리스트 모델명 키워드 6종)
    HTTP 401/403/429 (또는 인증/한도 rCode) 이면 즉시 중단하고 아무 파일도 덮어쓰지 않는다.
+   - 모든 API 호출에 subId=coupangdeals(채널 아이디)를 넣고, 상품 URL 에도 subid=coupangdeals 를 보장한다(with_subid).
 2) 정제: 카테고리 필터, productId 중복 제거(srcs·kws 병합)
 3) data/history/YYYY-MM-DD.json 저장
    - 워치리스트에서 이전에 추적하던 상품이 오늘 검색에 없으면 status="미노출", price=null 로 기록
@@ -66,6 +67,7 @@ API_PREFIX = "/v2/providers/affiliate_open_api/apis/openapi/v1"
 TIMEOUT_SEC = 20
 SLEEP_BETWEEN_SEC = 1.2
 WATCH_LIMIT = 10
+SUB_ID = "coupangdeals"    # 쿠팡 파트너스 채널 아이디(쿠팡 특가 전용) — API 호출·딥링크 URL 에 붙인다
 
 # 2026-12-16 승규 님 지시(뮤즈 의견): 넓은 키워드 대신 실제 상품명/모델명 6개로 좁혀
 # 매일 같은 productId 의 가격이 안정적으로 쌓이도록 한다. (총 9콜: 카테고리 2 + 골드박스 1 + 워치 6)
@@ -82,11 +84,11 @@ WATCH_KEYWORDS = WATCHLIST_KEYWORDS
 
 BASE_ENDPOINTS = [
     ("best_1016", "digital", "가전·디지털", "1016",
-     f"{API_PREFIX}/products/bestcategories/1016?limit=100"),
+     f"{API_PREFIX}/products/bestcategories/1016?limit=100&subId={SUB_ID}"),
     ("best_1014", "living", "생활용품", "1014",
-     f"{API_PREFIX}/products/bestcategories/1014?limit=100"),
+     f"{API_PREFIX}/products/bestcategories/1014?limit=100&subId={SUB_ID}"),
     ("goldbox", "gold", "오늘의 골드박스", None,
-     f"{API_PREFIX}/products/goldbox"),
+     f"{API_PREFIX}/products/goldbox?subId={SUB_ID}"),
 ]
 
 SEARCH_PATH = f"{API_PREFIX}/products/search"
@@ -241,15 +243,15 @@ def fetch_all(access_key: str, secret_key: str, sleep_sec: float = SLEEP_BETWEEN
     for kw in WATCH_KEYWORDS:
         if aborted_reason:
             raw["watchlist"]["keywords"][kw] = {
-                "request_path": f"{search_path}?keyword={urllib.parse.quote(kw)}&limit={WATCH_LIMIT}",
+                "request_path": f"{search_path}?keyword={urllib.parse.quote(kw)}&limit={WATCH_LIMIT}&subId={SUB_ID}",
                 "skipped": True, "reason": aborted_reason, "count": 0, "raw_response": None,
             }
             continue
         wait()
-        query = urllib.parse.urlencode({"keyword": kw, "limit": WATCH_LIMIT})
+        query = urllib.parse.urlencode({"keyword": kw, "limit": WATCH_LIMIT, "subId": SUB_ID})
         path = f"{SEARCH_PATH}?{query}"
         status, body, payload, net_err = http_get(path, access_key, secret_key)
-        entry = {"request_path": f"{SEARCH_PATH}?keyword={kw}&limit={WATCH_LIMIT}", "http_status": status}
+        entry = {"request_path": f"{SEARCH_PATH}?keyword={kw}&limit={WATCH_LIMIT}&subId={SUB_ID}", "http_status": status}
         if net_err:
             entry["network_error"] = net_err
             errors.append(f"watch:{kw}: network error")
@@ -310,6 +312,24 @@ def keep_watch_row(category: str, name: str) -> bool:
     return True
 
 
+def with_subid(url, sub_id=SUB_ID):
+    """쿠팡 파트너스 링크(link.coupang.com)의 subid 를 채널 아이디로 보장한다.
+
+    - subid 가 없으면 붙이고(lptag 바로 뒤), 다른 값이면 채널 아이디로 바꾼다.
+    - 쿠팡 파트너스 링크가 아니면 그대로 둔다.
+    """
+    if not url or "link.coupang.com" not in str(url):
+        return url
+    m = re.search(r"([?&])subid=[^&]*", url)
+    if m:
+        return url[:m.start()] + f"{m.group(1)}subid={sub_id}" + url[m.end():]
+    lt = re.search(r"([?&])lptag=[^&]*", url)
+    if lt:
+        return url[:lt.end()] + f"&subid={sub_id}" + url[lt.end():]
+    sep = "&" if "?" in url else "?"
+    return f"{url}{sep}subid={sub_id}"
+
+
 def _row_to_candidate(row, g, idx, kws=None):
     name = str(row.get("productName") or "").strip()
     cat = str(row.get("categoryName") or "").strip()
@@ -323,7 +343,7 @@ def _row_to_candidate(row, g, idx, kws=None):
         "name": name,
         "price": price,
         "image": str(row.get("productImage") or ""),
-        "url": str(row.get("productUrl") or ""),
+        "url": with_subid(str(row.get("productUrl") or "")),
         "cat": cat,
         "rank": rank,
         "rocket": bool(row.get("isRocket")),
@@ -538,7 +558,7 @@ def _mark_missing(snapshot: dict, history: dict) -> dict:
             "name": last.get("name", ""),
             "price": None,
             "image": last.get("image", ""),
-            "url": last.get("url", ""),
+            "url": with_subid(last.get("url", "")),
             "cat": last.get("cat", ""),
             "rank": None,
             "rocket": bool(last.get("rocket")),
@@ -616,7 +636,7 @@ def build_catalog(history: dict, today: str):
             "price": it.get("price"),
             "status": it.get("status", "ok"),
             "image": it.get("image", ""),
-            "url": it.get("url", ""),
+            "url": with_subid(it.get("url", "")),
             "cat": it.get("cat", ""),
             "rank": it.get("rank"),
             "rocket": bool(it.get("rocket")),
